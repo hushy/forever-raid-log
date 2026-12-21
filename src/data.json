@@ -1,0 +1,899 @@
+{
+  "fury": {
+    "base": {
+      "Head": [
+        "Fury Visor",
+        10
+      ],
+      "Neck": [
+        "Mark of Fordring",
+        0
+      ],
+      "Shoulders": [
+        "Truestrike Shoulders",
+        15
+      ],
+      "Back": [
+        "Cloak of the Tidemistress",
+        5
+      ],
+      "Chest": [
+        "Warrior’s Embrace",
+        0
+      ],
+      "Wrists": [
+        "Battleborn Armbraces",
+        10
+      ],
+      "Hands": [
+        "Devilsaur Gauntlets",
+        0
+      ],
+      "Waist": [
+        "Brigam Girdle",
+        10
+      ],
+      "Legs": [
+        "Devilsaur Leggings",
+        0
+      ],
+      "Feet": [
+        "Grimy Metal Boots",
+        0
+      ],
+      "Ring 1": [
+        "Blackstone Ring",
+        10
+      ],
+      "Ring 2": [
+        "Painweaver Band",
+        0
+      ],
+      "Trinket 1": [
+        "Heart of Wyrmthalak",
+        0
+      ],
+      "Trinket 2": [
+        "Rune of the Guard Captain",
+        7
+      ],
+      "Main hand": [
+        "Blackhand Doomsaw",
+        0
+      ],
+      "Off hand": [
+        "Mirah’s Song",
+        0
+      ],
+      "Ranged": [
+        "Houndmaster’s Bow",
+        0
+      ]
+    },
+    "tasks": [
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Battleborn Armbraces",
+        "Wrists",
+        10,
+        "Warchief Rend Blackhand · arena",
+        "Keep Battleborn for 1% hit and 1% crit. Compare any replacement with both Devilsaur pieces equipped.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Truestrike Shoulders",
+        "Shoulders",
+        15,
+        "Pyroguard Emberseer · first boss",
+        "Looted from Emberseer. These give 1.5% hit and 24 attack power. That is 0.5% more hit than Razorsteel.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Oculus Illusions",
+        "",
+        0,
+        "20 Black Dragonspawn Eyes · group quest",
+        "Last logged as accepted. Check your quest tracker, loot the eyes from Rage Talon dragonkin and continue past Rend if needed. Return to Myranda in Western Plaguelands (50.8, 77.8) and accept Emberstrife. This is one stage of Onyxia access.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Dal’Rend’s Sacred Charge",
+        "Main hand",
+        0,
+        "Warchief Rend Blackhand",
+        "Slow main hand. Keep Tribal Guardian if it drops first. The pair gives 50 attack power. Wait for a lasting weapon before buying Crusader.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Dal’Rend’s Tribal Guardian",
+        "Off hand",
+        0,
+        "Warchief Rend Blackhand",
+        "Bank this until you have Sacred Charge. Equip together for the set bonus. Keep Venomspitter as a backup.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Brigam Girdle",
+        "Waist",
+        10,
+        "General Drakkisath · full clear",
+        "Looted from Drakkisath. Brigam adds 1% hit over Belt of Valor and trades away 7 Agility. Keep Valor for the Heroism chain.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Enchanting",
+        "Enchant Devilsaur Gauntlets",
+        "",
+        0,
+        "Strength · ask an enchanter",
+        "Both Devilsaur pieces are already equipped. The gloves had no permanent enchant in the saved set. Compare Greater and Superior Strength fees. Keep the two pieces together for 2% hit.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Cutthroat’s Signet",
+        "Ring 2",
+        10,
+        "Pix Xizzix · 28.4, 75.8",
+        "Compare with Painweaver Band. Cutthroat’s Signet adds 1% hit and 14 Agility if you drop hit elsewhere.",
+        75,
+        ""
+      ],
+      [
+        "Group",
+        "Scholomance",
+        "Tombstone Breastplate",
+        "Chest",
+        0,
+        "Darkmaster Gandling · last boss",
+        "Clear the six study rooms to summon Gandling. Compare the chest with Warrior’s Embrace. Keep the plate chest for tanking.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Scholomance",
+        "Bloodmail Boots",
+        "Feet",
+        10,
+        "Six guardians · final study",
+        "Check each side room on both floors before Gandling. An alternative to the UBRS belt if you still need hit. Consider Minor Speed.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Scholomance",
+        "Mirah’s Song",
+        "Off hand",
+        0,
+        "Eva Sarkhoff · group quest",
+        "Keep this off-hand for dual wield. With a two-handed weapon equipped, both hands are occupied.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Dire Maul East",
+        "Satyr’s Bow",
+        "Ranged",
+        10,
+        "Zevrim Thornhoof",
+        "Ask for a run including Zevrim. This is a ranged source of 1% melee hit. Keep Houndmaster’s Bow if hit is already covered.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Blackrock Depths",
+        "Hand of Justice",
+        "Trinket 2",
+        0,
+        "Emperor Dagran Thaurissan",
+        "With the 8.7% UBRS set, replace Rune of the Guard Captain for exactly 8% hit. Keep Heart of Wyrmthalak. Check hit again if you change your cloak.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Blackrock Depths",
+        "Savage Gladiator Chain",
+        "Chest",
+        0,
+        "Gorosh the Dervish · arena",
+        "Optional chest alternative. The arena opponent varies. Skip farming this if you are happy with Tombstone.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Howler’s Furs",
+        "Back",
+        10,
+        "Pix Xizzix · 28.4, 75.8",
+        "28 attack power and 1% hit. Only about 1% DPS over Cloak of the Tidemistress in the 20 Dec Arms setup. Save your Reals if you plan to tank.",
+        75,
+        ""
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Valiant’s Waistguard",
+        "Waist",
+        0,
+        "Pix Xizzix · 28.4, 75.8",
+        "Consider this Strength and Agility option when hit is covered. Swapping out Brigam costs 1% hit.",
+        100,
+        ""
+      ],
+      [
+        "Solo",
+        "Auction house",
+        "Flurry Axe",
+        "Off hand",
+        0,
+        "Optional · extra attacks",
+        "Compare the current buyout to keeping Mirah’s Song and farming Rend. No hit on this option.",
+        0,
+        ""
+      ],
+      [
+        "Duo",
+        "Raid prep",
+        "Check both raid loadouts",
+        "",
+        0,
+        "Before grouping",
+        "Check special hit and expertise separately. Pack Mongoose, food, healing potions and a shield. Verify both players have the required raid access. If you tank the run, change sets before pulling.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Already equipped",
+        "Devilsaur Gauntlets",
+        "Hands",
+        0,
+        "Leatherworking · set piece",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Already equipped",
+        "Devilsaur Leggings",
+        "Legs",
+        0,
+        "Leatherworking · set piece",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Duo",
+        "Already equipped",
+        "Blackstone Ring",
+        "Ring 1",
+        10,
+        "Princess Theradras · Maraudon",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Already equipped",
+        "Mark of Fordring",
+        "Neck",
+        0,
+        "In Dreams · completed",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Already equipped",
+        "Fury Visor",
+        "Head",
+        10,
+        "Saved loadout · 19 Dec",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Already equipped",
+        "Rune of the Guard Captain",
+        "Trinket 2",
+        7,
+        "Saved loadout · 19 Dec",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Already equipped",
+        "Venomspitter",
+        "Off hand",
+        0,
+        "Saved loadout · 19 Dec",
+        "Confirmed in the December 19 equipment snapshot. No repeat farm needed. Keep this piece available for swaps.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Shadowcraft Tunic",
+        "Chest",
+        8,
+        "General Drakkisath · full clear",
+        "26 Agility and 0.8% hit. Compare with your raid chest and keep Warrior’s Embrace for tanking.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Adaptive Combat Assistant",
+        "Trinket 2",
+        0,
+        "Pix Xizzix · 28.4, 75.8",
+        "Optional Protection goal. Compare with Fingerbreaker Stamp in your tank set. Keep Heart of Wyrmthalak for Arms.",
+        125,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Blackblade of Shahram",
+        "Main hand",
+        0,
+        "General Drakkisath",
+        "Two-handed sword. Compare with Blackhand Doomsaw before switching.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Alterac Valley",
+        "Ice Barbed Spear",
+        "Main hand",
+        0,
+        "Hero of the Frostwolf",
+        "Saved two-handed polearm from Alterac Valley. Strong Solo/PvP survivability option. Keep both swords for dual wield.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Painweaver Band",
+        "Ring 2",
+        0,
+        "General Drakkisath",
+        "Looted from Drakkisath and equipped in the latest Armory snapshot. Keep Blackstone Ring for hit.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Blackhand Doomsaw",
+        "Main hand",
+        0,
+        "Warchief Rend Blackhand",
+        "Looted from Rend and equipped in the latest Armory snapshot. Keep Ice Barbed Spear for Solo/PvP and both swords for dual wield.",
+        0,
+        ""
+      ]
+    ],
+    "previous": {
+      "Wrists": "Wristguards of Heroism"
+    },
+    "recent": [
+      [
+        12583,
+        "Warchief Rend Blackhand · UBRS",
+        "Equipped in the latest Armory snapshot. Uses both weapon slots. Simmed 695 DPS (+14 over Ice Barbed Spear)."
+      ],
+      [
+        13098,
+        "General Drakkisath · UBRS",
+        "Equipped in the latest Armory snapshot. Replaces Band of Flesh."
+      ],
+      [
+        19106,
+        "Alterac Valley",
+        "Previous Arms weapon, kept in bags. Strong Solo/PvP survivability option."
+      ],
+      [
+        280024,
+        "Nanaya · Shaper’s Terrace",
+        "Won and found in bags. Keep for tanking. Swapping out Devilsaur Leggings breaks the 2% hit bonus."
+      ],
+      [
+        280010,
+        "Titanosaur · Shaper’s Terrace",
+        "Won in the dungeon. Check your bags before swapping. Battleborn has more hit and crit."
+      ],
+      [
+        10847,
+        "Shade of Eranikus · Sunken Temple",
+        "Won and found in bags. One-handed option for a second loadout."
+      ],
+      [
+        12927,
+        "Emberseer · UBRS",
+        "Equipped in the latest Armory snapshot."
+      ],
+      [
+        13142,
+        "Drakkisath · UBRS",
+        "Equipped in the latest Armory snapshot."
+      ],
+      [
+        13361,
+        "Stratholme · Baron Rivendare",
+        "Saved one-hander. Equip this to use the stored off-hand again."
+      ],
+      [
+        15806,
+        "Scholomance · quest",
+        "Saved off-hand. Kept inactive with a two-handed weapon."
+      ]
+    ]
+  },
+  "holy": {
+    "base": {
+      "Head": [
+        "Bad Hat",
+        37
+      ],
+      "Neck": [
+        "Heart of the Fiend",
+        22
+      ],
+      "Shoulders": [
+        "Mantle of the Scarlet Crusade",
+        20
+      ],
+      "Back": [
+        "Raincaster Drape",
+        16
+      ],
+      "Chest": [
+        "Plate of the Scarlet Bastion",
+        35
+      ],
+      "Wrists": [
+        "Sunscale Wristguards",
+        0
+      ],
+      "Hands": [
+        "Kor’kron Battle Gauntlets",
+        0
+      ],
+      "Waist": [
+        "Dawnspire Cord",
+        18
+      ],
+      "Legs": [
+        "Jinxed Hoodoo Kilt",
+        24
+      ],
+      "Feet": [
+        "Dragonrider Boots",
+        18
+      ],
+      "Ring 1": [
+        "Fordring’s Seal",
+        37
+      ],
+      "Ring 2": [
+        "Blood of the Martyr",
+        12
+      ],
+      "Trinket 1": [
+        "Mindtap Talisman",
+        0
+      ],
+      "Trinket 2": [
+        "Eye of the Beast",
+        0
+      ],
+      "Main hand": [
+        "Yaely’s Mending Tool",
+        94
+      ],
+      "Off hand": [
+        "Penelope’s Rose",
+        22
+      ],
+      "Libram": [
+        "Empty",
+        0
+      ]
+    },
+    "tasks": [
+      [
+        "Group",
+        "Stratholme Living",
+        "Hammer of the Grand Crusader",
+        "Main hand",
+        135,
+        "Balnazzar · final boss",
+        "Defeat Dathrohan and Balnazzar on the Scarlet side. The two-hander gives 135 healing, up 19 over Yaely’s Mending Tool and Penelope’s Rose combined. Compare Intellect and Spirit too.",
+        0,
+        "grand",
+        "+26 Int"
+      ],
+      [
+        "Group",
+        "Stratholme Living",
+        "Recover the painting",
+        "",
+        0,
+        "Of Love and Family · group quest",
+        "Fordring’s Seal in your Armory confirms the painting step is complete.",
+        0,
+        "painting",
+        ""
+      ],
+      [
+        "Group",
+        "Stratholme Living",
+        "Band of Mending",
+        "Ring 2",
+        31,
+        "Grand Crusader Dathrohan · low drop rate",
+        "Finish Stratholme live. Dathrohan is a recorded source, so a separate summon is not required for this chance. Keep Fordring’s Seal in your other slot.",
+        0,
+        "mending",
+        "+7 Int"
+      ],
+      [
+        "Duo",
+        "Eastern Plaguelands",
+        "Fordring’s Seal",
+        "Ring 2",
+        37,
+        "In Dreams · escort",
+        "After the painting, follow Tirion’s chain to Myranda at 50.8, 77.8 in Western Plaguelands. Use the disguise for Hearthglen and escort Taelan. Return to Tirion and choose the healing ring. If another reward was chosen, use a different ring.",
+        0,
+        "ford",
+        "+6 Int"
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Serenity Field",
+        "Trinket 2",
+        21,
+        "Pix Xizzix · 28.4, 75.8",
+        "Keep Mindtap Talisman for long pulls. Compare Serenity Field with Eye of the Beast for steady healing versus spell crit. Check the price before spending.",
+        125,
+        "serenity",
+        ""
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Drape of Recovery",
+        "Back",
+        31,
+        "Pix Xizzix · 28.4, 75.8",
+        "A mana regeneration option after Serenity Field. Compare with Hide of the Wild before spending.",
+        75,
+        "drape",
+        "+4 MP5"
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Libram of Economy",
+        "Libram",
+        0,
+        "Pix Xizzix · 28.4, 75.8",
+        "Consider after the trinket and cloak, particularly if you cast Holy Light frequently. Its mana saving does not appear in the healing total.",
+        50,
+        "economy",
+        ""
+      ],
+      [
+        "Solo",
+        "Booty Bay",
+        "Blessed Band of Light",
+        "Ring 2",
+        31,
+        "Pix Xizzix · 28.4, 75.8",
+        "Fallback if the summoned bosses are unavailable. Keep Fordring’s Seal if you have it.",
+        75,
+        "blessed",
+        ""
+      ],
+      [
+        "Group",
+        "Dire Maul North",
+        "Royal Seal of Eldre’Thalas",
+        "Trinket 2",
+        22,
+        "The Light and How to Swing It · class book",
+        "Find The Light and How to Swing It in Dire Maul or on the auction house. Turn it in at the library. Replace Eye of the Beast to gain 22 healing while keeping Mindtap’s mana recovery.",
+        0,
+        "royal",
+        ""
+      ],
+      [
+        "Group",
+        "Dire Maul East",
+        "Whipvine Cord",
+        "Waist",
+        29,
+        "Alzzin the Wildshaper",
+        "Complete the east wing through Alzzin. This belt trades some Intellect for 6 mana per 5 seconds and extra healing. No summon needed.",
+        0,
+        "whip",
+        "+9 Int · +6 MP5"
+      ],
+      [
+        "Group",
+        "Dire Maul East",
+        "Hammer of Revitalization",
+        "Main hand",
+        131,
+        "Isalien · optional summon",
+        "Confirm someone has the correct Brazier of Beckoning for Isalien. Summon after clearing Alzzin. This one-hander keeps your shield and provides 5 mana per 5 seconds.",
+        0,
+        "revital",
+        "+5 MP5"
+      ],
+      [
+        "Group",
+        "Dire Maul West",
+        "Padre’s Trousers",
+        "Legs",
+        37,
+        "Illyanna Ravenoak",
+        "Clear to Illyanna. The trousers give 20 Intellect and 7 mana per 5 seconds. Compare with crafted Martyr’s Legplates.",
+        0,
+        "padre",
+        "+20 Int · +7 MP5"
+      ],
+      [
+        "Group",
+        "Scholomance",
+        "Loomguard Armbraces",
+        "Wrists",
+        29,
+        "Kirtonos the Herald · optional summon",
+        "Bring Blood of Innocents to summon Kirtonos in Scholomance. Gather everyone on the balcony before using the brazier. These bracers add 29 healing over Sunscale Wristguards.",
+        0,
+        "loom",
+        "+7 Int · +3 MP5"
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Briarwood Reed",
+        "Trinket 2",
+        15,
+        "Jed Runewatcher · rare",
+        "Ask the group to look for Jed before the arena. Use as a temporary spell power trinket while saving for Serenity Field.",
+        0,
+        "reed",
+        ""
+      ],
+      [
+        "Group",
+        "Blackrock Depths",
+        "Second Wind",
+        "Trinket 2",
+        15,
+        "Golem Lord Argelmach",
+        "Ask for the Manufactory on the way to the Emperor. This trinket restores mana on use. A temporary option until the class seal and Serenity Field.",
+        0,
+        "wind2",
+        ""
+      ],
+      [
+        "Group",
+        "Stratholme Undead",
+        "Verdant Footpads",
+        "Feet",
+        38,
+        "Stonespine · rare",
+        "Check the streets for the rare gargoyle. Pass if absent. Reapply Minor Speed if you replace your enchanted boots.",
+        0,
+        "verdant",
+        "+5 MP5"
+      ],
+      [
+        "Group",
+        "Stratholme Undead",
+        "Animated Chain Necklace",
+        "Neck",
+        33,
+        "Ramstein the Gorger",
+        "Clear the ziggurats and abominations outside the slaughterhouse to reach Ramstein. Compare the extra healing with the Spirit on Heart of the Fiend.",
+        0,
+        "neck",
+        ""
+      ],
+      [
+        "Group",
+        "Shaper’s Terrace",
+        "Crownroar Chestplate",
+        "Chest",
+        40,
+        "Snowtalon · check other bosses",
+        "An alternative to buying Breastplate of Salvation. Compare Intellect against crit and keep the old chest until you decide.",
+        0,
+        "crown",
+        "+10 crit rating"
+      ],
+      [
+        "Solo",
+        "Crafts & auction house",
+        "Living Crown",
+        "Head",
+        73,
+        "Leatherworking",
+        "First crafting quote. Compare the finished price with the cost of materials and a tip.",
+        0,
+        "living",
+        "+18 Int"
+      ],
+      [
+        "Solo",
+        "Crafts & auction house",
+        "Martyr’s Legplates",
+        "Legs",
+        73,
+        "Blacksmithing",
+        "Compare with Padre’s Trousers if you need more mana regeneration.",
+        0,
+        "martyr",
+        "+14 Int"
+      ],
+      [
+        "Solo",
+        "Crafts & auction house",
+        "Hide of the Wild",
+        "Back",
+        42,
+        "Leatherworking",
+        "Get a quote before committing Reals to Drape of Recovery.",
+        0,
+        "hide",
+        "+10 Int"
+      ],
+      [
+        "Solo",
+        "Crafts & auction house",
+        "Sash of Mercy",
+        "Waist",
+        53,
+        "Auction house",
+        "Trade Intellect for flat healing. Compare with Whipvine Cord for sustained fights.",
+        0,
+        "mercy",
+        ""
+      ],
+      [
+        "Solo",
+        "Crafts & auction house",
+        "Breastplate of Salvation",
+        "Chest",
+        40,
+        "Blacksmithing",
+        "Compare the crafted chest with Crownroar if running Shaper’s Terrace.",
+        0,
+        "salvation",
+        "+14 Int"
+      ],
+      [
+        "Solo",
+        "Orgrimmar",
+        "Premier Lamellar Shoulders",
+        "Shoulders",
+        18,
+        "Horde PvP vendor",
+        "Buy the shoulders and gloves together for +44 healing from the two-piece bonus. The gauntlets also give Flash of Light 2% crit.",
+        0,
+        "shoulders",
+        "+4 Int · +4 MP5"
+      ],
+      [
+        "Solo",
+        "Orgrimmar",
+        "Premier Lamellar Gauntlets",
+        "Hands",
+        18,
+        "Horde PvP vendor",
+        "Buy the shoulders and gloves together for +44 healing from the two-piece bonus. The gauntlets also give Flash of Light 2% crit.",
+        0,
+        "gloves",
+        "+9 Int"
+      ],
+      [
+        "Duo",
+        "Raid prep",
+        "Test healing and mana",
+        "",
+        0,
+        "Before grouping",
+        "Check gear after swapping specs. Pack mana potions and water, confirm blessings and test your mana use on a dungeon boss. Inspect the spellbook healing bonus for the final total.",
+        0,
+        "",
+        ""
+      ]
+    ],
+    "previous": {
+      "Neck": "Dragon’s Eye",
+      "Shoulders": "Earthslag Shoulders",
+      "Chest": "Crowfeather Tunic",
+      "Ring 2": "Runemender’s Seal",
+      "Trinket 1": "Jewel of the Guard Captain",
+      "Trinket 2": "Mark of the Chosen",
+      "Main hand": "Hand of Righteousness"
+    },
+    "recent": [
+      [
+        17045,
+        "Stratholme · Aurius’ Reckoning",
+        "Equipped in the latest Armory snapshot. Adds 3 healing and 4 Intellect over Bloodmaster’s Ring."
+      ],
+      [
+        18102,
+        "Rend Blackhand · UBRS",
+        "Won in UBRS and equipped in the latest Armory snapshot. Adds 18 healing over Worgbinder’s Treads."
+      ],
+      [
+        16729,
+        "The Beast · UBRS",
+        "Won on 20 Dec. Keep for the Soulforge shoulders quest."
+      ],
+      [
+        16726,
+        "Drakkisath · UBRS",
+        "Won on 19 Dec. Keep for the Soulforge chest quest."
+      ],
+      [
+        280009,
+        "Titanosaur · Shaper’s Terrace",
+        "Won on a Greed roll. Resistance option with no static healing."
+      ],
+      [
+        12463,
+        "Sunken Temple",
+        "Won on a Greed roll. Two-handed melee weapon, replaces both healing items."
+      ]
+    ]
+  }
+}

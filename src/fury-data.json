@@ -1,0 +1,1080 @@
+{
+  "baseline": {
+    "equipment": {
+      "Head": {
+        "name": "Golem Skull Helm",
+        "stats": {
+          "armor": 477,
+          "str": 18,
+          "sta": 18,
+          "def": 8,
+          "source": "https://www.wowhead.com/forever/item=11746/golem-skull-helm"
+        }
+      },
+      "Neck": {
+        "name": "Woven Ivy Necklace",
+        "stats": {
+          "str": 6,
+          "sta": 10,
+          "agi": 9,
+          "source": "https://www.foreverwiki.net/w/Woven_Ivy_Necklace/"
+        }
+      },
+      "Shoulders": {
+        "name": "Krol\u2019dok Warplate Pauldrons",
+        "stats": {
+          "armor": 418,
+          "sta": 14,
+          "hit": 10,
+          "source": "https://www.wowhead.com/forever/item=287014/kroldok-warplate-pauldrons"
+        }
+      },
+      "Back": {
+        "name": "Cloak of the Tidemistress",
+        "stats": {
+          "armor": 97,
+          "sta": 13,
+          "hit": 5,
+          "source": "https://www.wowhead.com/forever/item=276737/cloak-of-the-tidemistress"
+        }
+      },
+      "Chest": {
+        "name": "Warrior\u2019s Embrace",
+        "stats": {
+          "armor": 567,
+          "agi": 6,
+          "sta": 14,
+          "def": 8,
+          "dodge": 15,
+          "source": "https://www.wowhead.com/forever/item=10845/warriors-embrace"
+        }
+      },
+      "Wrists": {
+        "name": "Bracers of Valor",
+        "stats": {
+          "armor": 261,
+          "str": 7,
+          "agi": 3,
+          "sta": 14,
+          "def": 2,
+          "source": "https://www.wowhead.com/forever/item=16735/bracers-of-valor"
+        }
+      },
+      "Hands": {
+        "name": "Gauntlets of Valor",
+        "stats": {
+          "armor": 386,
+          "str": 17,
+          "agi": 3,
+          "sta": 10,
+          "def": 4,
+          "source": "https://www.wowhead.com/forever/item=16737/gauntlets-of-valor"
+        }
+      },
+      "Waist": {
+        "name": "Belt of Valor",
+        "stats": {
+          "armor": 341,
+          "str": 14,
+          "agi": 7,
+          "sta": 12,
+          "def": 6,
+          "source": "https://www.wowhead.com/forever/item=16736/belt-of-valor"
+        }
+      },
+      "Legs": {
+        "name": "Krol\u2019dok Warplate Legplates",
+        "stats": {
+          "armor": 429,
+          "str": 8,
+          "sta": 19,
+          "def": 8,
+          "source": "https://www.wowhead.com/forever/item=287013/kroldok-warplate-legplates"
+        }
+      },
+      "Feet": {
+        "name": "Cragplate Greaves",
+        "stats": {
+          "armor": 361,
+          "str": 12,
+          "sta": 12,
+          "source": "https://forevermastery.com/en/items/11919-cragplate-greaves"
+        }
+      },
+      "Ring 1": {
+        "name": "Zarmok\u2019s Plated Signet",
+        "stats": {
+          "sta": 9,
+          "bv": 11,
+          "hit": 5,
+          "source": "https://warcraft.wiki.gg/wiki/Zarmok%27s_Plated_Signet"
+        }
+      },
+      "Ring 2": {
+        "name": "Dark Iron Signet",
+        "stats": {
+          "sta": 5,
+          "ap": 14,
+          "crit": 5,
+          "source": "https://foreverdb.net/item/270119-dark-iron-signet"
+        }
+      },
+      "Trinket 1": {
+        "name": "Fingerbreaker Stamp",
+        "stats": {
+          "def": 6,
+          "source": "https://www.wowhead.com/forever/item=276743/fingerbreaker-stamp"
+        }
+      },
+      "Trinket 2": {
+        "name": "Heart of Wyrmthalak",
+        "stats": {
+          "source": "https://foreverdb.net/item/22321-heart-of-wyrmthalak"
+        }
+      },
+      "Main hand": {
+        "name": "Skullforge Reaver",
+        "stats": {
+          "dps": 41.4,
+          "speed": 2.5
+        }
+      },
+      "Ranged": {
+        "name": "Gutcutter Hatchet",
+        "stats": {
+          "dps": 29,
+          "sta": 6,
+          "ap": 12,
+          "source": "https://foreverdb.net/fr/item/274643-gutcutter-hatchet"
+        }
+      },
+      "Off hand": {
+        "name": "Greatflank Flayer",
+        "stats": {
+          "dps": 39.3,
+          "str": 5,
+          "sta": 11,
+          "def": 3,
+          "source": "https://foreverdb.net/item/281587-greatflank-flayer"
+        }
+      }
+    },
+    "initial": {
+      "lbrs": true,
+      "command": true,
+      "level": true,
+      "accept": true,
+      "valorW": true,
+      "valorB": true,
+      "valorH": true,
+      "heart": true,
+      "tidal": true,
+      "venom": true,
+      "reals": 0,
+      "mark": true,
+      "rend": true,
+      "breadth": false
+    },
+    "attunement": [
+      [
+        "lbrs",
+        "LBRS cleared",
+        "Wyrmthalak and the Urok event completed."
+      ],
+      [
+        "command",
+        "For The Horde! accepted",
+        "Warlord\u2019s Command and Eitrigg\u2019s Wisdom turned in. Thrall\u2019s quest is active at the starting snapshot."
+      ],
+      [
+        "head",
+        "UBRS 1 \u00b7 Loot Rend\u2019s head",
+        "Check your bags for the Head of Rend Blackhand before leaving the arena."
+      ],
+      [
+        "rend",
+        "Return Rend\u2019s head to Thrall",
+        "Orgrimmar, 32, 38. Pick one reward. I\u2019d take Mark of Tyranny for tanking or Blackhand\u2019s Breadth for Fury."
+      ],
+      [
+        "wind",
+        "Speak to Thrall again",
+        "Finish What the Wind Carries and take The Champion of the Horde."
+      ],
+      [
+        "myranda",
+        "Rexxar \u2192 Myranda the Hag",
+        "Find Rexxar on the Desolace road toward Feralas. Take The Testament of Rexxar to Sorrow Hill, Western Plaguelands 50.8, 77.8. Accept Oculus Illusions."
+      ],
+      [
+        "eyes",
+        "UBRS 2 \u00b7 Collect 20 Black Dragonspawn Eyes",
+        "Loot dragonkin with Oculus Illusions active. Verify 20/20 before leaving. Finish Drakkisath if you still want his drops."
+      ],
+      [
+        "disguise",
+        "Return to Myranda",
+        "Collect the Amulet of Draconic Subversion and accept Emberstrife."
+      ],
+      [
+        "ember",
+        "Take all three initial tests",
+        "Dustwallow Marsh 56.8, 87.4. Use the disguise inside Emberstrife\u2019s cave before speaking to him. Bring a group."
+      ],
+      [
+        "chron",
+        "Loot Chronalis\u2019s skull",
+        "Tanaris 64.6, 50.6 \u00b7 Outside the Caverns of Time. Do the first three skulls in any order."
+      ],
+      [
+        "scry",
+        "Loot Scryer\u2019s skull",
+        "Winterspring 53.6, 55.8 \u00b7 Deep in Mazthoril cave."
+      ],
+      [
+        "som",
+        "Loot Somnus\u2019s skull",
+        "Swamp of Sorrows \u00b7 Patrols east of the Pool of Tears."
+      ],
+      [
+        "three",
+        "Turn in all three skulls",
+        "Disguise again at Emberstrife\u2019s cave. Accept The Test of Skulls, Axtroz."
+      ],
+      [
+        "axt",
+        "Loot Axtroz\u2019s skull",
+        "Wetlands \u00b7 Patrols the road to Grim Batol."
+      ],
+      [
+        "asc",
+        "Return to Emberstrife",
+        "Use the disguise and accept Ascension\u2026 Take the Dull Drakefire Amulet to Rexxar in Desolace."
+      ],
+      [
+        "skulls",
+        "Get the final quest from Rexxar",
+        "Check that Blood of the Black Dragon Champion is in your log before entering UBRS again."
+      ],
+      [
+        "blood",
+        "UBRS 3 \u00b7 Loot Drakkisath\u2019s blood",
+        "Do a full clear. Check that you personally looted the quest blood."
+      ],
+      [
+        "amulet",
+        "Collect the Drakefire Amulet",
+        "Hand in to Rexxar. Carry the amulet in your bags for Onyxia."
+      ]
+    ],
+    "confirmedWeapons": true,
+    "confirmedReward": "mark",
+    "confirmedSoldClassRewards": [
+      "visor",
+      "flask"
+    ]
+  },
+  "items": [
+    {
+      "id": "mirah",
+      "name": "Mirah's Song",
+      "slot": "Weapon",
+      "stats": {
+        "dps": 40,
+        "speed": 1.8,
+        "str": 9,
+        "agi": 9
+      },
+      "note": "Guaranteed quest reward choice after Eva's three-stage Scholomance chain. Useful offensive off-hand replacing the saved tank weapon; finish existing quest stage rather than restart.",
+      "boss": "Doctor Theolen Krastinov, Jandice Barov, Kirtonos the Herald",
+      "activity": "Scholomance \u2014 5 players; quest turn-ins between stages",
+      "sourceURL": "https://foreverdb.net/item/15806-mirahs-song",
+      "itemId": 15806,
+      "legacy": "mirah",
+      "effect": "",
+      "preferredSlot": "Off hand"
+    },
+    {
+      "id": "skull",
+      "name": "Skullforge Reaver",
+      "slot": "Weapon",
+      "stats": {
+        "dps": 41.4,
+        "speed": 2.5
+      },
+      "note": "Loot RNG. Good starter main hand if already obtained on user's Stratholme run; do not mark owned merely from discussion.",
+      "boss": "Baron Rivendare",
+      "activity": "Stratholme Undead \u2014 5 players",
+      "sourceURL": "https://endgametools.com/en/wow-forever/items/13361",
+      "itemId": 13361,
+      "proc": true,
+      "effect": "Drains 21 Shadow damage each second for 10 seconds and heals the wielder; proc frequency unverified."
+    },
+    {
+      "id": "truestrike",
+      "name": "Truestrike Shoulders",
+      "slot": "Shoulders",
+      "stats": {
+        "armor": 129,
+        "sta": 10,
+        "hit": 15,
+        "ap": 24
+      },
+      "note": "Loot RNG. Early UBRS boss; offensive hit/AP target, not Classic tooltip's 2% hit.",
+      "boss": "Pyroguard Emberseer",
+      "activity": "Upper Blackrock Spire \u2014 10 players",
+      "sourceURL": "https://foreverdb.net/item/12927-truestrike-shoulders",
+      "itemId": 12927,
+      "effect": ""
+    },
+    {
+      "id": "battle",
+      "name": "Battleborn Armbraces",
+      "slot": "Wrists",
+      "stats": {
+        "armor": 287,
+        "hit": 10,
+        "crit": 14
+      },
+      "note": "Loot RNG. Combine with Rend quest for Blackhand's Breadth.",
+      "boss": "Warchief Rend Blackhand",
+      "activity": "Upper Blackrock Spire \u2014 10 players",
+      "sourceURL": "https://foreverdb.net/item/12936-battleborn-armbraces",
+      "itemId": 12936,
+      "legacy": "battle",
+      "effect": ""
+    },
+    {
+      "id": "pain",
+      "name": "Painweaver Band",
+      "slot": "Ring",
+      "stats": {
+        "sta": 9,
+        "crit": 14,
+        "ap": 12
+      },
+      "note": "Loot RNG. Useful full UBRS clear bonus; stats changed from Classic.",
+      "boss": "General Drakkisath",
+      "activity": "Upper Blackrock Spire \u2014 10 players",
+      "sourceURL": "https://foreverdb.net/item/13098-painweaver-band",
+      "itemId": 13098,
+      "legacy": "pain",
+      "effect": "",
+      "preferredSlot": "Ring 2"
+    },
+    {
+      "id": "breadth",
+      "name": "Blackhand's Breadth",
+      "slot": "Trinket",
+      "stats": {
+        "critPct": 1
+      },
+      "note": "Guaranteed quest reward choice. Horde: Warlord's Command \u2192 Eitrigg's Wisdom \u2192 For The Horde! (Rend). This is NOT Classic's passive 2% crit trinket.",
+      "boss": "Warchief Rend Blackhand",
+      "activity": "Horde quest chain: LBRS 5-player \u2192 UBRS 10-player",
+      "sourceURL": "https://foreverdb.net/fr/item/13965-blackhands-breadth",
+      "questSourceURL": "https://wowfwiki.com/wiki/Blackhand%27s_Breadth",
+      "itemId": 13965,
+      "proc": true,
+      "legacy": "breadth",
+      "effect": "Use: +5% crit against the marked target for 20 sec; doubled against Orcs/Ogres. 5 min cooldown.",
+      "preferredSlot": "Trinket 1"
+    },
+    {
+      "id": "cape",
+      "name": "Cape of the Black Baron",
+      "slot": "Back",
+      "stats": {
+        "armor": 45,
+        "agi": 15,
+        "ap": 20
+      },
+      "note": "Loot RNG. Same kill as Skullforge; efficient pair of Warrior targets during Paladin water run.",
+      "boss": "Baron Rivendare",
+      "activity": "Stratholme Undead \u2014 5 players",
+      "sourceURL": "https://foreverdb.net/item/13340-cape-of-the-black-baron",
+      "itemId": 13340,
+      "effect": ""
+    },
+    {
+      "id": "ford",
+      "name": "Mark of Fordring",
+      "slot": "Neck",
+      "stats": {
+        "crit": 14,
+        "ap": 26
+      },
+      "note": "Guaranteed choice from In Dreams. Starts with Tirion outdoor quests; Of Forgotten Memories is an elite ambush and painting requires Stratholme Living. Do not label whole chain solo. Shared chain can give Paladin Fordring's Seal separately.",
+      "boss": "Painting behind twin-moons painting in Archivist Galford's room; final Taelan escort",
+      "activity": "Tirion chain \u2014 outdoor preparation, elite help, Stratholme Living 5-player step",
+      "sourceURL": "https://foreverdb.net/item/15411-mark-of-fordring",
+      "questSourceURL": "https://eternadex.com/en/quests/5944/",
+      "itemId": 15411,
+      "effect": ""
+    },
+    {
+      "id": "blackstone",
+      "name": "Blackstone Ring",
+      "slot": "Ring",
+      "stats": {
+        "sta": 6,
+        "hit": 10,
+        "ap": 20
+      },
+      "note": "Loot RNG. Low-level dungeon does not imply solo feasibility for a newly geared Fury Warrior; use a group, or cautious duo only if capable. Unique ring.",
+      "boss": "Princess Theradras",
+      "activity": "Maraudon \u2014 group Princess run",
+      "sourceURL": "https://outof.games/realms/forever/item/17713-blackstone-ring/",
+      "itemId": 17713,
+      "effect": "",
+      "preferredSlot": "Ring 2"
+    },
+    {
+      "id": "visor",
+      "name": "Fury Visor",
+      "slot": "Head",
+      "stats": {
+        "armor": 445,
+        "str": 18,
+        "crit": 14,
+        "hit": 10
+      },
+      "note": "Guaranteed Voodoo Feathers reward. Current Forever guides report all three class rewards, not Classic choose-one. Outdoor prep solo; feather minibosses require Sunken Temple group. Check completed quest state before recommending again.",
+      "boss": "Six Atal'ai troll guardians",
+      "activity": "Warrior class chain \u2192 Sunken Temple \u2014 5 players",
+      "sourceURL": "https://www.foreverwiki.net/w/Fury_Visor/",
+      "questSourceURL": "https://www.icy-veins.com/wow-forever/warrior-class-quests",
+      "itemId": 20521,
+      "effect": ""
+    },
+    {
+      "id": "lion",
+      "name": "Lionheart Helm",
+      "slot": "Head",
+      "stats": {
+        "armor": 565,
+        "str": 18,
+        "crit": 28,
+        "hit": 20
+      },
+      "note": "Guaranteed crafted/AH item if available and affordable. Optional later investment; never gate dungeon participation or prioritize over multiple cheap upgrades. Buyer need not be a blacksmith.",
+      "boss": "Blacksmith craft / Auction House",
+      "activity": "Independent purchase or commission",
+      "sourceURL": "https://foreverdb.net/item/12640-lionheart-helm",
+      "itemId": 12640,
+      "effect": ""
+    },
+    {
+      "id": "devilHands",
+      "name": "Devilsaur Gauntlets",
+      "slot": "Hands",
+      "stats": {
+        "armor": 103,
+        "sta": 9,
+        "ap": 28,
+        "crit": 14
+      },
+      "note": "Guaranteed craft/AH. Consider together with leggings for 2-piece hit bonus; compare total price and both current slots. No profession required to wear.",
+      "boss": "Leatherworking craft / Auction House",
+      "activity": "Independent purchase or commission",
+      "sourceURL": "https://foreverdb.net/item/15063-devilsaur-gauntlets",
+      "setSourceURL": "https://foreverdb.net/set/143",
+      "setBonus": {
+        "pieces": 2,
+        "hitPercent": 2
+      },
+      "itemId": 15063,
+      "set": {
+        "pieces": 2,
+        "hitPercent": 2
+      },
+      "effect": ""
+    },
+    {
+      "id": "devilLegs",
+      "name": "Devilsaur Leggings",
+      "slot": "Legs",
+      "stats": {
+        "armor": 148,
+        "sta": 12,
+        "ap": 46,
+        "crit": 14
+      },
+      "note": "Guaranteed craft/AH. With Devilsaur Gauntlets, verified current set tooltip says +2.0% hit; do not double count set bonus on each piece.",
+      "boss": "Leatherworking craft / Auction House",
+      "activity": "Independent purchase or commission",
+      "sourceURL": "https://metabot.gg/en/wow-forever/items/devilsaur-leggings",
+      "setSourceURL": "https://foreverdb.net/set/143",
+      "setBonus": {
+        "pieces": 2,
+        "hitPercent": 2
+      },
+      "itemId": 15062,
+      "set": {
+        "pieces": 2,
+        "hitPercent": 2
+      },
+      "effect": ""
+    },
+    {
+      "id": "omokk",
+      "name": "Omokk's Girth Restrainer",
+      "slot": "Waist",
+      "stats": {
+        "armor": 353,
+        "str": 14,
+        "sta": 9,
+        "crit": 14
+      },
+      "note": "Guaranteed quest reward choice, NOT a direct Omokk drop. Horde Warlord's Command: kill Omokk, Voone, Wyrmthalak and collect Important Blackrock Documents. Advances Blackhand's Breadth/Onyxia chain.",
+      "boss": "Highlord Omokk, War Master Voone, Overlord Wyrmthalak",
+      "activity": "Lower Blackrock Spire \u2014 5 players",
+      "sourceURL": "https://foreverdb.net/es/item/13959-omokks-girth-restrainer",
+      "questSourceURL": "https://wowfwiki.com/wiki/Warlord%27s_Command",
+      "itemId": 13959,
+      "effect": ""
+    },
+    {
+      "id": "crow",
+      "name": "Blackcrow",
+      "slot": "Ranged",
+      "stats": {
+        "speed": 3.2,
+        "agi": 3,
+        "hit": 9
+      },
+      "note": "Loot RNG. For Fury its global agility/hit matter more than ranged DPS. Add Vosh'gajin stop during Warlord's Command run.",
+      "boss": "Shadow Hunter Vosh'gajin",
+      "activity": "Lower Blackrock Spire \u2014 5 players",
+      "sourceURL": "https://foreverdb.net/item/12651-blackcrow",
+      "itemId": 12651,
+      "effect": ""
+    },
+    {
+      "id": "windboots",
+      "name": "Windreaver Greaves",
+      "slot": "Feet",
+      "stats": {
+        "armor": 247,
+        "agi": 20,
+        "hit": 10
+      },
+      "note": "Loot RNG. One group member needs Blood of Innocents for Kirtonos summon. Eva quest progression is required for Mirah reward, not ordinary Kirtonos loot.",
+      "boss": "Kirtonos the Herald",
+      "activity": "Scholomance \u2014 5 players",
+      "sourceURL": "https://foreverdb.net/item/13967-windreaver-greaves",
+      "itemId": 13967,
+      "effect": ""
+    },
+    {
+      "id": "cadaver",
+      "name": "Cadaverous Armor",
+      "slot": "Chest",
+      "stats": {
+        "armor": 172,
+        "sta": 10,
+        "ap": 60
+      },
+      "note": "Loot RNG. Opportunistic offensive chest on Scholomance runs, not a mandatory dedicated farm. Forever removed Classic's 8str/8agi.",
+      "boss": "Lord Alexei Barov, Doctor Theolen Krastinov, Lady Illucia Barov (confirmed listed sources)",
+      "activity": "Scholomance \u2014 5 players",
+      "sourceURL": "https://foreverdb.net/item/14637-cadaverous-armor",
+      "itemId": 14637,
+      "effect": ""
+    },
+    {
+      "id": "savage",
+      "name": "Savage Gladiator Chain",
+      "slot": "Chest",
+      "stats": {
+        "armor": 369,
+        "str": 16,
+        "agi": 14,
+        "sta": 18,
+        "critPct": 1.5
+      },
+      "note": "Optional later RNG farm: random arena boss plus item drop. Do not block starting Fury or raids on this chest. Forever crit differs from Classic.",
+      "boss": "Gorosh the Dervish \u2014 Ring of Law",
+      "activity": "Blackrock Depths arena \u2014 5 players",
+      "sourceURL": "https://endgametools.com/en/wow-forever/items/11726",
+      "itemId": 11726,
+      "effect": ""
+    },
+    {
+      "id": "justice",
+      "name": "Hand of Justice",
+      "slot": "Trinket",
+      "stats": {
+        "ap": 12
+      },
+      "note": "Optional loot RNG trinket. Emperor source verified; do not advertise Classic's 20AP/2% or farm Angerforge based on old phase guides.",
+      "boss": "Emperor Dagran Thaurissan",
+      "activity": "Blackrock Depths Emperor \u2014 5 players",
+      "sourceURL": "https://foreverdb.net/item/11815-hand-of-justice",
+      "itemId": 11815,
+      "proc": true,
+      "effect": "Extra-attack proc is three times as likely against Dwarves.",
+      "preferredSlot": "Trinket 1"
+    },
+    {
+      "id": "flask",
+      "name": "Diamond Flask",
+      "slot": "Trinket",
+      "stats": {},
+      "note": "Guaranteed alongside Fury Visor per current class guides. Starter utility option; substantially changed from Classic. Use before pull for the Strength buff.",
+      "boss": "Six Atal'ai troll guardians",
+      "activity": "Voodoo Feathers \u2014 Sunken Temple 5-player step",
+      "sourceURL": "https://foreverdb.net/item/20130-diamond-flask",
+      "questSourceURL": "https://www.icy-veins.com/wow-forever/warrior-class-quests",
+      "itemId": 20130,
+      "proc": true,
+      "effect": "Channel restores 1120 health over 5 seconds; finish channel to gain 20 Strength for 1 minute.",
+      "preferredSlot": "Trinket 1"
+    },
+    {
+      "id": "dalMain",
+      "name": "Dal'Rend's Sacred Charge",
+      "slot": "Weapon",
+      "stats": {
+        "dps": 41.4,
+        "speed": 2.8,
+        "str": 4,
+        "crit": 14
+      },
+      "handRestriction": "Main hand only",
+      "setBonus": {
+        "pieces": 2,
+        "attackPower": 50
+      },
+      "note": "Loot RNG. Slow offensive main hand; pair with Tribal Guardian for +50AP once. Main hand restriction means it cannot become off-hand after a later upgrade.",
+      "boss": "Warchief Rend Blackhand",
+      "activity": "Upper Blackrock Spire \u2014 10 players",
+      "sourceURL": "https://foreverdb.net/item/12940-dalrends-sacred-charge",
+      "setSourceURL": "https://wow-forever.gg/db/sets/41-dal-rend-s-arms/",
+      "itemId": 12940,
+      "hand": "Main hand",
+      "set": {
+        "pieces": 2,
+        "attackPower": 50
+      },
+      "effect": ""
+    },
+    {
+      "id": "dalOff",
+      "name": "Dal'Rend's Tribal Guardian",
+      "slot": "Weapon",
+      "stats": {
+        "dps": 41.4,
+        "speed": 1.8,
+        "armor": 100,
+        "def": 7
+      },
+      "handRestriction": "Off hand only",
+      "setBonus": {
+        "pieces": 2,
+        "attackPower": 50
+      },
+      "note": "Loot RNG. Biggest Fury benefit is paired +50AP set bonus. Without Sacred Charge, compare against Mirah rather than automatically replace offensive stats with defense.",
+      "boss": "Warchief Rend Blackhand",
+      "activity": "Upper Blackrock Spire \u2014 10 players",
+      "sourceURL": "https://foreverdb.net/item/12939-dalrends-tribal-guardian",
+      "setSourceURL": "https://wow-forever.gg/db/sets/41-dal-rend-s-arms/",
+      "itemId": 12939,
+      "hand": "Off hand",
+      "set": {
+        "pieces": 2,
+        "attackPower": 50
+      },
+      "effect": ""
+    },
+    {
+      "id": "howler",
+      "name": "Howler's Furs",
+      "slot": "Back",
+      "stats": {
+        "armor": 46,
+        "sta": 8,
+        "ap": 28,
+        "hit": 10
+      },
+      "cost": {
+        "currency": "Tarnished Undermine Real",
+        "amount": 75,
+        "verified": true
+      },
+      "note": "Guaranteed vendor purchase once currency held. Visit Pix independently; earning missing Reals is group dungeon content, not a solo farm. Compare cloak improvement vs ring before spending.",
+      "boss": "Pix Xizzix, Booty Bay, Stranglethorn Vale (28.4,75.8)",
+      "activity": "Independent vendor visit; group dungeon currency",
+      "sourceURL": "https://foreverdb.net/fr/item/272414-howlers-furs",
+      "itemId": 272414,
+      "effect": ""
+    },
+    {
+      "id": "waist",
+      "name": "Valiant's Waistguard",
+      "slot": "Waist",
+      "stats": {
+        "armor": 385,
+        "agi": 24,
+        "str": 14,
+        "sta": 11
+      },
+      "classRestriction": "Warrior",
+      "cost": {
+        "currency": "Tarnished Undermine Real",
+        "amount": 100,
+        "verified": true
+      },
+      "note": "Guaranteed vendor purchase at level60. If Omokk belt already owned, prioritize stronger cloak/ring gaps first; no hit on this belt. Earning missing currency requires dungeon groups.",
+      "boss": "Pix Xizzix, Booty Bay, Stranglethorn Vale (28.4,75.8)",
+      "activity": "Independent vendor visit; group dungeon currency",
+      "sourceURL": "https://foreverdb.net/item/272403-valiants-waistguard",
+      "itemId": 272403,
+      "effect": ""
+    },
+    {
+      "id": "signet",
+      "name": "Cutthroat's Signet",
+      "slot": "Ring",
+      "stats": {
+        "agi": 14,
+        "sta": 8,
+        "hit": 10
+      },
+      "unique": true,
+      "cost": {
+        "currency": "Tarnished Undermine Real",
+        "amount": 75,
+        "verified": true
+      },
+      "note": "Guaranteed vendor purchase at level60, unique. Compare against weakest current ring; not automatically better than Blackstone for every Fury setup. Earning missing currency requires dungeon groups.",
+      "boss": "Pix Xizzix, Booty Bay, Stranglethorn Vale (28.4,75.8)",
+      "activity": "Independent vendor visit; group dungeon currency",
+      "sourceURL": "https://foreverdb.net/item/272408-cutthroats-signet",
+      "itemId": 272408,
+      "effect": "",
+      "preferredSlot": "Ring 2"
+    },
+    {
+      "id": "greatflank",
+      "name": "Greatflank Flayer",
+      "slot": "Weapon",
+      "stats": {
+        "dps": 39.3,
+        "speed": 2.3,
+        "str": 5,
+        "sta": 11,
+        "def": 3
+      },
+      "sourceURL": "https://foreverdb.net/item/281587-greatflank-flayer",
+      "note": "Owned starting sword; usable Fury off-hand.",
+      "effect": ""
+    },
+    {
+      "id": "heart",
+      "name": "Heart of Wyrmthalak",
+      "slot": "Trinket",
+      "stats": {},
+      "proc": true,
+      "legacy": "heart",
+      "sourceURL": "https://foreverdb.net/item/22321-heart-of-wyrmthalak",
+      "note": "Retain your existing damage-proc trinket; no repeat farm required.",
+      "effect": "",
+      "preferredSlot": "Trinket 1"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ubrs",
+      "title": "UBRS \u00b7 trinket, weapons & hit",
+      "priority": 10,
+      "size": "10+ group",
+      "location": "Blackrock Mountain \u00b7 Emberseer \u2192 Rend \u2192 Drakkisath",
+      "loot": "Quest guaranteed \u00b7 drops RNG",
+      "targets": [
+        "breadth",
+        "truestrike",
+        "battle",
+        "dalMain",
+        "dalOff",
+        "pain"
+      ],
+      "next": "Use your accepted For The Horde! quest: kill Rend, loot his head, then take Blackhand\u2019s Breadth from Thrall.",
+      "prereqs": "One member can open UBRS with Seal of Ascension. Your completed Onyxia attunement is not required. Rend\u2019s head requires the active quest.",
+      "steps": [
+        "Check your existing head / reward flags; do not restart LBRS if For The Horde! is already accepted.",
+        "Emberseer: Truestrike. Rend: both Dal\u2019Rend swords and Battleborn. Full clear: Painweaver from Drakkisath.",
+        "Dal\u2019Rend off-hand is chiefly attractive with the main-hand for +50 AP; compare before replacing Mirah.",
+        "After turn-in, keep progressing Onyxia separately if you want raid access."
+      ],
+      "partners": [
+        {
+          "id": "reed",
+          "name": "Briarwood Reed",
+          "boss": "Jed Runewatcher (rare)"
+        }
+      ],
+      "source": "https://wowfwiki.com/wiki/Blackhand%27s_Breadth"
+    },
+    {
+      "id": "mirah",
+      "title": "Scholomance \u00b7 secure your off-hand",
+      "priority": 20,
+      "size": "5-player",
+      "location": "Caer Darrow \u00b7 Eva Sarkhoff; Scholomance",
+      "loot": "Mirah guaranteed \u00b7 other drops RNG",
+      "targets": [
+        "mirah",
+        "windboots",
+        "cadaver"
+      ],
+      "next": "Check Eva\u2019s current quest before entering; plan the required return trips.",
+      "prereqs": "One Skeleton Key holder/opener. Blood of Innocents for Kirtonos. Eva\u2019s quest chain gates Mirah, not the boss\u2019s ordinary loot.",
+      "steps": [
+        "Doctor Theolen Krastinov + burn both remains \u2192 return Eva \u2192 Jandice Barov's bag \u2192 return Eva \u2192 accept Kirtonos quest, keep supplied Blood of Innocents, summon/kill Kirtonos \u2192 return Eva and choose Mirah. Order requires return trips; do not promise one ordinary clear.",
+        "Windreaver Greaves: Kirtonos. Cadaverous Armor: Doctor / Barov bosses.",
+        "Finish the active quest stage, return to Eva and accept the next. A normal one-way clear does not complete the entire chain."
+      ],
+      "partners": [
+        {
+          "id": "loom",
+          "name": "Loomguard Armbraces",
+          "boss": "Kirtonos"
+        }
+      ],
+      "source": "https://questing.wiki/wow-forever/quests/series/5382/"
+    },
+    {
+      "id": "voodoo",
+      "title": "Warrior class quest \u00b7 Fury helm",
+      "priority": 30,
+      "size": "Solo",
+      "location": "Fallen Hero of the Horde \u00b7 Swamp of Sorrows / Blasted Lands border",
+      "loot": "Guaranteed quest rewards",
+      "targets": [
+        "visor",
+        "flask"
+      ],
+      "next": "Complete the outdoor class-quest preparation and accept Voodoo Feathers.",
+      "prereqs": "Level 50+ Warrior; confirm whether this one-time class chain is already completed.",
+      "steps": [
+        "A Troubled Spirit from Warrior trainer \u2192 Fallen Hero of the Horde at Swamp of Sorrows/Blasted Lands border \u2192 Warrior Kinship (7 Helboars) \u2192 War on the Shadowsworn (20 Adepts, 10 Cultists, 20 Thugs) \u2192 accept Voodoo Feathers.",
+        "STOP solo preparation once Voodoo Feathers is accepted. Its next step is a 5-player Sunken Temple run.",
+        "Sunken Temple: loot 2 Amber feathers (Gasher/Zul'Lor), 2 Blue (Hukku/Mijan), 2 Green (Zolo/Loro). Return Fallen Hero. Current Forever guides say all three rewards granted."
+      ],
+      "partners": [],
+      "source": "https://www.icy-veins.com/wow-forever/warrior-class-quests"
+    },
+    {
+      "id": "strat",
+      "title": "Stratholme Undead \u00b7 cloak & water",
+      "priority": 40,
+      "size": "5-player",
+      "location": "Service Entrance \u00b7 Baron Rivendare",
+      "loot": "Loot RNG",
+      "targets": [
+        "cape",
+        "skull"
+      ],
+      "next": "Clear to Baron for the cloak. Skullforge is already your confirmed main hand.",
+      "prereqs": "One Key to the City holder or 300 lockpicking; otherwise enter via Main Gate and get Barthilas\u2019s key.",
+      "steps": [
+        "Clear all three ziggurats and their acolytes, then abominations, Ramstein, waves and Baron.",
+        "Paladin personally loots five Holy Water from crates for the mount chain; crate contents vary.",
+        "All players through gates before pulling Ramstein / Baron."
+      ],
+      "partners": [
+        {
+          "id": "animated",
+          "name": "Animated Chain Necklace",
+          "boss": "Ramstein"
+        }
+      ],
+      "source": "https://bulwarkguides.com/wow-forever/dungeons/stratholme-undead-guide/"
+    },
+    {
+      "id": "fordring",
+      "title": "Tirion\u2019s chain \u00b7 an offensive necklace",
+      "priority": 50,
+      "size": "Solo",
+      "location": "Tirion Fordring \u00b7 western Eastern Plaguelands",
+      "loot": "Guaranteed final quest choice",
+      "targets": [
+        "ford"
+      ],
+      "next": "Do Tirion\u2019s three outdoor hunts and Redemption; stop before the grave ambush.",
+      "prereqs": "Level 52+; resume your current chain stage. Painting is Stratholme Living, not Undead.",
+      "steps": [
+        "Tirion's Demon Dogs, Blood Tinged Skies and Carrion Grubbage \u2192 Redemption. Later travel/flag steps mostly outdoor.",
+        "Of Forgotten Memories grave ambush requires help; follow Of Lost Honor \u2192 Renfray \u2192 accept actual painting-objective Of Love and Family \u2192 Stratholme Living Galford room painting \u2192 Tirion \u2192 Find Myranda \u2192 Scarlet Subterfuge \u2192 In Dreams escort \u2192 choose Mark. Paladin separately chooses Fordring's Seal.",
+        "Choose Mark of Fordring for Fury. The Paladin separately chooses Fordring\u2019s Seal."
+      ],
+      "partners": [
+        {
+          "id": "ford",
+          "name": "Fordring\u2019s Seal",
+          "boss": "In Dreams quest chain"
+        }
+      ],
+      "source": "https://eternadex.com/en/quests/5944/"
+    },
+    {
+      "id": "lbrs",
+      "title": "LBRS \u00b7 ranged hit and quest cleanup",
+      "priority": 60,
+      "size": "5-player",
+      "location": "Blackrock Mountain \u00b7 Vosh\u2019gajin; Omokk / Voone / Wyrmthalak",
+      "loot": "Quest guaranteed \u00b7 Blackcrow RNG",
+      "targets": [
+        "crow",
+        "omokk"
+      ],
+      "next": "Include Shadow Hunter Vosh\u2019gajin for Blackcrow; only pursue the belt if Warlord\u2019s Command is unfinished.",
+      "prereqs": "No raid attunement. Important Blackrock Documents and Warlord\u2019s Command are needed for the belt reward.",
+      "steps": [
+        "LBRS kill Omokk/Voone/Wyrmthalak + floor-loot Important Blackrock Documents \u2192 turn in for Omokk belt choice \u2192 Eitrigg's Wisdom \u2192 Thrall's For The Horde! \u2192 UBRS Rend's head \u2192 Thrall for Blackhand trinket choice.",
+        "Your starting save already completed Warlord\u2019s Command; its belt is not a repeatable reward.",
+        "Blackcrow\u2019s hit/agility benefit Fury; ranged weapon DPS does not improve your melee attacks."
+      ],
+      "partners": [],
+      "source": "https://wowfwiki.com/wiki/Warlord%27s_Command"
+    },
+    {
+      "id": "mara",
+      "title": "Maraudon \u00b7 fill a weak ring slot",
+      "priority": 70,
+      "size": "5-player",
+      "location": "Inner Maraudon \u00b7 Princess Theradras",
+      "loot": "Loot RNG",
+      "targets": [
+        "blackstone"
+      ],
+      "next": "Run Princess for Blackstone Ring if a ring slot still lacks useful offensive stats.",
+      "prereqs": "Inner shortcut requires someone with Scepter of Celebras; otherwise take the longer entrance route.",
+      "steps": [
+        "Use a group for the Princess route. This is not assumed soloable in your starting Fury gear.",
+        "Compare against both current rings; only one Blackstone Ring can be equipped."
+      ],
+      "partners": [],
+      "source": "https://outof.games/realms/forever/item/17713-blackstone-ring/"
+    },
+    {
+      "id": "vendor-howler",
+      "title": "Reals \u00b7 guaranteed cloak",
+      "priority": 80,
+      "size": "Solo",
+      "location": "Pix Xizzix \u00b7 Booty Bay",
+      "loot": "Guaranteed purchase",
+      "targets": [
+        "howler"
+      ],
+      "next": "Check your balance; buy only when you have 75 Tarnished Undermine Reals.",
+      "prereqs": "Level 60 and 75 Reals already held for a solo purchase.",
+      "steps": [
+        "Earning missing Reals requires eligible dungeon boss kills with a group; an instance reset does not reset daily eligibility.",
+        "Choose runs that also offer your remaining gear upgrades. Compare cloak and ring before committing to the belt."
+      ],
+      "partners": [],
+      "source": "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+    },
+    {
+      "id": "vendor-signet",
+      "title": "Reals \u00b7 guaranteed ring",
+      "priority": 80,
+      "size": "Solo",
+      "location": "Pix Xizzix \u00b7 Booty Bay",
+      "loot": "Guaranteed purchase",
+      "targets": [
+        "signet"
+      ],
+      "next": "Check your balance; buy only when you have 75 Tarnished Undermine Reals.",
+      "prereqs": "Level 60 and 75 Reals already held for a solo purchase.",
+      "steps": [
+        "Earning missing Reals requires eligible dungeon boss kills with a group; an instance reset does not reset daily eligibility.",
+        "Choose runs that also offer your remaining gear upgrades. Compare cloak and ring before committing to the belt."
+      ],
+      "partners": [],
+      "source": "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+    },
+    {
+      "id": "vendor-waist",
+      "title": "Reals \u00b7 guaranteed belt",
+      "priority": 85,
+      "size": "Solo",
+      "location": "Pix Xizzix \u00b7 Booty Bay",
+      "loot": "Guaranteed purchase",
+      "targets": [
+        "waist"
+      ],
+      "next": "Check your balance; buy only when you have 100 Tarnished Undermine Reals.",
+      "prereqs": "Level 60 and 100 Reals already held for a solo purchase.",
+      "steps": [
+        "Earning missing Reals requires eligible dungeon boss kills with a group; an instance reset does not reset daily eligibility.",
+        "Choose runs that also offer your remaining gear upgrades. Compare cloak and ring before committing to the belt."
+      ],
+      "partners": [],
+      "source": "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+    },
+    {
+      "id": "devilsaur",
+      "title": "Optional craft \u00b7 Devilsaur pair",
+      "priority": 90,
+      "size": "Solo",
+      "location": "Auction House / Leatherworker",
+      "loot": "Guaranteed purchase",
+      "targets": [
+        "devilHands",
+        "devilLegs"
+      ],
+      "next": "Compare the total price of gloves plus leggings; buy only if it fits your budget.",
+      "prereqs": "Finished items or a crafter. No Leatherworking required to wear them.",
+      "steps": [
+        "The pair adds +2% hit only while BOTH pieces are equipped; do not count the bonus twice.",
+        "Keep existing gear if expensive. These are upgrades to price, not requirements for dungeon entry."
+      ],
+      "partners": [],
+      "source": "https://foreverdb.net/set/143"
+    },
+    {
+      "id": "lion",
+      "title": "Later craft \u00b7 Lionheart Helm",
+      "priority": 100,
+      "size": "Solo",
+      "location": "Auction House / Blacksmith",
+      "loot": "Guaranteed purchase",
+      "targets": [
+        "lion"
+      ],
+      "next": "Price a finished helm after cheaper gaps are covered.",
+      "prereqs": "Gold budget and a listing or crafter; no Blacksmithing required to wear it.",
+      "steps": [
+        "Fury Visor is a useful guaranteed alternative while saving.",
+        "Do not delay dungeon runs waiting for this craft."
+      ],
+      "partners": [],
+      "source": "https://foreverdb.net/item/12640-lionheart-helm"
+    },
+    {
+      "id": "brd",
+      "title": "Later farm \u00b7 BRD damage options",
+      "priority": 110,
+      "size": "5-player",
+      "location": "Ring of Law / Emperor Dagran Thaurissan",
+      "loot": "Loot RNG \u00b7 optional",
+      "targets": [
+        "savage",
+        "justice"
+      ],
+      "next": "Add these targets to a BRD run when its route already suits you.",
+      "prereqs": "Emperor route: Shadowforge Key holder/opener. Arena alone does not require the Emperor route.",
+      "steps": [
+        "Savage Gladiator Chain: random arena boss Gorosh, then a separate item roll.",
+        "Hand of Justice: Emperor. Keep Heart of Wyrmthalak; compare trinket uses rather than discarding it.",
+        "Both are optional farms; do not block Fury play on either drop."
+      ],
+      "partners": [],
+      "source": "https://foreverdb.net/item/11815-hand-of-justice"
+    }
+  ],
+  "verifiedDate": "2026-12-14"
+}

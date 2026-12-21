@@ -1,0 +1,271 @@
+{
+  "equipment": {
+    "Head": {
+      "name": "Golem Skull Helm",
+      "stats": {
+        "armor": 477,
+        "str": 18,
+        "sta": 18,
+        "def": 8,
+        "source": "https://www.wowhead.com/forever/item=11746/golem-skull-helm"
+      }
+    },
+    "Neck": {
+      "name": "Woven Ivy Necklace",
+      "stats": {
+        "str": 6,
+        "sta": 10,
+        "agi": 9,
+        "source": "https://www.foreverwiki.net/w/Woven_Ivy_Necklace/"
+      }
+    },
+    "Shoulders": {
+      "name": "Krol\u2019dok Warplate Pauldrons",
+      "stats": {
+        "armor": 418,
+        "sta": 14,
+        "hit": 10,
+        "source": "https://www.wowhead.com/forever/item=287014/kroldok-warplate-pauldrons"
+      }
+    },
+    "Back": {
+      "name": "Cloak of the Tidemistress",
+      "stats": {
+        "armor": 97,
+        "sta": 13,
+        "hit": 5,
+        "source": "https://www.wowhead.com/forever/item=276737/cloak-of-the-tidemistress"
+      }
+    },
+    "Chest": {
+      "name": "Warrior\u2019s Embrace",
+      "stats": {
+        "armor": 567,
+        "agi": 6,
+        "sta": 14,
+        "def": 8,
+        "dodge": 15,
+        "source": "https://www.wowhead.com/forever/item=10845/warriors-embrace"
+      }
+    },
+    "Wrists": {
+      "name": "Bracers of Valor",
+      "stats": {
+        "armor": 261,
+        "str": 7,
+        "agi": 3,
+        "sta": 14,
+        "def": 2,
+        "source": "https://www.wowhead.com/forever/item=16735/bracers-of-valor"
+      }
+    },
+    "Hands": {
+      "name": "Gauntlets of Valor",
+      "stats": {
+        "armor": 386,
+        "str": 17,
+        "agi": 3,
+        "sta": 10,
+        "def": 4,
+        "source": "https://www.wowhead.com/forever/item=16737/gauntlets-of-valor"
+      }
+    },
+    "Waist": {
+      "name": "Belt of Valor",
+      "stats": {
+        "armor": 341,
+        "str": 14,
+        "agi": 7,
+        "sta": 12,
+        "def": 6,
+        "source": "https://www.wowhead.com/forever/item=16736/belt-of-valor"
+      }
+    },
+    "Legs": {
+      "name": "Krol\u2019dok Warplate Legplates",
+      "stats": {
+        "armor": 429,
+        "str": 8,
+        "sta": 19,
+        "def": 8,
+        "source": "https://www.wowhead.com/forever/item=287013/kroldok-warplate-legplates"
+      }
+    },
+    "Feet": {
+      "name": "Cragplate Greaves",
+      "stats": {
+        "armor": 361,
+        "str": 12,
+        "sta": 12,
+        "source": "https://forevermastery.com/en/items/11919-cragplate-greaves"
+      }
+    },
+    "Ring 1": {
+      "name": "Zarmok\u2019s Plated Signet",
+      "stats": {
+        "sta": 9,
+        "bv": 11,
+        "hit": 5,
+        "source": "https://warcraft.wiki.gg/wiki/Zarmok%27s_Plated_Signet"
+      }
+    },
+    "Ring 2": {
+      "name": "Dark Iron Signet",
+      "stats": {
+        "sta": 5,
+        "ap": 14,
+        "crit": 5,
+        "source": "https://foreverdb.net/item/270119-dark-iron-signet"
+      }
+    },
+    "Trinket 1": {
+      "name": "Fingerbreaker Stamp",
+      "stats": {
+        "def": 6,
+        "source": "https://www.wowhead.com/forever/item=276743/fingerbreaker-stamp"
+      }
+    },
+    "Trinket 2": {
+      "name": "Heart of Wyrmthalak",
+      "stats": {
+        "source": "https://foreverdb.net/item/22321-heart-of-wyrmthalak"
+      }
+    },
+    "Main hand": {
+      "name": "Skullforge Reaver",
+      "stats": {
+        "dps": 41.4,
+        "speed": 2.5
+      }
+    },
+    "Ranged": {
+      "name": "Gutcutter Hatchet",
+      "stats": {
+        "dps": 29,
+        "sta": 6,
+        "ap": 12,
+        "source": "https://foreverdb.net/fr/item/274643-gutcutter-hatchet"
+      }
+    },
+    "Off hand": {
+      "name": "Greatflank Flayer",
+      "stats": {
+        "dps": 39.3,
+        "str": 5,
+        "sta": 11,
+        "def": 3,
+        "source": "https://foreverdb.net/item/281587-greatflank-flayer"
+      }
+    }
+  },
+  "initial": {
+    "lbrs": true,
+    "command": true,
+    "level": true,
+    "accept": true,
+    "valorW": true,
+    "valorB": true,
+    "valorH": true,
+    "heart": true,
+    "tidal": true,
+    "venom": true,
+    "reals": 0,
+    "mark": true,
+    "rend": true,
+    "breadth": false
+  },
+  "attunement": [
+    [
+      "lbrs",
+      "LBRS cleared",
+      "Wyrmthalak and the Urok event completed."
+    ],
+    [
+      "command",
+      "For The Horde! accepted",
+      "Warlord\u2019s Command and Eitrigg\u2019s Wisdom turned in. Thrall\u2019s quest is active at the starting snapshot."
+    ],
+    [
+      "head",
+      "UBRS 1 \u00b7 Loot Rend\u2019s head",
+      "Check your bags for the Head of Rend Blackhand before leaving the arena."
+    ],
+    [
+      "rend",
+      "Return Rend\u2019s head to Thrall",
+      "Orgrimmar, 32, 38. Pick one reward. I\u2019d take Mark of Tyranny for tanking or Blackhand\u2019s Breadth for Fury."
+    ],
+    [
+      "wind",
+      "Speak to Thrall again",
+      "Finish What the Wind Carries and take The Champion of the Horde."
+    ],
+    [
+      "myranda",
+      "Rexxar \u2192 Myranda the Hag",
+      "Find Rexxar on the Desolace road toward Feralas. Take The Testament of Rexxar to Sorrow Hill, Western Plaguelands 50.8, 77.8. Accept Oculus Illusions."
+    ],
+    [
+      "eyes",
+      "UBRS 2 \u00b7 Collect 20 Black Dragonspawn Eyes",
+      "Loot dragonkin with Oculus Illusions active. Verify 20/20 before leaving. Finish Drakkisath if you still want his drops."
+    ],
+    [
+      "disguise",
+      "Return to Myranda",
+      "Collect the Amulet of Draconic Subversion and accept Emberstrife."
+    ],
+    [
+      "ember",
+      "Take all three initial tests",
+      "Dustwallow Marsh 56.8, 87.4. Use the disguise inside Emberstrife\u2019s cave before speaking to him. Bring a group."
+    ],
+    [
+      "chron",
+      "Loot Chronalis\u2019s skull",
+      "Tanaris 64.6, 50.6 \u00b7 Outside the Caverns of Time. Do the first three skulls in any order."
+    ],
+    [
+      "scry",
+      "Loot Scryer\u2019s skull",
+      "Winterspring 53.6, 55.8 \u00b7 Deep in Mazthoril cave."
+    ],
+    [
+      "som",
+      "Loot Somnus\u2019s skull",
+      "Swamp of Sorrows \u00b7 Patrols east of the Pool of Tears."
+    ],
+    [
+      "three",
+      "Turn in all three skulls",
+      "Disguise again at Emberstrife\u2019s cave. Accept The Test of Skulls, Axtroz."
+    ],
+    [
+      "axt",
+      "Loot Axtroz\u2019s skull",
+      "Wetlands \u00b7 Patrols the road to Grim Batol."
+    ],
+    [
+      "asc",
+      "Return to Emberstrife",
+      "Use the disguise and accept Ascension\u2026 Take the Dull Drakefire Amulet to Rexxar in Desolace."
+    ],
+    [
+      "skulls",
+      "Get the final quest from Rexxar",
+      "Check that Blood of the Black Dragon Champion is in your log before entering UBRS again."
+    ],
+    [
+      "blood",
+      "UBRS 3 \u00b7 Loot Drakkisath\u2019s blood",
+      "Do a full clear. Check that you personally looted the quest blood."
+    ],
+    [
+      "amulet",
+      "Collect the Drakefire Amulet",
+      "Hand in to Rexxar. Carry the amulet in your bags for Onyxia."
+    ]
+  ],
+  "confirmedWeapons": true,
+  "confirmedReward": "mark"
+}

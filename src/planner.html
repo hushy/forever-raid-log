@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forever Raid Log · Warrior & Holy</title>
+<style>/*BASE*/
+:root{color-scheme:dark;scrollbar-gutter:stable}html:has(dialog[open]){overflow:hidden}
+body{max-width:950px;padding:24px clamp(12px,4vw,36px) 44px;overflow-anchor:none}
+body.holy{--gold:#95dfeb;--mint:#a7e8ce}
+.holy header{background:linear-gradient(110deg,#132935,#21586c)}
+.holy header svg{filter:hue-rotate(160deg) saturate(.68)}
+.holy article,.holy button.on{background:linear-gradient(115deg,#18313c,#19232a);border-color:#3a6575}
+.top{margin-bottom:16px;flex-wrap:wrap}.top div{display:flex;gap:6px}.top strong{font: bold 20px Georgia}
+header{padding:24px}header div{max-width:82%}
+#path{padding:13px 0 0}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 5px}
+.tools button{font-size:13px}.tools button:last-child{margin-left:auto}
+button{touch-action:manipulation}.row{padding:14px 12px}.row .arrow{color:#8f979e;font:22px Georgia}
+.row em{line-height:1.45}.row span{min-width:0}.row .hit{font-size:12px}.done{font-weight:bold}
+h3{margin-top:24px;padding-bottom:7px;border-bottom:1px solid var(--line);font-size:11px}
+article{padding:18px 22px}article h2{font-size:25px}article p{margin:6px 0 15px}
+article .main{padding:8px 18px}nav{margin:18px 0 14px}
+dialog{background:#1b2024;color:inherit;border:1px solid #474f51;border-radius:16px;width:min(560px,94vw);padding:0;max-height:88dvh;overscroll-behavior:contain;box-shadow:0 20px 70px #000b}
+dialog::backdrop{background:#060809c9;backdrop-filter:blur(4px)}
+dialog .top{background:#1b2024;position:sticky;top:0;padding:14px 20px;margin:0;border-bottom:1px solid var(--line);flex-wrap:nowrap;z-index:1}
+#body{padding:18px 20px 24px}dialog p{line-height:1.6}dialog input:not([type=number]),dialog select{width:100%}dialog label{display:block;margin:12px 0}
+#close{font:24px/1 system-ui;padding:5px 10px}.panel{padding:13px 15px;border-radius:9px;background:#111719;margin:14px 0;overflow-wrap:anywhere}
+.panel small{display:block;margin-bottom:4px}#actions{margin-top:19px}
+#status{color:var(--mint);font-size:13px}#status button{padding:5px 10px;margin-left:10px}
+.line{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;font-weight:400}
+.line span:first-child{max-width:85px;color:#acb2b4;font-size:13px}.line span{overflow-wrap:anywhere}
+#totals button{width:100%;border:0;background:transparent;text-align:left;padding:0;min-width:0}#totals button:hover small{text-decoration:underline}#totals strong{display:block;margin-top:3px}
+#actions button{flex:auto}#body h2{overflow-wrap:anywhere}#body input[type=number]{width:100px;margin-left:10px}#body select{display:block;margin-top:6px}
+footer{justify-content:flex-start}footer span{flex:1}aside{line-height:1.8}
+#status:empty{display:none}#status{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#222b2c;box-shadow:0 6px 32px #000a;border:1px solid #506465;border-radius:12px;padding:10px 14px;width:max-content;max-width:94vw;z-index:3}
+@media(max-width:550px){.top strong{font-size:18px}.top button,.tools button{padding:8px;font-size:12px}.top{gap:9px}.tools{gap:5px}.tools button:last-child{margin-left:0}header{padding:18px 14px}header div{font-size:13px}small{font-size:10px}nav{gap:5px}nav button{padding:8px 7px;font-size:12px}.row{padding:12px 3px}.num{font-size:12px}.row em{font-size:12px}.row .hit{font-size:11px}.row .arrow{display:none}article{padding:14px}article h2{font-size:22px}#totals small{letter-spacing:.5px}#body{padding:15px}.line span:first-child{max-width:68px}.line{font-size:13px}}
+/*COMPARE_CSS*//*SHEETCSS*//*DUNGEONCSS*/</style></head>
+<body>
+<div class="top"><strong>Forever Raid Log</strong><div><button id="fury" onclick="switchTo('fury')">Arms Warrior</button><button id="holy" onclick="switchTo('holy')">Holy Paladin</button></div></div>
+<header><!--SKY--><div><small id="who"></small><h1 id="title"></h1><span id="sub"></span></div></header>
+<section id="totals"><button onclick="gearList()"><small id="stat"></small><strong id="hit"></strong><progress id="meter" aria-label="Gear progress"></progress></button><button onclick="money()"><small>Undermine Reals ↗</small><strong id="count"></strong><progress id="bar" aria-label="Currency goal"></progress></button></section>
+<div class="tiny" id="path"></div>
+<div class="views"><button id="showGear" onclick="setView(true)">Armory</button><button id="showPlan" onclick="setView(false)">Upgrade plan</button><button id="showDungeons" onclick="setView('dungeons')">Dungeon loot</button><button id="dbState" onclick="databaseInfo()" title="Database details and refresh"></button></div>
+<div class="tools"><button class="main" onclick="compareLoot()">Compare loot</button><button onclick="recentLoot()">Recent loot</button><button onclick="armory()">Import gear</button><button onclick="gearList()">Edit stats</button><button onclick="money()">Edit Reals</button><button onclick="route()">Upgrade route</button></div>
+<div id="dungeons" hidden>
+<div class="runBar"><label for="instance"><small>What can I loot in</small></label>
+<select id="instance" aria-label="Dungeon or wing" onchange="pickDungeon(this.value)"></select>
+<button id="bothRuns" onclick="toggleParty()">Both characters</button></div>
+<div id="runLoot"></div>
+</div>
+<div id="sheet"><div id="armoryGrid"></div></div><div id="plan"><nav id="tabs" aria-label="Activities"></nav>
+<article id="card"></article><div id="list"></div>
+</div><footer><span id="save"></span><button id="undo" onclick="undo()">Undo</button><button onclick="resetRole()">Reset</button></footer>
+<aside id="note"></aside>
+<dialog id="pop" aria-labelledby="modalName"><div class="top"><small id="modalName"></small><button aria-label="Close" id="close" autofocus onclick="dismiss()">×</button></div><div id="body"></div></dialog>
+<div id="status" role="status"></div>
+<script>const catalog=/*CATALOG*/;const data=/*DATA*/;
+/*APP*/</script></body></html>

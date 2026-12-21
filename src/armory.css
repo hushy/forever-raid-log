@@ -1,0 +1,28 @@
+
+.views{display:flex;align-items:center;margin-top:18px;border-bottom:1px solid var(--line);gap:18px}
+.views button,.holy .views button.on{background:none;border:none;padding:9px 3px;border-radius:0;color:#afb5b8}
+.views button.on,.holy .views button.on{border-bottom:2px solid var(--gold);color:var(--gold)}
+.views #dbState{margin-left:auto;font-size:12px;font-weight:400;text-align:right}
+#armoryGrid{display:grid;grid-template-columns:1fr .78fr 1fr;gap:12px;margin:12px 0 0;align-items:stretch}
+.rail{display:grid;gap:6px;grid-template-rows:repeat(7,1fr)}
+.gearTile{display:flex;gap:10px;align-items:center;text-align:left;background:#1a1f22;border:1px solid #32383c;padding:7px;min-width:0;line-height:1.28}
+.gearTile:hover{background:#24292c;border-color:var(--rarity)}
+.gearText{display:flex;flex-direction:column;gap:1px;color:var(--rarity,#bbc4c9);font-size:13px;font-weight:550;overflow-wrap:anywhere}
+.gearText small{font-size:10px;font-weight:500;letter-spacing:1px;color:#a6adb0;line-height:1.25}
+.q0,.q1{--rarity:#d1d6d5}.q2{--rarity:#86de87}.q3{--rarity:#81bdfa}.q4{--rarity:#d6a0ff}.q5,.q6{--rarity:#ffaf58}
+.ico{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:7px;color:var(--rarity);background:linear-gradient(145deg,#2c3841,#101417);border:1px solid color-mix(in srgb,currentColor 48%,#15191b)}
+svg.glyph,svg.crest{position:static;opacity:1;max-width:none;flex:none}
+svg.glyph{width:24px;height:24px}svg.crest{width:88%;max-width:170px;height:auto;color:var(--gold)}
+.identity{display:flex;align-items:center;justify-content:center;flex-direction:column;min-width:0;background:radial-gradient(ellipse at 50% 30%,#653a2555,transparent 71%),linear-gradient(180deg,#1d2022,#15191a);border-radius:8px;border:1px solid #383635;padding:10px}
+.holy .identity{background:radial-gradient(ellipse at 50% 30%,#235f7370,transparent 71%),#161d20;border-color:#263e43}
+.identity h2{font-size:clamp(17px,2.7vw,25px)}.identity .tiny{font-size:11px;text-align:center}.attrs{width:94%;margin:16px 0 8px;color:#c5c6c6;font-size:13px}
+.attrs div{display:flex;justify-content:space-between;align-items:center;gap:3px;padding:7px 0;border-bottom:1px solid #ffffff19}.attrs strong{font:600 16px monospace;color:#f6eee1}
+.weapons{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.equippedLabel{display:flex;gap:10px;align-items:center;font-size:18px;margin-bottom:12px}.equippedLabel svg{color:var(--gold)}
+.pickerFilters{display:grid;grid-template-columns:2fr 3fr;gap:8px;margin:6px 0 12px}.pickerFilters select{font-size:13px;min-width:0}
+#hits{max-height:min(46dvh,410px);margin-top:6px}#hits .result{padding:10px 6px;border-bottom:1px solid #353d42}
+.lootName{color:var(--rarity)}.rarity{color:var(--rarity);white-space:nowrap;font:12px monospace}
+.lootMeta{display:block;color:#bbc4c8;font-size:12px;font-weight:400;line-height:1.45;margin-top:4px}.estimate{border-left:2px solid var(--gold);padding-left:9px}
+@media(max-width:720px){#armoryGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.identity{flex-direction:row;grid-column:1/-1;grid-row:1;justify-content:start;padding:6px 10px;gap:7px}.identity h2{font-size:18px}.identity small,.identity .tiny{display:none}.attrs{width:auto;margin:0 0 0 auto;display:flex;gap:9px;font-size:10px}.attrs div{flex-direction:column;border:none}.attrs strong{font-size:13px}svg.crest{width:40px}.gearTile{gap:6px;padding:6px}.ico{width:29px;height:32px}.gearText{font-size:12px}.weapons{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.weapons button:last-child{grid-column:1/-1}.views{gap:12px}.views #dbState{font-size:10px;max-width:118px}.views button{font-size:13px}.pickerFilters select{font-size:12px}}
+@media(max-width:395px){.identity svg.crest{display:none}.gearText small{font-size:9px}.gearText{font-size:11px}.attrs{gap:6px}.identity h2{font-size:16px}.views{gap:6px}.views #dbState{max-width:89px}.gearTile{padding:4px}.ico{width:25px;height:29px}.ico svg.glyph{width:20px}}
+

@@ -1,0 +1,2246 @@
+{
+  "holy": [
+    {
+      "name": "Lightforge Bracers",
+      "slot": "Wrists",
+      "stats": {
+        "int": 7,
+        "sta": 10,
+        "heal": 0
+      },
+      "id": 16722,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Belt",
+      "slot": "Waist",
+      "stats": {
+        "int": 15,
+        "sta": 9,
+        "heal": 7
+      },
+      "id": 16723,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Gauntlets",
+      "slot": "Hands",
+      "stats": {
+        "int": 5,
+        "sta": 9,
+        "heal": 0
+      },
+      "id": 16724,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Spaulders",
+      "slot": "Shoulders",
+      "stats": {
+        "int": 10,
+        "sta": 15,
+        "heal": 0
+      },
+      "id": 16729,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Boots",
+      "slot": "Feet",
+      "stats": {
+        "sta": 18,
+        "heal": 0
+      },
+      "id": 16725,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Legplates",
+      "slot": "Legs",
+      "stats": {
+        "int": 12,
+        "mp5": 3,
+        "sta": 14,
+        "heal": 0
+      },
+      "id": 16728,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Helm",
+      "slot": "Head",
+      "stats": {
+        "int": 13,
+        "mp5": 4,
+        "sta": 20,
+        "heal": 0
+      },
+      "id": 16727,
+      "note": ""
+    },
+    {
+      "name": "Lightforge Breastplate",
+      "slot": "Chest",
+      "stats": {
+        "int": 16,
+        "sta": 21,
+        "heal": 0,
+        "critPct": 0.5
+      },
+      "id": 16726,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Bindings",
+      "slot": "Wrists",
+      "stats": {
+        "int": 9,
+        "sta": 8,
+        "heal": 18
+      },
+      "id": 226977,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Cord",
+      "slot": "Waist",
+      "stats": {
+        "int": 13,
+        "sta": 12,
+        "heal": 18,
+        "critPct": 0.5
+      },
+      "id": 226978,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Fists",
+      "slot": "Hands",
+      "stats": {
+        "int": 11,
+        "sta": 10,
+        "heal": 24
+      },
+      "id": 226982,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Treads",
+      "slot": "Feet",
+      "stats": {
+        "int": 13,
+        "mp5": 2,
+        "sta": 11,
+        "heal": 20
+      },
+      "id": 226983,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Epaulets",
+      "slot": "Shoulders",
+      "stats": {
+        "int": 13,
+        "sta": 12,
+        "heal": 22
+      },
+      "id": 226979,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Leggings",
+      "slot": "Legs",
+      "stats": {
+        "int": 16,
+        "sta": 15,
+        "heal": 31
+      },
+      "id": 226980,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Crown",
+      "slot": "Head",
+      "stats": {
+        "int": 17,
+        "sta": 16,
+        "heal": 33,
+        "critPct": 1.0
+      },
+      "id": 226981,
+      "note": ""
+    },
+    {
+      "name": "Soulforge Embrace",
+      "slot": "Chest",
+      "stats": {
+        "int": 16,
+        "sta": 23,
+        "heal": 37
+      },
+      "id": 226984,
+      "note": ""
+    },
+    {
+      "name": "Whitesoul Helm",
+      "slot": "Head",
+      "stats": {
+        "int": 15,
+        "heal": 35
+      },
+      "id": 12633,
+      "note": ""
+    },
+    {
+      "name": "Living Crown",
+      "slot": "Head",
+      "stats": {
+        "int": 18,
+        "heal": 73
+      },
+      "id": 252561,
+      "note": ""
+    },
+    {
+      "name": "Animated Chain Necklace",
+      "slot": "Neck",
+      "stats": {
+        "sta": 8,
+        "heal": 33
+      },
+      "id": 18723,
+      "note": ""
+    },
+    {
+      "name": "Premier Lamellar Shoulders",
+      "slot": "Shoulders",
+      "stats": {
+        "int": 4,
+        "mp5": 4,
+        "sta": 19,
+        "heal": 18
+      },
+      "id": 274247,
+      "note": "Wear two Premier Lamellar pieces for +44 healing."
+    },
+    {
+      "name": "Premier Lamellar Gauntlets",
+      "slot": "Hands",
+      "stats": {
+        "int": 9,
+        "sta": 20,
+        "heal": 18
+      },
+      "id": 274256,
+      "note": "Flash of Light gains 2% crit. Two Premier Lamellar pieces grant +44 healing."
+    },
+    {
+      "name": "Drape of Recovery",
+      "slot": "Back",
+      "stats": {
+        "mp5": 4,
+        "sta": 8,
+        "heal": 31
+      },
+      "id": 272413,
+      "note": ""
+    },
+    {
+      "name": "Hide of the Wild",
+      "slot": "Back",
+      "stats": {
+        "int": 10,
+        "sta": 8,
+        "heal": 42
+      },
+      "id": 18510,
+      "note": ""
+    },
+    {
+      "name": "Crownroar Chestplate",
+      "slot": "Chest",
+      "stats": {
+        "heal": 40,
+        "critPct": 1.0
+      },
+      "id": 280027,
+      "note": ""
+    },
+    {
+      "name": "Breastplate of Salvation",
+      "slot": "Chest",
+      "stats": {
+        "int": 14,
+        "heal": 40
+      },
+      "id": 250601,
+      "note": ""
+    },
+    {
+      "name": "Loomguard Armbraces",
+      "slot": "Wrists",
+      "stats": {
+        "int": 7,
+        "mp5": 3,
+        "sta": 6,
+        "heal": 29
+      },
+      "id": 13969,
+      "note": ""
+    },
+    {
+      "name": "Whipvine Cord",
+      "slot": "Waist",
+      "stats": {
+        "int": 9,
+        "mp5": 6,
+        "heal": 29
+      },
+      "id": 18327,
+      "note": ""
+    },
+    {
+      "name": "Sash of Mercy",
+      "slot": "Waist",
+      "stats": {
+        "sta": 14,
+        "heal": 53
+      },
+      "id": 14553,
+      "note": ""
+    },
+    {
+      "name": "Padre’s Trousers",
+      "slot": "Legs",
+      "stats": {
+        "int": 20,
+        "mp5": 7,
+        "heal": 37
+      },
+      "id": 18386,
+      "note": ""
+    },
+    {
+      "name": "Martyr’s Legplates",
+      "slot": "Legs",
+      "stats": {
+        "int": 14,
+        "heal": 73
+      },
+      "id": 250600,
+      "note": ""
+    },
+    {
+      "name": "Verdant Footpads",
+      "slot": "Feet",
+      "stats": {
+        "mp5": 5,
+        "heal": 38
+      },
+      "id": 13954,
+      "note": ""
+    },
+    {
+      "name": "Blessed Band of Light",
+      "slot": "Ring 1",
+      "stats": {
+        "sta": 10,
+        "heal": 31
+      },
+      "id": 272407,
+      "note": ""
+    },
+    {
+      "name": "Band of Mending",
+      "slot": "Ring 1",
+      "stats": {
+        "int": 7,
+        "sta": 7,
+        "heal": 31
+      },
+      "id": 22334,
+      "note": ""
+    },
+    {
+      "name": "Fordring’s Seal",
+      "slot": "Ring 2",
+      "stats": {
+        "int": 6,
+        "sta": 5,
+        "heal": 37
+      },
+      "id": 16058,
+      "note": ""
+    },
+    {
+      "name": "Second Wind",
+      "slot": "Trinket 1",
+      "stats": {
+        "heal": 15
+      },
+      "id": 11819,
+      "note": "Mana restore on use"
+    },
+    {
+      "name": "Serenity Field",
+      "slot": "Trinket 1",
+      "stats": {
+        "heal": 21
+      },
+      "id": 272439,
+      "note": "Spirit cooldown"
+    },
+    {
+      "name": "Briarwood Reed",
+      "slot": "Trinket 1",
+      "stats": {
+        "heal": 15
+      },
+      "id": 12930,
+      "note": "Doubled in marsh and swamp areas."
+    },
+    {
+      "name": "Hammer of Revitalization",
+      "slot": "Main hand",
+      "stats": {
+        "mp5": 5,
+        "sta": 5,
+        "dps": 26.67,
+        "heal": 131
+      },
+      "id": 22315,
+      "note": ""
+    },
+    {
+      "name": "Hammer of the Grand Crusader",
+      "slot": "Main hand",
+      "stats": {
+        "int": 26,
+        "sta": 10,
+        "dps": 40,
+        "heal": 135
+      },
+      "id": 18717,
+      "note": ""
+    },
+    {
+      "name": "Rhombeard Protector",
+      "slot": "Off hand",
+      "stats": {
+        "int": 14,
+        "heal": 12,
+        "spi": 7
+      },
+      "id": 13205,
+      "note": ""
+    },
+    {
+      "name": "Libram of Economy",
+      "slot": "Libram",
+      "stats": {
+        "heal": 0
+      },
+      "id": 272436,
+      "note": "Holy Light costs 5% less mana."
+    },
+    {
+      "name": "Libram of Infusion",
+      "slot": "Libram",
+      "stats": {},
+      "id": 279248,
+      "note": "Holy Shock gains 6% critical strike chance.",
+      "quality": 4
+    },
+    {
+      "name": "Foreman’s Head Protector",
+      "slot": "Head",
+      "stats": {
+        "int": 11,
+        "sta": 14,
+        "heal": 14
+      },
+      "id": null,
+      "note": ""
+    },
+    {
+      "name": "Dragon’s Eye",
+      "slot": "Neck",
+      "stats": {
+        "heal": 13
+      },
+      "id": 10829,
+      "note": ""
+    },
+    {
+      "name": "Earthslag Shoulders",
+      "slot": "Shoulders",
+      "stats": {
+        "int": 8,
+        "sta": 8,
+        "heal": 11
+      },
+      "id": 11632,
+      "note": ""
+    },
+    {
+      "name": "Raincaster Drape",
+      "slot": "Back",
+      "stats": {
+        "heal": 16,
+        "critPct": 0.5,
+        "spi": 7
+      },
+      "id": 12110,
+      "note": ""
+    },
+    {
+      "name": "Crowfeather Tunic",
+      "slot": "Chest",
+      "stats": {
+        "int": 10,
+        "heal": 20
+      },
+      "id": 275832,
+      "note": ""
+    },
+    {
+      "name": "Sunscale Wristguards",
+      "slot": "Wrists",
+      "stats": {
+        "int": 2,
+        "sta": 8,
+        "heal": 0
+      },
+      "id": 14853,
+      "note": ""
+    },
+    {
+      "name": "Kor’kron Battle Gauntlets",
+      "slot": "Hands",
+      "stats": {
+        "int": 8,
+        "sta": 9,
+        "heal": 0,
+        "critPct": 0.5
+      },
+      "id": 279824,
+      "note": ""
+    },
+    {
+      "name": "Dawnspire Cord",
+      "slot": "Waist",
+      "stats": {
+        "int": 19,
+        "heal": 18
+      },
+      "id": 12466,
+      "note": ""
+    },
+    {
+      "name": "Jinxed Hoodoo Kilt",
+      "slot": "Legs",
+      "stats": {
+        "int": 10,
+        "heal": 24,
+        "spi": 19
+      },
+      "id": 9474,
+      "note": ""
+    },
+    {
+      "name": "Worgbinder’s Treads",
+      "slot": "Feet",
+      "stats": {
+        "int": 15,
+        "heal": 0
+      },
+      "id": 275003,
+      "note": ""
+    },
+    {
+      "name": "Bloodmaster’s Ring",
+      "slot": "Ring 1",
+      "stats": {
+        "int": 6,
+        "sta": 7,
+        "heal": 9
+      },
+      "id": 275043,
+      "note": ""
+    },
+    {
+      "name": "Runemender’s Seal",
+      "slot": "Ring 2",
+      "stats": {
+        "int": 6,
+        "heal": 9
+      },
+      "id": 273031,
+      "note": ""
+    },
+    {
+      "name": "Jewel of the Guard Captain",
+      "slot": "Trinket 1",
+      "stats": {
+        "heal": 8,
+        "critPct": 0.5
+      },
+      "id": 270225,
+      "note": "Stronger in forest and grassland areas."
+    },
+    {
+      "name": "Mark of the Chosen",
+      "slot": "Trinket 2",
+      "stats": {
+        "heal": 0
+      },
+      "id": null,
+      "note": "Conditional proc"
+    },
+    {
+      "name": "Hand of Righteousness",
+      "slot": "Main hand",
+      "stats": {
+        "sta": 7,
+        "dps": 19.8,
+        "heal": 94
+      },
+      "id": 7721,
+      "note": ""
+    },
+    {
+      "name": "Empty",
+      "slot": "Libram",
+      "stats": {},
+      "id": null,
+      "note": ""
+    },
+    {
+      "name": "Royal Seal of Eldre’Thalas",
+      "slot": "Trinket 2",
+      "stats": {
+        "heal": 22
+      },
+      "id": 18472,
+      "note": "9 MP5 in haunted areas only."
+    },
+    {
+      "name": "Heart of the Fiend",
+      "slot": "Neck",
+      "stats": {
+        "heal": 22,
+        "sta": 10,
+        "spi": 10
+      },
+      "note": "",
+      "id": 13960
+    },
+    {
+      "name": "Mantle of the Scarlet Crusade",
+      "slot": "Shoulders",
+      "stats": {
+        "heal": 20,
+        "int": 12,
+        "sta": 11,
+        "spi": 12
+      },
+      "note": "",
+      "id": 22405
+    },
+    {
+      "name": "Plate of the Scarlet Bastion",
+      "slot": "Chest",
+      "stats": {
+        "heal": 35,
+        "sta": 18,
+        "mp5": 7
+      },
+      "note": "",
+      "id": 276399
+    },
+    {
+      "name": "Mark of Resolution",
+      "slot": "Trinket 1",
+      "stats": {
+        "heal": 0
+      },
+      "note": "Physical absorb and stun/fear resistance",
+      "id": 17759
+    },
+    {
+      "name": "Eye of the Beast",
+      "slot": "Trinket 2",
+      "stats": {
+        "heal": 0,
+        "critPct": 1
+      },
+      "note": "On-use spell hit",
+      "id": 13968
+    },
+    {
+      "name": "Yaely’s Mending Tool",
+      "slot": "Main hand",
+      "stats": {
+        "heal": 94,
+        "int": 11,
+        "dps": 23,
+        "speed": 2.5
+      },
+      "note": "The Forever item tooltip supplies 94 healing. The Armory stat list omits this effect.",
+      "id": 275698
+    },
+    {
+      "name": "Hood of Twisted Renewal",
+      "slot": "Head",
+      "id": 278247,
+      "stats": {
+        "int": 22,
+        "spi": 16,
+        "critPct": 2,
+        "heal": 29
+      },
+      "quality": 4
+    },
+    {
+      "name": "Umbrinoth's Heart",
+      "slot": "Neck",
+      "id": 278913,
+      "stats": {
+        "sta": 12,
+        "int": 10,
+        "spi": 11,
+        "heal": 40
+      },
+      "quality": 4
+    },
+    {
+      "name": "Spritewing Mantle",
+      "slot": "Shoulders",
+      "id": 278263,
+      "stats": {
+        "sta": 11,
+        "int": 26,
+        "heal": 31,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Shroud of Vitality",
+      "slot": "Back",
+      "id": 278317,
+      "stats": {
+        "sta": 8,
+        "int": 7,
+        "spi": 15,
+        "heal": 37
+      },
+      "quality": 4
+    },
+    {
+      "name": "Cloak of the Cosmos",
+      "slot": "Back",
+      "id": 18389,
+      "stats": {
+        "int": 14,
+        "sta": 7,
+        "heal": 20
+      },
+      "quality": 3
+    },
+    {
+      "name": "Gloomhide Chestguard",
+      "slot": "Chest",
+      "id": 278422,
+      "stats": {
+        "int": 21,
+        "spi": 15,
+        "critPct": 1,
+        "heal": 68
+      },
+      "quality": 4
+    },
+    {
+      "name": "Snowdrift Bindings",
+      "slot": "Wrists",
+      "id": 278321,
+      "stats": {
+        "sta": 18,
+        "int": 12,
+        "critPct": 0.5,
+        "heal": 18
+      },
+      "quality": 4
+    },
+    {
+      "name": "Gloves of Flourishing Grace",
+      "slot": "Hands",
+      "id": 278407,
+      "stats": {
+        "sta": 24,
+        "int": 14,
+        "critPct": 1,
+        "heal": 31
+      },
+      "quality": 4
+    },
+    {
+      "name": "Grovemender's Cinch",
+      "slot": "Waist",
+      "id": 278392,
+      "stats": {
+        "sta": 10,
+        "int": 18,
+        "critPct": 1,
+        "heal": 40
+      },
+      "quality": 4
+    },
+    {
+      "name": "Kilt of Eternal Devotion",
+      "slot": "Legs",
+      "id": 278967,
+      "stats": {
+        "sta": 16,
+        "int": 27,
+        "spi": 12,
+        "critPct": 1,
+        "heal": 44
+      },
+      "quality": 4
+    },
+    {
+      "name": "Broodweaver's Sabatons",
+      "slot": "Feet",
+      "id": 279496,
+      "stats": {
+        "sta": 15,
+        "int": 14,
+        "heal": 66
+      },
+      "quality": 4
+    },
+    {
+      "name": "Votive Ring",
+      "slot": "Ring 1",
+      "id": 278519,
+      "stats": {
+        "sta": 10,
+        "int": 10,
+        "spi": 11,
+        "heal": 33
+      },
+      "quality": 4
+    },
+    {
+      "name": "Astraea's Promise",
+      "slot": "Ring 2",
+      "id": 278498,
+      "stats": {
+        "sta": 10,
+        "int": 11,
+        "spi": 14,
+        "heal": 40
+      },
+      "quality": 4
+    },
+    {
+      "name": "Burst of Knowledge",
+      "slot": "Trinket 2",
+      "id": 11832,
+      "stats": {
+        "mp5": 8
+      },
+      "quality": 3,
+      "note": "Use to reduce spell costs by 150 mana for 10 seconds."
+    },
+    {
+      "name": "Matron's Call",
+      "slot": "Main hand",
+      "id": 278551,
+      "stats": {
+        "dps": 34.35,
+        "speed": 2.3,
+        "sta": 9,
+        "int": 5,
+        "spi": 11,
+        "heal": 184
+      },
+      "quality": 4,
+      "two": false
+    },
+    {
+      "name": "Evergreen Shield",
+      "slot": "Off hand",
+      "id": 279262,
+      "stats": {
+        "sta": 16,
+        "critPct": 1,
+        "heal": 23
+      },
+      "quality": 4
+    },
+    {
+      "name": "Thaurissan's Royal Scepter",
+      "slot": "Off hand",
+      "id": 11928,
+      "stats": {
+        "spi": 10,
+        "int": 6,
+        "sta": 7,
+        "heal": 22
+      },
+      "quality": 3
+    },
+    {
+      "name": "Lei of the Lifegiver",
+      "slot": "Off hand",
+      "id": 19312,
+      "stats": {
+        "sta": 11,
+        "heal": 37
+      },
+      "quality": 4
+    },
+    {
+      "name": "Jeweled Amulet of Cainwyn",
+      "slot": "Neck",
+      "id": 1443,
+      "stats": {
+        "int": 18,
+        "spi": 10,
+        "heal": 18
+      },
+      "note": ""
+    },
+    {
+      "name": "Mantle of Lost Hope",
+      "slot": "Shoulders",
+      "id": 22234,
+      "stats": {
+        "int": 11,
+        "sta": 5,
+        "heal": 26,
+        "mp5": 4
+      },
+      "note": ""
+    },
+    {
+      "name": "Robes of the Exalted",
+      "slot": "Chest",
+      "id": 13346,
+      "stats": {
+        "spi": 25,
+        "int": 8,
+        "heal": 40
+      },
+      "note": ""
+    },
+    {
+      "name": "Bracers of Prosperity",
+      "slot": "Wrists",
+      "id": 18525,
+      "stats": {
+        "int": 10,
+        "sta": 8,
+        "spi": 5,
+        "heal": 22
+      },
+      "note": ""
+    },
+    {
+      "name": "Hands of the Exalted Herald",
+      "slot": "Hands",
+      "id": 12554,
+      "stats": {
+        "int": 13,
+        "spi": 12,
+        "heal": 31
+      },
+      "note": ""
+    },
+    {
+      "name": "Harmonious Gauntlets",
+      "slot": "Hands",
+      "id": 18527,
+      "stats": {
+        "int": 10,
+        "spi": 10,
+        "sta": 10,
+        "heal": 33
+      },
+      "note": ""
+    },
+    {
+      "name": "Rosewine Circle",
+      "slot": "Ring 1",
+      "id": 13178,
+      "stats": {
+        "mp5": 6,
+        "heal": 24
+      },
+      "note": ""
+    },
+    {
+      "name": "Masterwork Crimson Hammer",
+      "slot": "Main hand",
+      "id": 276404,
+      "stats": {
+        "spi": 10,
+        "sta": 10,
+        "speed": 2.4,
+        "heal": 127,
+        "dps": 26.25
+      },
+      "note": ""
+    },
+    {
+      "name": "Penelope's Rose",
+      "slot": "Off hand",
+      "id": 15805,
+      "stats": {
+        "int": 11,
+        "spi": 10,
+        "heal": 22
+      },
+      "note": ""
+    },
+    {
+      "id": 12960,
+      "name": "Tribal War Feathers",
+      "slot": "Head",
+      "stats": {
+        "sta": 12,
+        "int": 15,
+        "heal": 33
+      },
+      "note": "Base stats only. Check the random enchant before equipping."
+    },
+    {
+      "id": 22225,
+      "name": "Dragonskin Cowl",
+      "slot": "Head",
+      "stats": {
+        "sta": 12,
+        "int": 15,
+        "heal": 18
+      },
+      "note": "Base stats only. Check the random enchant before equipping."
+    },
+    {
+      "id": 22247,
+      "name": "Faith Healer's Boots",
+      "slot": "Feet",
+      "stats": {
+        "spi": 12,
+        "int": 12,
+        "sta": 10,
+        "heal": 24
+      },
+      "note": ""
+    },
+    {
+      "id": 18102,
+      "name": "Dragonrider Boots",
+      "slot": "Feet",
+      "stats": {
+        "int": 16,
+        "sta": 5,
+        "heal": 18
+      },
+      "note": ""
+    },
+    {
+      "id": 18103,
+      "name": "Band of Rumination",
+      "slot": "Ring 1",
+      "stats": {
+        "mp5": 5,
+        "critPct": 1.0
+      },
+      "note": ""
+    },
+    {
+      "id": 22253,
+      "name": "Tome of the Lost",
+      "slot": "Off hand",
+      "stats": {
+        "int": 7,
+        "sta": 8,
+        "heal": 18
+      },
+      "note": ""
+    },
+    {
+      "id": 22267,
+      "name": "Spellweaver's Turban",
+      "slot": "Head",
+      "stats": {
+        "spi": 13,
+        "hit": 1.0,
+        "heal": 33
+      },
+      "note": "Spell hit does not improve healing. Compare Intellect before swapping."
+    },
+    {
+      "id": 13141,
+      "name": "Tooth of Gnarr",
+      "slot": "Neck",
+      "stats": {
+        "int": 11,
+        "mp5": 3,
+        "heal": 15,
+        "sta": 7
+      },
+      "note": ""
+    },
+    {
+      "id": 22336,
+      "name": "Draconian Aegis of the Legion",
+      "slot": "Off hand",
+      "stats": {
+        "sta": 7,
+        "heal": 18
+      },
+      "note": ""
+    },
+    {
+      "id": 22339,
+      "name": "Rune Band of Wizardry",
+      "slot": "Ring 1",
+      "stats": {
+        "sta": 7,
+        "hit": 1.0,
+        "heal": 13
+      },
+      "note": ""
+    },
+    {
+      "id": 16672,
+      "name": "Gauntlets of Elements",
+      "slot": "Hands",
+      "stats": {
+        "spi": 16,
+        "int": 10,
+        "hit": 0.9,
+        "sta": 4,
+        "heal": 6
+      },
+      "note": ""
+    },
+    {
+      "id": 23201,
+      "name": "Libram of Divinity",
+      "slot": "Libram",
+      "stats": {},
+      "note": "Judgement heals nearby party members for 23 to 28."
+    },
+    {
+      "id": 22401,
+      "name": "Libram of Hope",
+      "slot": "Libram",
+      "stats": {},
+      "note": "Extends Seal duration by 4 seconds."
+    },
+    {
+      "id": 12965,
+      "name": "Spiritshroud Leggings",
+      "slot": "Legs",
+      "stats": {
+        "spi": 16,
+        "int": 16,
+        "sta": 13,
+        "heal": 19
+      },
+      "note": ""
+    },
+    {
+      "name": "Bad Hat",
+      "slot": "Head",
+      "stats": {
+        "int": 17,
+        "spi": 17,
+        "heal": 37
+      },
+      "id": 260212,
+      "note": ""
+    },
+    {
+      "name": "Mindtap Talisman",
+      "slot": "Trinket 1",
+      "stats": {
+        "mp5": 6,
+        "heal": 0
+      },
+      "id": 18371,
+      "note": "Restores 1,250 mana over 10 seconds on use. Reduces Intellect by 60 for 2 minutes. 7 minute cooldown."
+    },
+    {
+      "id": 17045,
+      "name": "Blood of the Martyr",
+      "slot": "Ring 2",
+      "stats": {
+        "int": 10,
+        "sta": 10,
+        "heal": 12
+      },
+      "source": "Stratholme · Aurius’ Reckoning",
+      "note": "Quest reward from Aurius in Stratholme. +12 general spell power counted once as healing."
+    }
+  ],
+  "fury": [
+    {
+      "name": "Mirah's Song",
+      "slot": "Off hand",
+      "stats": {
+        "dps": 40,
+        "speed": 1.8,
+        "str": 9,
+        "agi": 9,
+        "hit": 0.0
+      },
+      "id": 15806,
+      "note": ""
+    },
+    {
+      "name": "Skullforge Reaver",
+      "slot": "Main hand",
+      "stats": {
+        "dps": 41.4,
+        "speed": 2.5
+      },
+      "id": 13361,
+      "note": "Life drain proc"
+    },
+    {
+      "name": "Truestrike Shoulders",
+      "slot": "Shoulders",
+      "stats": {
+        "armor": 129,
+        "sta": 10,
+        "hit": 1.5,
+        "ap": 24
+      },
+      "id": 12927,
+      "note": ""
+    },
+    {
+      "name": "Battleborn Armbraces",
+      "slot": "Wrists",
+      "stats": {
+        "armor": 287,
+        "hit": 1.0,
+        "critPct": 1.0
+      },
+      "id": 12936,
+      "note": ""
+    },
+    {
+      "name": "Painweaver Band",
+      "slot": "Ring 2",
+      "stats": {
+        "sta": 9,
+        "ap": 12,
+        "critPct": 1.0
+      },
+      "id": 13098,
+      "note": ""
+    },
+    {
+      "name": "Blackhand's Breadth",
+      "slot": "Trinket 1",
+      "stats": {
+        "critPct": 1
+      },
+      "id": 13965,
+      "note": "Use: +5% crit against the marked target for 20 sec; doubled against Orcs/Ogres. 5 min cooldown."
+    },
+    {
+      "name": "Cape of the Black Baron",
+      "slot": "Back",
+      "stats": {
+        "armor": 45,
+        "agi": 15,
+        "ap": 20
+      },
+      "id": 13340,
+      "note": ""
+    },
+    {
+      "name": "Mark of Fordring",
+      "slot": "Neck",
+      "stats": {
+        "ap": 26,
+        "critPct": 1.0,
+        "hit": 0.0
+      },
+      "id": 15411,
+      "note": ""
+    },
+    {
+      "name": "Blackstone Ring",
+      "slot": "Ring 2",
+      "stats": {
+        "sta": 6,
+        "hit": 1.0,
+        "ap": 20
+      },
+      "id": 17713,
+      "note": ""
+    },
+    {
+      "name": "Fury Visor",
+      "slot": "Head",
+      "stats": {
+        "armor": 445,
+        "str": 18,
+        "hit": 1.0,
+        "critPct": 1.0
+      },
+      "id": 20521,
+      "note": ""
+    },
+    {
+      "name": "Lionheart Helm",
+      "slot": "Head",
+      "stats": {
+        "armor": 565,
+        "str": 18,
+        "hit": 2.0,
+        "critPct": 2.0
+      },
+      "id": 12640,
+      "note": ""
+    },
+    {
+      "name": "Devilsaur Gauntlets",
+      "slot": "Hands",
+      "stats": {
+        "armor": 103,
+        "sta": 9,
+        "ap": 28,
+        "critPct": 1.0,
+        "hit": 0.0
+      },
+      "id": 15063,
+      "note": ""
+    },
+    {
+      "name": "Devilsaur Leggings",
+      "slot": "Legs",
+      "stats": {
+        "armor": 148,
+        "sta": 12,
+        "ap": 46,
+        "critPct": 1.0,
+        "hit": 0.0
+      },
+      "id": 15062,
+      "note": ""
+    },
+    {
+      "name": "Omokk's Girth Restrainer",
+      "slot": "Waist",
+      "stats": {
+        "armor": 353,
+        "str": 14,
+        "sta": 9,
+        "critPct": 1.0
+      },
+      "id": 13959,
+      "note": ""
+    },
+    {
+      "name": "Blackcrow",
+      "slot": "Ranged",
+      "stats": {
+        "speed": 3.2,
+        "agi": 3,
+        "hit": 0.9
+      },
+      "id": 12651,
+      "note": ""
+    },
+    {
+      "name": "Windreaver Greaves",
+      "slot": "Feet",
+      "stats": {
+        "armor": 247,
+        "agi": 20,
+        "hit": 1.0
+      },
+      "id": 13967,
+      "note": ""
+    },
+    {
+      "name": "Cadaverous Armor",
+      "slot": "Chest",
+      "stats": {
+        "armor": 172,
+        "sta": 10,
+        "ap": 60
+      },
+      "id": 14637,
+      "note": ""
+    },
+    {
+      "name": "Savage Gladiator Chain",
+      "slot": "Chest",
+      "stats": {
+        "armor": 369,
+        "str": 16,
+        "agi": 14,
+        "sta": 18,
+        "critPct": 1.5,
+        "hit": 0.0
+      },
+      "id": 11726,
+      "note": ""
+    },
+    {
+      "name": "Hand of Justice",
+      "slot": "Trinket 1",
+      "stats": {
+        "ap": 12,
+        "hit": 0.0
+      },
+      "id": 11815,
+      "note": "Extra-attack proc is three times as likely against Dwarves."
+    },
+    {
+      "name": "Diamond Flask",
+      "slot": "Trinket 1",
+      "stats": {},
+      "id": 20130,
+      "note": "Channel restores 1120 health over 5 seconds; finish channel to gain 20 Strength for 1 minute."
+    },
+    {
+      "name": "Dal'Rend's Sacred Charge",
+      "slot": "Main hand",
+      "stats": {
+        "dps": 41.4,
+        "speed": 2.8,
+        "str": 4,
+        "critPct": 1.0,
+        "hit": 0.0
+      },
+      "id": 12940,
+      "note": ""
+    },
+    {
+      "name": "Dal'Rend's Tribal Guardian",
+      "slot": "Off hand",
+      "stats": {
+        "dps": 41.4,
+        "speed": 1.8,
+        "armor": 100,
+        "def": 7,
+        "hit": 0.0
+      },
+      "id": 12939,
+      "note": ""
+    },
+    {
+      "name": "Howler's Furs",
+      "slot": "Back",
+      "stats": {
+        "armor": 46,
+        "sta": 8,
+        "ap": 28,
+        "hit": 1.0
+      },
+      "id": 272414,
+      "note": ""
+    },
+    {
+      "name": "Valiant's Waistguard",
+      "slot": "Waist",
+      "stats": {
+        "armor": 385,
+        "agi": 24,
+        "str": 14,
+        "sta": 11,
+        "hit": 0.0
+      },
+      "id": 272403,
+      "note": ""
+    },
+    {
+      "name": "Cutthroat's Signet",
+      "slot": "Ring 1",
+      "stats": {
+        "agi": 14,
+        "sta": 8,
+        "hit": 1.0
+      },
+      "id": 272408,
+      "note": ""
+    },
+    {
+      "name": "Greatflank Flayer",
+      "slot": "Main hand",
+      "stats": {
+        "dps": 39.3,
+        "speed": 2.3,
+        "str": 5,
+        "sta": 11,
+        "def": 3
+      },
+      "id": null,
+      "note": ""
+    },
+    {
+      "name": "Heart of Wyrmthalak",
+      "slot": "Trinket 1",
+      "stats": {},
+      "id": 22321,
+      "note": "Fire damage proc"
+    },
+    {
+      "name": "Shadowcraft Tunic",
+      "slot": "Chest",
+      "stats": {
+        "hit": 0.8,
+        "agi": 26,
+        "sta": 13
+      },
+      "id": 16721,
+      "note": ""
+    },
+    {
+      "name": "Wristguards of Heroism",
+      "slot": "Wrists",
+      "stats": {
+        "sta": 16,
+        "str": 8,
+        "agi": 3,
+        "def": 3
+      },
+      "id": 226865,
+      "note": "Verify secondary stats in game."
+    },
+    {
+      "name": "Razorsteel Shoulders",
+      "slot": "Shoulders",
+      "stats": {
+        "str": 10,
+        "sta": 10,
+        "hit": 1
+      },
+      "id": 20517,
+      "note": ""
+    },
+    {
+      "name": "Cloak of the Tidemistress",
+      "slot": "Back",
+      "stats": {
+        "sta": 13,
+        "hit": 0.5
+      },
+      "id": 276737,
+      "note": ""
+    },
+    {
+      "name": "Warrior’s Embrace",
+      "slot": "Chest",
+      "stats": {
+        "agi": 6,
+        "sta": 14
+      },
+      "id": 10845,
+      "note": "Defense and dodge"
+    },
+    {
+      "name": "Belt of Valor",
+      "slot": "Waist",
+      "stats": {
+        "str": 14,
+        "agi": 7,
+        "sta": 12
+      },
+      "id": 16736,
+      "note": ""
+    },
+    {
+      "name": "Cragplate Greaves",
+      "slot": "Feet",
+      "stats": {
+        "str": 12,
+        "sta": 12
+      },
+      "id": 11919,
+      "note": ""
+    },
+    {
+      "name": "Zarmok’s Plated Signet",
+      "slot": "Ring 1",
+      "stats": {
+        "sta": 9,
+        "hit": 0.5
+      },
+      "id": 275000,
+      "note": ""
+    },
+    {
+      "name": "Rune of the Guard Captain",
+      "slot": "Trinket 2",
+      "stats": {
+        "ap": 14,
+        "hit": 0.7
+      },
+      "id": 19120,
+      "note": "Attack power triples in forest and grassland areas."
+    },
+    {
+      "name": "Venomspitter",
+      "slot": "Off hand",
+      "stats": {
+        "dps": 39.47,
+        "speed": 1.9
+      },
+      "id": 13183,
+      "note": "Poison proc"
+    },
+    {
+      "name": "Houndmaster’s Bow",
+      "slot": "Ranged",
+      "stats": {
+        "str": 3,
+        "ap": 12,
+        "dps": 27.22,
+        "speed": 1.8
+      },
+      "id": 11628,
+      "note": "12 more AP against beasts"
+    },
+    {
+      "name": "Brigam Girdle",
+      "slot": "Waist",
+      "stats": {
+        "str": 14,
+        "sta": 18,
+        "hit": 1
+      },
+      "id": 13142,
+      "note": ""
+    },
+    {
+      "name": "Tombstone Breastplate",
+      "slot": "Chest",
+      "stats": {
+        "str": 12,
+        "sta": 12,
+        "critPct": 2
+      },
+      "id": 13944,
+      "note": ""
+    },
+    {
+      "name": "Bloodmail Boots",
+      "slot": "Feet",
+      "stats": {
+        "agi": 8,
+        "str": 9,
+        "sta": 10,
+        "hit": 1
+      },
+      "id": 14616,
+      "note": ""
+    },
+    {
+      "name": "Satyr’s Bow",
+      "slot": "Ranged",
+      "stats": {
+        "ap": 4,
+        "hit": 1,
+        "dps": 29.79,
+        "speed": 2.4
+      },
+      "id": 18323,
+      "note": "6 more AP against elementals"
+    },
+    {
+      "name": "Flurry Axe",
+      "slot": "Off hand",
+      "stats": {
+        "dps": 35.33,
+        "speed": 1.5
+      },
+      "id": 871,
+      "note": "Extra attack proc"
+    },
+    {
+      "name": "Thaloruun, Crown of the Wild King",
+      "slot": "Head",
+      "id": 278488,
+      "stats": {
+        "str": 28,
+        "agi": 20,
+        "sta": 15,
+        "critPct": 1.5,
+        "expertise": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Eye of Rend",
+      "slot": "Head",
+      "id": 12587,
+      "stats": {
+        "str": 15,
+        "critPct": 1.5,
+        "hit": 0.5
+      },
+      "quality": 3
+    },
+    {
+      "name": "Locket of Forbidden Love",
+      "slot": "Neck",
+      "id": 279498,
+      "stats": {
+        "agi": 10,
+        "sta": 10,
+        "critPct": 1.5,
+        "expertise": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Shoulders of Glory",
+      "slot": "Shoulders",
+      "id": 280903,
+      "stats": {
+        "str": 19,
+        "agi": 13,
+        "sta": 19,
+        "expertise": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Dark Warder's Pauldrons",
+      "slot": "Shoulders",
+      "id": 22241,
+      "stats": {
+        "str": 11,
+        "agi": 17,
+        "sta": 7
+      },
+      "quality": 3
+    },
+    {
+      "name": "Eskhandar's Pelt",
+      "slot": "Back",
+      "id": 18204,
+      "stats": {
+        "ap": 16,
+        "sta": 10,
+        "hit": 1,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Warplate of Burden",
+      "slot": "Chest",
+      "id": 278452,
+      "stats": {
+        "str": 39,
+        "agi": 22,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Timbermaw Tunic",
+      "slot": "Chest",
+      "id": 252484,
+      "stats": {
+        "str": 33,
+        "agi": 18,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Nightwarden Bindings",
+      "slot": "Wrists",
+      "id": 278977,
+      "stats": {
+        "agi": 19,
+        "sta": 10,
+        "hit": 1.5
+      },
+      "quality": 4
+    },
+    {
+      "name": "Great-Horn Gauntlets",
+      "slot": "Hands",
+      "id": 278537,
+      "stats": {
+        "str": 22,
+        "sta": 15,
+        "hit": 1.1,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Moonsplitter Cord",
+      "slot": "Waist",
+      "id": 278308,
+      "stats": {
+        "agi": 24,
+        "int": 13,
+        "hit": 1,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Mortal King Legguards",
+      "slot": "Legs",
+      "id": 278486,
+      "stats": {
+        "str": 26,
+        "agi": 16,
+        "sta": 19,
+        "critPct": 1,
+        "expertise": 1.3
+      },
+      "quality": 4
+    },
+    {
+      "name": "Greaves of Glory",
+      "slot": "Feet",
+      "id": 280900,
+      "stats": {
+        "str": 24,
+        "sta": 17,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Furbolg Berserker's Boots",
+      "slot": "Feet",
+      "id": 287033,
+      "stats": {
+        "str": 18,
+        "spi": 9,
+        "expertise": 1
+      }
+    },
+    {
+      "name": "Band of Fallen Ambition",
+      "slot": "Ring 1",
+      "id": 280212,
+      "stats": {
+        "str": 16,
+        "agi": 14,
+        "hit": 1.6
+      },
+      "quality": 4
+    },
+    {
+      "name": "Ring of Last Light",
+      "slot": "Ring 2",
+      "id": 278311,
+      "stats": {
+        "str": 12,
+        "sta": 10,
+        "hit": 0.8,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Don Julio's Band",
+      "slot": "Ring 2",
+      "id": 19325,
+      "stats": {
+        "ap": 14,
+        "sta": 10,
+        "hit": 1,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Darkmoon Card: Maelstrom",
+      "slot": "Trinket 2",
+      "id": 19289,
+      "stats": {},
+      "quality": 4,
+      "note": "Nature damage proc, stronger against aquatic enemies."
+    },
+    {
+      "name": "Deathbringer",
+      "slot": "Main hand",
+      "id": 17068,
+      "stats": {
+        "dps": 51.55,
+        "speed": 2.9
+      },
+      "quality": 4,
+      "note": "Shadow damage proc."
+    },
+    {
+      "name": "Persuader",
+      "slot": "Main hand",
+      "id": 22384,
+      "stats": {
+        "dps": 45.71,
+        "speed": 2.8,
+        "hit": 1,
+        "critPct": 1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Rumination",
+      "slot": "Off hand",
+      "id": 278218,
+      "stats": {
+        "dps": 51.6,
+        "speed": 2.5,
+        "ap": 24
+      },
+      "quality": 4,
+      "note": "Misses can trigger an extra attack."
+    },
+    {
+      "name": "Crystalstring Hornbow",
+      "slot": "Ranged",
+      "id": 278666,
+      "stats": {
+        "ap": 14,
+        "sta": 6,
+        "hit": 1.1
+      },
+      "quality": 4
+    },
+    {
+      "name": "Bloodseeker",
+      "slot": "Ranged",
+      "id": 19107,
+      "stats": {
+        "str": 8,
+        "agi": 7
+      },
+      "quality": 3
+    },
+    {
+      "name": "Pendant of Celerity",
+      "slot": "Neck",
+      "id": 22340,
+      "stats": {
+        "agi": 10,
+        "hit": 1.0
+      },
+      "note": ""
+    },
+    {
+      "name": "Imperial Jewel",
+      "slot": "Neck",
+      "id": 11933,
+      "stats": {
+        "sta": 8,
+        "ap": 32
+      },
+      "note": ""
+    },
+    {
+      "name": "Premier Mortarplate Shoulders",
+      "slot": "Shoulders",
+      "id": 272637,
+      "stats": {
+        "sta": 19,
+        "str": 12,
+        "critPct": 0.5
+      },
+      "note": "Two Premier Mortarplate pieces grant +40 attack power."
+    },
+    {
+      "name": "Blackveil Cape",
+      "slot": "Back",
+      "id": 11626,
+      "stats": {
+        "str": 6,
+        "agi": 14,
+        "spi": 4
+      },
+      "note": ""
+    },
+    {
+      "name": "Breastplate of Heroism",
+      "slot": "Chest",
+      "id": 226862,
+      "stats": {
+        "sta": 26,
+        "str": 21,
+        "agi": 13,
+        "hit": 1.0
+      },
+      "note": "Unstoppable · 4 pieces can generate 10 Rage and heal you. Six grant +20 Strength."
+    },
+    {
+      "name": "Bracers of the Eclipse",
+      "slot": "Wrists",
+      "id": 18375,
+      "stats": {
+        "agi": 10,
+        "sta": 9,
+        "ap": 24
+      },
+      "note": ""
+    },
+    {
+      "name": "Vambraces of the Sadist",
+      "slot": "Wrists",
+      "id": 13400,
+      "stats": {
+        "sta": 8,
+        "str": 7,
+        "critPct": 1.0
+      },
+      "note": ""
+    },
+    {
+      "name": "Gauntlets of Heroism",
+      "slot": "Hands",
+      "id": 226861,
+      "stats": {
+        "str": 18,
+        "sta": 14,
+        "critPct": 1.0
+      },
+      "note": "Unstoppable · 4 pieces can generate 10 Rage and heal you. Six grant +20 Strength."
+    },
+    {
+      "name": "Death Grips",
+      "slot": "Hands",
+      "id": 18722,
+      "stats": {
+        "str": 22,
+        "hit": 0.5
+      },
+      "note": ""
+    },
+    {
+      "name": "Belt of Heroism",
+      "slot": "Waist",
+      "id": 226864,
+      "stats": {
+        "str": 15,
+        "sta": 14,
+        "agi": 10
+      },
+      "note": "Unstoppable · 4 pieces can generate 10 Rage and heal you. Six grant +20 Strength."
+    },
+    {
+      "name": "Legplates of Heroism",
+      "slot": "Legs",
+      "id": 226859,
+      "stats": {
+        "str": 27,
+        "sta": 15,
+        "agi": 12
+      },
+      "note": "Unstoppable · 4 pieces can generate 10 Rage and heal you. Six grant +20 Strength."
+    },
+    {
+      "name": "Legplates of Reinforced Crystal",
+      "slot": "Legs",
+      "id": 280024,
+      "stats": {
+        "str": 18,
+        "sta": 22,
+        "critPct": 1.0
+      },
+      "note": ""
+    },
+    {
+      "name": "Battleboots of Heroism",
+      "slot": "Feet",
+      "id": 226857,
+      "stats": {
+        "sta": 20,
+        "str": 20,
+        "hit": 1.0
+      },
+      "note": "Unstoppable · 4 pieces can generate 10 Rage and heal you. Six grant +20 Strength."
+    },
+    {
+      "name": "Premier Mortarplate Boots",
+      "slot": "Feet",
+      "id": 272477,
+      "stats": {
+        "sta": 20,
+        "str": 9,
+        "agi": 8
+      },
+      "note": "Two Premier Mortarplate pieces grant +40 attack power."
+    },
+    {
+      "name": "Frostbite",
+      "slot": "Off hand",
+      "id": 19103,
+      "stats": {
+        "str": 15,
+        "speed": 2.7,
+        "dps": 42.59
+      },
+      "note": "",
+      "one": true
+    },
+    {
+      "name": "Cho'Rush's Blade",
+      "slot": "Main hand",
+      "id": 18484,
+      "stats": {
+        "ap": 20,
+        "speed": 2.4,
+        "dps": 40
+      },
+      "note": "+30 additional attack power against humanoids."
+    },
+    {
+      "id": 12590,
+      "name": "Felstriker",
+      "slot": "Main hand",
+      "stats": {
+        "speed": 1.7,
+        "dps": 45.59
+      },
+      "note": "Proc grants guaranteed hits and crits for 3 seconds. Proc damage is excluded from points."
+    },
+    {
+      "id": 11684,
+      "name": "Ironfoe",
+      "slot": "Main hand",
+      "stats": {
+        "speed": 2.4,
+        "dps": 43.54
+      },
+      "note": "Chance for two extra attacks on the next swing. Proc damage is excluded from points."
+    },
+    {
+      "id": 12966,
+      "name": "Blackmist Armguards",
+      "slot": "Wrists",
+      "stats": {
+        "sta": 13,
+        "str": 5,
+        "hit": 1.0
+      },
+      "note": ""
+    },
+    {
+      "id": 19106,
+      "name": "Ice Barbed Spear",
+      "slot": "Main hand",
+      "type": "Polearm",
+      "stats": {
+        "str": 13,
+        "agi": 21,
+        "sta": 20,
+        "dps": 53.9,
+        "speed": 3.6
+      },
+      "source": "Alterac Valley · Hero of the Frostwolf",
+      "note": "Two-handed. Your previous off-hand remains saved.",
+      "two": true,
+      "quality": 3,
+      "one": false
+    },
+    {
+      "id": 647,
+      "name": "Destiny",
+      "slot": "Main hand",
+      "type": "Two-handed sword",
+      "stats": {
+        "str": 10,
+        "dps": 53.9,
+        "speed": 3.6
+      },
+      "source": "World drop · auction house",
+      "note": "The Strength proc is excluded from static points. In the 20 Dec Arms simulation this beat Ice Barbed Spear by about 61 DPS.",
+      "two": true,
+      "quality": 4,
+      "one": false
+    },
+    {
+      "id": 12592,
+      "name": "Blackblade of Shahram",
+      "slot": "Main hand",
+      "type": "Two-handed sword",
+      "stats": {
+        "dps": 59.5,
+        "speed": 3.5
+      },
+      "source": "Upper Blackrock Spire · General Drakkisath",
+      "note": "Proc omitted from points. About 37 DPS above Ice Barbed Spear in the 20 Dec Arms simulation.",
+      "two": true,
+      "quality": 4,
+      "one": false
+    },
+    {
+      "id": 12784,
+      "name": "Arcanite Reaper",
+      "slot": "Main hand",
+      "type": "Two-handed axe",
+      "stats": {
+        "sta": 13,
+        "ap": 62,
+        "dps": 53.9,
+        "speed": 3.8
+      },
+      "source": "Blacksmithing · auction house",
+      "note": "About 12 DPS above Ice Barbed Spear in the 20 Dec Arms simulation. Check material cost first.",
+      "two": true,
+      "quality": 3,
+      "one": false
+    },
+    {
+      "id": 10847,
+      "name": "Dragon's Call",
+      "slot": "Main hand",
+      "type": "Sword",
+      "stats": {
+        "dps": 41.5,
+        "speed": 2.5
+      },
+      "source": "Sunken Temple · Shade of Eranikus",
+      "note": "One-handed. Summon effect omitted from static comparisons.",
+      "two": false,
+      "quality": 4,
+      "one": true
+    },
+    {
+      "id": 272437,
+      "name": "Adaptive Combat Assistant",
+      "slot": "Trinket 1",
+      "stats": {
+        "expertise": 1.1
+      },
+      "note": "Protection option. Absorbs 450 damage for 15 seconds. Deals nearby damage if the shield breaks early.",
+      "source": "Booty Bay · Pix Xizzix · 125 Reals"
+    },
+    {
+      "id": 12583,
+      "name": "Blackhand Doomsaw",
+      "slot": "Main hand",
+      "type": "Polearm",
+      "stats": {
+        "dps": 54.0,
+        "speed": 3.5
+      },
+      "source": "Upper Blackrock Spire · Warchief Rend Blackhand",
+      "note": "Two-handed. Chance on hit: Delivers a fatal wound for 395 to 555 Physical damage (+50% below 25% health). Proc omitted from static points. In the 20 Dec Arms simulation this averaged 695 DPS (+14 over Ice Barbed Spear). Your previous off-hand remains saved.",
+      "two": true,
+      "quality": 3,
+      "one": false
+    }
+  ]
+}

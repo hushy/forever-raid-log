@@ -1,0 +1,35 @@
+.runBar{display:flex;gap:12px;align-items:center;margin:15px 0 16px}
+.runBar select{min-width:0;flex:1;padding:9px 10px;font-size:15px}
+.runHead{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#22282c;padding:12px;border-radius:9px 9px 0 0;border-bottom:1px solid var(--line)}
+.runHead strong{font:600 21px Georgia;color:var(--gold)}
+.runHead span{font-size:13px;color:var(--mint)}
+.runColumn{min-width:0}
+.runColumn h3{margin:19px 0 4px;font-size:11px}
+.runColumn details{margin-top:18px}
+.runColumn summary{font-size:13px}
+.runRow{display:grid;align-items:center;grid-template-columns:36px minmax(0,1.3fr) minmax(0,1fr) minmax(115px,.72fr);gap:10px;text-align:left;width:100%;padding:11px 6px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;overflow-wrap:anywhere;line-height:1.35}
+.runRow:hover,.runRow:focus-visible{background:#24292c}
+.runRow em{display:block;color:#aab3b9;font:normal 12px/1.35 system-ui;margin-top:3px}
+.runGain{color:var(--mint);font-size:13px;text-align:right}
+.runBoss{font-size:13px;font-weight:500;color:#e3dfd8}
+.runColumn details .runGain{color:#c6cacf}
+.runFoot{grid-column:1/-1;color:#afb9bf;margin-top:18px}
+.duoLoot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:12px}
+.duoLoot .runRow{grid-template-columns:minmax(0,1fr) minmax(90px,36%);gap:4px 8px;padding:11px 3px}
+.duoLoot .runRow .ico{display:none}
+.duoLoot .runBoss{grid-column:1/-1;grid-row:2;font-size:12px;color:#ddc8ad}
+.duoLoot .runBoss em{display:inline}
+.duoLoot .runBoss em:before{content:' · '}
+.duoLoot .runGain{grid-column:2;grid-row:1}
+.duoLoot .runHead{flex-wrap:wrap}
+@media(max-width:740px){
+ .views{flex-wrap:wrap;row-gap:2px}.views #dbState{max-width:none;flex-basis:auto}
+ .runBar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px}
+ .runBar label{grid-column:1/-1}.runBar select,.runBar button{font-size:13px;padding:9px 6px}
+ .duoLoot{grid-template-columns:1fr;gap:20px}
+ .runRow{grid-template-columns:minmax(0,1fr) minmax(90px,37%);gap:4px 8px;padding:11px 3px}
+ .runRow .ico{display:none}.runBoss{grid-column:1/-1;grid-row:2;font-size:12px;color:#ddc8ad}
+ .runBoss em{display:inline}.runBoss em:before{content:' · '}.runGain{grid-column:2;grid-row:1}
+ .runHead{flex-wrap:wrap;padding:9px}.runHead strong{font-size:18px}.runHead span{font-size:12px}
+}
+@media(max-width:530px){.views #dbState{flex:1 0 100%;text-align:left;padding:2px 3px 6px}.views{justify-content:space-between}}
