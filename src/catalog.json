@@ -2241,6 +2241,17 @@
       "two": true,
       "quality": 3,
       "one": false
+    },
+    {
+      "id": 13382,
+      "name": "Cannonball Runner",
+      "slot": "Trinket 2",
+      "stats": {
+        "hit": 0.5
+      },
+      "source": "Stratholme: Living · Cannon Master Willey",
+      "note": "Use: Summons a Scarlet Cannon firing 85-139 Holy damage (double vs Undead, 5 min CD). On-use damage excluded from static points.",
+      "quality": 3
     }
   ]
 }

@@ -4,8 +4,8 @@ const page=hash=>boot(ROOT+'/index.html','/'+hash);
 shared.clear();
 const p=page('#fury'),run=p.eval;
 assert.equal(run('score()'),8.7);
-assert.equal(run('s.cash'),100);
-assert.equal(run('T.filter((_,i)=>done(i)).length'),11);
+assert.equal(run('s.cash'),114);
+assert.equal(run('T.filter((_,i)=>done(i)).length'),12);
 for(const role of ['fury','holy']){
  run("switchTo('"+role+"')");
  run('for(const tab of ["All","Duo","Shared","Later","Bags","Done","Solo","Group","All"])filterBy(tab)');

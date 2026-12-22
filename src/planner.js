@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const norm=x=>String(x).toLowerCase().replace(/['’]/g,'').trim(),clone=x=>JSON.parse(JSON.stringify(x));
 const key=r=>'raidlog.19dec.v1.'+r;
-const fresh=r=>({gear:clone(data[r].base),cash:r==='fury'?100:null,extra:0,revision:6,done:r==='holy'?[1]:[],later:[],owned:r==='fury'?[1,5,10,28,29,30]:[],goal:r==='fury'?26:null});
+const fresh=r=>({gear:clone(data[r].base),cash:r==='fury'?114:null,extra:0,revision:7,done:r==='holy'?[1]:[2],later:[],owned:r==='fury'?[1,4,5,10,28,29,30]:[],goal:r==='fury'?26:null});
 let ok=true;
 function read(k){try{return JSON.parse(localStorage.getItem(k))}catch{ok=false;return null}}
 function load(r){
@@ -85,6 +85,15 @@ function load(r){
     g[ringSlot]=clone(data.holy.base['Ring 2']);
   }
   x.revision=6;
+ }
+ if(x.revision<7){
+  if(r==='fury'){
+   if(x.cash===100)x.cash=114;
+   if(!x.done.includes(2))x.done.push(2);
+   if(!x.owned.includes(4))x.owned.push(4);
+   x.later=x.later.filter(i=>i!==2&&i!==4);
+  }
+  x.revision=7;
  }
  return x
 }
@@ -201,7 +210,7 @@ function recentLoot(){
   const state=active?'Equipped':blocked(t,k)?'Inactive':delta?signed(delta)+(pal?' healing':'% hit'):'Compare';
   return '<button class="result q'+t.quality+'" onclick="compareRecent('+id+')"><span><span class="lootMeta">'+esc(from)+'</span><span class="lootName">'+esc(t.name)+'</span><span class="lootMeta">'+esc(note)+'</span></span><span class="rarity">'+esc(state)+' ›</span></button>'
  }).join('');
- const summary=pal?'Armory · 20 Dec, 23:43 Paris. Dungeon wins are listed separately. Select a piece to compare or equip it.':'Armory · 20 Dec, 23:39 Paris. Select a piece to compare or equip it.';
+ const summary=pal?'Armory · 20 Dec, 23:43 Paris. Dungeon wins are listed separately. Select a piece to compare or equip it.':'Armory DPS set verified in bags · 22 Dec, 12:41 Paris (Prot tank set kept separate). Select a piece to compare or equip it.';
  show('Recent loot · '+(pal?'Hushnourse':'Hush'),'<h2>Gear and dungeon wins</h2><p>'+summary+'</p>'+html)
 }
 function compareRecent(id){

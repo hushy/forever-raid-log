@@ -100,7 +100,7 @@
         "",
         0,
         "20 Black Dragonspawn Eyes · group quest",
-        "Last logged as accepted. Check your quest tracker, loot the eyes from Rage Talon dragonkin and continue past Rend if needed. Return to Myranda in Western Plaguelands (50.8, 77.8) and accept Emberstrife. This is one stage of Onyxia access.",
+        "Completed — Drakefire Amulet is already in your bank (Onyxia attunement done).",
         0,
         ""
       ],
@@ -122,7 +122,7 @@
         "Off hand",
         0,
         "Warchief Rend Blackhand",
-        "Bank this until you have Sacred Charge. Equip together for the set bonus. Keep Venomspitter as a backup.",
+        "Already in your bank. Pair with Sacred Charge if switching to Fury dual wield.",
         0,
         ""
       ],
@@ -418,6 +418,11 @@
     },
     "recent": [
       [
+        13382,
+        "Cannon Master Willey · Stratholme Living",
+        "Looted and found in bags (22 Dec). +0.5% hit + Undead cannon proc. Swapping for Rune of the Guard Captain leaves 8.5% hit."
+      ],
+      [
         12583,
         "Warchief Rend Blackhand · UBRS",
         "Equipped in the latest Armory snapshot. Uses both weapon slots. Simmed 695 DPS (+14 over Ice Barbed Spear)."
@@ -466,6 +471,11 @@
         15806,
         "Scholomance · quest",
         "Saved off-hand. Kept inactive with a two-handed weapon."
+      ],
+      [
+        12939,
+        "Warchief Rend Blackhand · UBRS",
+        "Saved in bank for dual wield. Pair with Dal’Rend’s Sacred Charge for +50 AP."
       ]
     ]
   },
