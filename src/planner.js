@@ -176,11 +176,15 @@ function target(i){
   if(eye)return eye
  }
  if(!pal&&(i===7||i===29)){const band=choices('Ring 2').find(k=>norm(s.gear[k][0])==='band of flesh');if(band)return band}
- if(!pal&&i===12){const slot=choices('Trinket 2').find(k=>norm(s.gear[k][0])==='rune of the guard captain');if(slot&&score(swapped(i,slot))>=8)return slot}
- let a=choices(T[i][3]);return a.length>1&&s.gear[a[1]][1]<s.gear[a[0]][1]?a[1]:a[0]}
+ if(!pal&&i===12){const slot=choices('Trinket 2').find(k=>norm(s.gear[k][0])==='rune of the guard captain');if(slot)return slot}
+ const a=choices(T[i][3]),item=T[i][3]&&findItem(T[i][2]);
+ if(a.length>1&&item){const valid=a.filter(k=>!blocked(item,k));if(valid.length)return valid.sort((x,y)=>gearValue({...s.gear,[y]:asGear(item)})-gearValue({...s.gear,[x]:asGear(item)}))[0];}
+ return a[0]}
 function swapped(i,k=target(i)){let g=clone(s.gear);g[k]=T[i].slice(2,3).concat(+T[i][4]);return g}
 function change(i,k=target(i)){return Math.round((score(swapped(i,k))-score())*10)/10}
-const simArmsEP={destiny:145,blackbladeofshahram:48,handofjustice:35};
+// Historical results apply only to the exact reference loadout, not every future Arms set.
+const simArmsEP={destiny:145,blackbladeofshahram:48};
+function referenceArms(){return !pal&&two(s.gear)&&!s.extra&&Object.keys(data.fury.base).every(k=>{const a=s.gear[k],b=data.fury.base[k];return norm(a[0])===norm(b[0])&&a[1]===b[1]&&!a[2]?.custom&&JSON.stringify(gearStats(s.gear,k))===JSON.stringify(gearStats(data.fury.base,k));});}
 function taskInfo(i,k=target(i)){
  const t=T[i],slot=t[3];
  if(!slot)return {gain:0,simNote:'',breaks:''};
@@ -188,16 +192,15 @@ function taskInfo(i,k=target(i)){
  const g=item&&fits(item,k)?{...s.gear,[k]:asGear(item)}:swapped(i,k);
  let gain=Math.round((gearValue(g)-gearValue(s.gear))*10)/10,simNote='',breaks='';
  const key=clean(t[2]);
- if(!pal&&two(s.gear)&&simArmsEP[key]&&!worn(i)){
+ if(referenceArms()&&simArmsEP[key]&&!worn(i)){
   gain=simArmsEP[key];
-  simNote=key==='destiny'?'+36 DPS sim':key==='blackbladeofshahram'?'+12 DPS sim':'+8.5 DPS w/ hit';
+  simNote=key==='destiny'?'+36 DPS · 25 Dec sim':'+12 DPS · 25 Dec sim';
  }
- if(!pal&&two(s.gear)&&key==='bloodmailboots'&&score()<=8.2&&!worn(i)){
-  gain=22;simNote='HoJ hit enabler';
- }
+ if(!pal&&two(s.gear)&&key==='handofjustice'&&score(g)<8&&!worn(i))simNote='Needs a +hit swap';
  if(pal&&setStats(s.gear).tier>=3&&setStats(g).tier<3)breaks='Breaks 3pc';
  if(!pal&&hasDevilsaur(s.gear)&&hasDevilsaur(g)===false)breaks='Breaks Devilsaur';
- return {gain,simNote,breaks};
+ const reviewEffect=!pal&&(/^(Main hand|Off hand|Trinket)/.test(slot))&&!(referenceArms()&&simArmsEP[key]);
+ return {gain,simNote,breaks,reviewEffect};
 }
 function taskGain(i){return taskInfo(i).gain}
 function partners(zone){
@@ -247,9 +250,9 @@ pop.oncancel=e=>{e.preventDefault();dismiss()};
 pop.onclick=e=>{if(e.target===pop){const b=pop.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dismiss()}};
 const btn=(a,t,c='')=>'<button class="'+c+'" onclick="'+esc(a)+'">'+esc(t)+'</button>';
 const panel=(a,t)=>'<div class="panel"><small>'+esc(a)+'</small>'+esc(t)+'</div>';
-function goal(){const eligible=i=>T[i]?.[7]&&!done(i)&&!held(i)&&!late(i);return eligible(s.goal)?s.goal:T.findIndex((_,i)=>eligible(i))}
+function goal(){const eligible=i=>T[i]?.[7]&&!done(i)&&!held(i)&&!late(i);return s.goal===-1?-1:eligible(s.goal)?s.goal:T.findIndex((_,i)=>eligible(i)&&taskGain(i)>=10)}
 function money(){
- const i=goal();show('Undermine Reals','<h2>Booty Bay</h2><p>Pix Xizzix · 28.4, 75.8. Enter your balance after purchases. Equipping gear does not spend currency here.</p><form onsubmit="balance(event)"><label>Current Reals <input type="number" min="0" max="99999" id="cash" placeholder="?" value="'+(s.cash??'')+'"></label><label>Save for<select id="goal">'+T.map((t,j)=>t[7]&&!done(j)&&!held(j)&&!late(j)?'<option value="'+j+'" '+(j===i?'selected':'')+'>'+t[2]+' · '+t[7]+'</option>':'').join('')+(i<0?'<option value="-1">No outstanding purchases</option>':'')+'</select></label><p class="tiny">Prices are planning estimates. Check the vendor before buying.</p><button class="main">Save changes</button></form>')
+ const i=goal();show('Undermine Reals','<h2>Booty Bay</h2><p>Pix Xizzix · 28.4, 75.8. Enter your balance after purchases. Equipping gear does not spend currency here.</p><form onsubmit="balance(event)"><label>Current Reals <input type="number" min="0" max="99999" id="cash" placeholder="?" value="'+(s.cash??'')+'"></label><label>Save for<select id="goal">'+T.map((t,j)=>t[7]&&!done(j)&&!held(j)&&!late(j)?'<option value="'+j+'" '+(j===i?'selected':'')+'>'+t[2]+' · '+t[7]+'</option>':'').join('')+('<option value="-1" '+(i<0?'selected':'')+'>No planned purchase</option>')+'</select></label><p class="tiny">Prices are planning estimates. Check the vendor before buying.</p><button class="main">Save changes</button></form>')
 }
 function balance(e){e.preventDefault();const cash=$('cash').value,goal=+$('goal').value;update(()=>{s.cash=cash===''?null:+cash;s.goal=goal},'Currency updated')}
 function recentLoot(){
@@ -272,7 +275,7 @@ function compareRecent(id){
 }
 function route(){
  if(!pal&&two(s.gear)){
-  show('Upgrade route','<h2>Arms · two-handed</h2><p>'+unit(score())+' hit against a level 63 boss. Aim for 8%.</p>'+panel('Main hand · 25 Dec comparison','Demonshear averaged 723 DPS (+14 over Doomsaw w/ Windfury). Destiny averaged 759 (+36) and Blackblade of Shahram averaged 734 (+12). Three-minute WoWSims tests with live Arms gear, raid buffs and Windfury.')+panel('Chest · #1 upgrade','One unbound Stormshroud Armor in bags adds +13.7 DPS over Warrior’s Embrace. Longer-term: Timbermaw Tunic (+32), Savage Gladiator Chain (+25), Tombstone Breastplate (+21) or Breastplate of Heroism (+17).')+panel('HoJ & bank +hit','Shroud of Domination leaves 8.2% hit, so dropping Rune alone drops to 7.5%. Pair HoJ with Bloodmail Boots (+8.5 DPS, 8.5% hit) or Satyr’s Bow. Bank/bag hit cloaks (Pale Moon / Tidemistress) are DPS-neutral.')+panel('Reals · Adaptive Combat Assistant bought','Adaptive Combat Assistant (125 Reals) is in bags for Prot tanking (+1.1% expertise + 450 absorb). Keep Rune of the Guard Captain for Arms raid DPS; Howler’s Furs and Cutthroat’s Signet are low-value sidegrades.')+btn('recentLoot()','Recent loot'));
+  show('Upgrade route','<h2>Arms · two-handed</h2><p>Saved 25 Dec reference results; these DPS figures are not recomputed after gear edits.</p><p>'+unit(score())+' hit against a level 63 boss. Aim for 8%.</p>'+panel('Main hand · 25 Dec comparison','Demonshear averaged 723 DPS (+14 over Doomsaw w/ Windfury). Destiny averaged 759 (+36) and Blackblade of Shahram averaged 734 (+12). Three-minute WoWSims tests with live Arms gear, raid buffs and Windfury.')+panel('Chest · #1 upgrade','One unbound Stormshroud Armor in bags adds +13.7 DPS over Warrior’s Embrace. Longer-term: Timbermaw Tunic (+32), Savage Gladiator Chain (+25), Tombstone Breastplate (+21) or Breastplate of Heroism (+17).')+panel('HoJ & bank +hit','Shroud of Domination leaves 8.2% hit, so dropping Rune alone drops to 7.5%. Pair HoJ with Bloodmail Boots (+8.5 DPS, 8.5% hit) or Satyr’s Bow. Bank/bag hit cloaks (Pale Moon / Tidemistress) are DPS-neutral.')+panel('Reals · Adaptive Combat Assistant bought','Adaptive Combat Assistant (125 Reals) is in bags for Prot tanking (+1.1% expertise + 450 absorb). Keep Rune of the Guard Captain for Arms raid DPS; Howler’s Furs and Cutthroat’s Signet are low-value sidegrades.')+btn('recentLoot()','Recent loot'));
   return
  }
 
@@ -308,7 +311,7 @@ function inspect(i,k=target(i)){
  if(slot==='Off hand'&&two(s.gear)&&!active){body+=panel('Inactive off-hand','Choose a one-handed weapon before equipping this item.')}else if(slot&&!active){
  if(choices(slot).length>1)body+='<label>Replace<select onchange="inspect('+i+',this.value)">'+choices(slot).map(x=>'<option value="'+x+'" '+(x===k?'selected':'')+'>'+x+' · '+esc(s.gear[x][0])+'</option>').join('')+'</select></label>';
  const g=swapped(i,k),delta=change(i,k);
- const ti=taskInfo(i,k);body+=panel(k+' · '+(ti.simNote||signed(ti.gain)+' pts')+(delta?' · '+signed(delta)+(pal?' heal':'% hit'):'')+(ti.breaks?' · '+ti.breaks:''),s.gear[k][0]+(k==='Main hand'&&two(g)?' + '+s.gear['Off hand'][0]:k==='Main hand'&&two(s.gear)?' (off-hand restored)':'')+' → '+name+' · '+unit(score())+' → '+unit(score(g)));
+ const ti=taskInfo(i,k);body+=panel(k+' · '+(ti.simNote||(ti.reviewEffect?'Re-sim weapon / proc':signed(ti.gain)+' pts'))+(delta?' · '+signed(delta)+(pal?' heal':'% hit'):'')+(ti.breaks?' · '+ti.breaks:''),s.gear[k][0]+(k==='Main hand'&&two(g)?' + '+s.gear['Off hand'][0]:k==='Main hand'&&two(s.gear)?' (off-hand restored)':'')+' → '+name+' · '+unit(score())+' → '+unit(score(g)));
  if(!pal&&score(g)<8)body+='<p class="tiny">'+Math.round((8-score(g))*10)/10+' percentage points below the special hit target after this swap.</p>'
  }
  if(price&&!active&&!held(i))body+=panel(price+' Reals',s.cash==null?'Enter your balance in Edit Reals.':s.cash>=price?'Enough saved. Update your balance after buying.':(price-s.cash)+' more needed.');
@@ -347,21 +350,22 @@ function draw(){
  $('tabs').innerHTML=filters.map(t=>btn("filterBy('"+t+"')",t+(['Later','Bags','Done'].includes(t)?' '+ids.filter(i=>match(i,t)).length:''),tab===t?'on':'')).join('');
  const rows=ids.filter(i=>match(i,tab)&&(relevant(r,i)||held(i)||done(i)||late(i)));
  const byGain=(a,b)=>taskGain(b)-taskGain(a)||(T[a][7]||0)-(T[b][7]||0);
- const topUpgrades=rows.filter(i=>ready(i)&&taskGain(i)>=10&&!(T[i][2].includes('Tribal Guardian')&&!worn(3))).sort(byGain);
+ const topUpgrades=rows.filter(i=>ready(i)&&taskGain(i)>=10&&!taskInfo(i).reviewEffect&&!(T[i][2].includes('Tribal Guardian')&&!worn(3))).sort(byGain);
  const sidegrades=rows.filter(i=>ready(i)&&!topUpgrades.includes(i)).sort(byGain);
  const bagged=rows.filter(i=>held(i)&&!done(i)).sort(byGain);
  const parked=rows.filter(i=>late(i)&&!done(i)).sort(byGain);
  const finished=rows.filter(i=>done(i));
  const affordable=i=>!T[i][7]||(s.cash!=null&&s.cash>=T[i][7]);
- const next=topUpgrades.find(affordable)??topUpgrades[0]??sidegrades.find(affordable)??sidegrades[0];
+ const ownedUpgrade=bagged.find(i=>!late(i)&&taskGain(i)>=10&&!taskInfo(i).reviewEffect&&relevant(r,i));
+ const next=ownedUpgrade??topUpgrades.find(affordable)??topUpgrades[0]??sidegrades.find(i=>affordable(i)&&(!T[i][3]||taskGain(i)>0||taskInfo(i).reviewEffect));
  const t=T[next],nt=next!=null?taskInfo(next):null;
  $('card').hidden=!t;
- if(t)$('card').innerHTML='<b>Up next · '+t[1]+(nt&&nt.gain>=10?' · '+(nt.simNote||'+'+nt.gain+' pts'):'')+'</b><h2>'+t[2]+'</h2><p>'+t[5]+(tab==='Shared'?' · '+(pal?warSpec():'Holy')+' wants '+partners(t[1]).join(', '):'')+'</p>'+btn('inspect('+next+')','View action →','main');
+ if(t)$('card').innerHTML='<b>Up next · '+(held(next)?'Already in bags':t[1])+(nt&&nt.gain>=10&&!nt.reviewEffect?' · '+(nt.simNote||'+'+nt.gain+' pts'):'')+'</b><h2>'+t[2]+'</h2><p>'+t[5]+(tab==='Shared'?' · '+(pal?warSpec():'Holy')+' wants '+partners(t[1]).join(', '):'')+'</p>'+btn('inspect('+next+')','View action →','main');
  function renderRow(i){
   const [m,z,n,k,,boss,,price]=T[i],ti=k&&!done(i)?taskInfo(i):{gain:0,simNote:'',breaks:''},delta=k&&!done(i)?change(i):0;
   const sub=m+' · '+z+' · '+boss+(ti.breaks?' · '+ti.breaks:'')+(delta&&!done(i)?' · '+signed(delta)+(pal?' heal':'% hit'):'');
-  const badge=done(i)?worn(i)?'Equipped':'Done':held(i)?(ti.gain>=10?(ti.simNote||'+'+ti.gain+' pts')+' · Bag':'In bags'):late(i)?'Later':ti.simNote?ti.simNote:k?(ti.gain>=10?'+'+ti.gain+' pts':ti.gain<0?ti.gain+' pts':'Sidegrade'):price?price+' Reals':'';
-  return '<button id="task-'+i+'" class="row '+(i===next?'selected':'')+'" onclick="inspect('+i+')"><span class="num '+(done(i)?'done':'')+'">'+(done(i)?'✓':String(i+1).padStart(2,'0'))+'</span><span>'+n+'<em>'+sub+'</em></span><span class="hit">'+badge+'</span><span class="arrow">›</span></button>';
+  const badge=done(i)?worn(i)?'Equipped':'Done':held(i)?(ti.gain>=10&&!ti.reviewEffect?(ti.simNote||'+'+ti.gain+' pts')+' · Bag':'In bags'):late(i)?'Later':ti.simNote?ti.simNote:ti.reviewEffect?'Compare effect':k?(ti.gain>=10?'+'+ti.gain+' pts':ti.gain<0?ti.gain+' pts':'Sidegrade'):price?price+' Reals':'';
+  return '<button id="task-'+i+'" class="row '+(i===next?'selected':'')+'" onclick="inspect('+i+')"><span class="num '+(done(i)?'done':'')+'">'+(done(i)?'✓':i===next?'★':'·')+'</span><span>'+n+'<em>'+sub+'</em></span><span class="hit">'+badge+'</span><span class="arrow">›</span></button>';
  }
  let html='';
  if(['Later','Bags','Done'].includes(tab)){

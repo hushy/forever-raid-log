@@ -155,7 +155,7 @@
         "Ring 2",
         10,
         "Pix Xizzix · 28.4, 75.8",
-        "Low priority for Arms: only +1.0 DPS over Blackstone Ring for 75 Reals (-4.0 DPS vs Painweaver Band). Skip unless you specifically want a +1% hit ring swap.",
+        "25 Dec reference sim, not recalculated for changed gear. Low priority for Arms: only +1.0 DPS over Blackstone Ring for 75 Reals (-4.0 DPS vs Painweaver Band). Skip unless you specifically want a +1% hit ring swap.",
         75,
         ""
       ],
@@ -210,7 +210,7 @@
         "Trinket 2",
         0,
         "Emperor Dagran Thaurissan",
-        "With Shroud of Domination (8.2% hit), dropping Rune alone leaves 7.5% hit. Pair HoJ with Bloodmail Boots (+8.5 DPS, 8.5% hit) or Satyr’s Bow; bank/bag hit cloaks (Pale Moon / Tidemistress) are DPS-neutral.",
+        "25 Dec reference sim, not recalculated for changed gear. With Shroud of Domination (8.2% hit), dropping Rune alone leaves 7.5% hit. Pair HoJ with Bloodmail Boots (+8.5 DPS, 8.5% hit) or Satyr’s Bow; bank/bag hit cloaks (Pale Moon / Tidemistress) are DPS-neutral.",
         0,
         ""
       ],
@@ -232,7 +232,7 @@
         "Back",
         10,
         "Pix Xizzix · 28.4, 75.8",
-        "28 AP and 1% hit. Slightly behind Shroud of Domination alone, though it enables HoJ at 8.5% hit (+7.5 DPS). Save Reals for Adaptive Combat Assistant (125) if tanking.",
+        "25 Dec reference sim, not recalculated for changed gear. 28 AP and 1% hit. Slightly behind Shroud of Domination alone, though it enables HoJ at 8.5% hit (+7.5 DPS). Adaptive Combat Assistant is already owned for tanking.",
         75,
         ""
       ],
@@ -375,7 +375,7 @@
         "Main hand",
         0,
         "General Drakkisath",
-        "Two-handed sword. Compare with Demonshear (+12 DPS in 25 Dec Arms sim).",
+        "25 Dec reference sim, not recalculated for changed gear. Two-handed sword. Compare with Demonshear (+12 DPS in 25 Dec Arms sim).",
         0,
         ""
       ],
@@ -419,7 +419,7 @@
         "Main hand",
         0,
         "Balnazzar · final boss",
-        "Looted from Balnazzar and equipped in the 25 Dec Armory snapshot (+14 DPS over Blackhand Doomsaw with Windfury).",
+        "25 Dec reference sim, not recalculated for changed gear. Looted from Balnazzar and equipped in the 25 Dec Armory snapshot (+14 DPS over Blackhand Doomsaw with Windfury).",
         0,
         ""
       ],
@@ -440,8 +440,8 @@
         "Timbermaw Tunic",
         "Chest",
         0,
-        "Leatherworking / AH · #1 pre-raid Chest (+32 DPS)",
-        "Biggest non-weapon Arms upgrade (+32.3 DPS over Warrior’s Embrace in 25 Dec sim). Compare AH price vs Leatherworking mats.",
+        "Leatherworking / AH · #1 pre-raid Chest",
+        "25 Dec reference sim, not recalculated for changed gear. Biggest non-weapon Arms upgrade (+32.3 DPS over Warrior’s Embrace in 25 Dec sim). Compare AH price vs Leatherworking mats.",
         0,
         ""
       ],
@@ -451,8 +451,8 @@
         "Destiny",
         "Main hand",
         0,
-        "World / Strat BoE · #1 pre-raid 2H (+36 DPS)",
-        "Huge +200 Strength proc (+36.0 DPS over Demonshear in 25 Dec Arms sim). Buy only at a fair price; otherwise keep Demonshear into raids.",
+        "World / Strat BoE · #1 pre-raid 2H",
+        "25 Dec reference sim, not recalculated for changed gear. Huge +200 Strength proc (+36.0 DPS over Demonshear in 25 Dec Arms sim). Buy only at a fair price; otherwise keep Demonshear into raids.",
         0,
         ""
       ],
@@ -463,7 +463,7 @@
         "Ring 1",
         10,
         "Frostwolf Clan Exalted",
-        "Replaces Blackstone Ring while keeping 8.2% hit (+6.6 DPS, +1% crit).",
+        "25 Dec reference sim, not recalculated for changed gear. Replaces Blackstone Ring while keeping 8.2% hit (+6.6 DPS, +1% crit).",
         0,
         ""
       ],
@@ -473,8 +473,8 @@
         "Stormshroud Armor",
         "Chest",
         0,
-        "5x unbound in bags (+13.7 DPS)",
-        "You have 5 unbound copies in bags (+2% crit). Equip one for an instant +13.7 DPS over Warrior’s Embrace if you don’t want to sell all 5.",
+        "5x unbound in bags",
+        "One unbound copy can replace Warrior’s Embrace. Equipping it binds it; keep the other copies for sale. The 25 Dec reference sim measured +13.7 DPS for this swap; re-sim after other gear changes.",
         0,
         ""
       ]
