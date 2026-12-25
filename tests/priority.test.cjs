@@ -30,13 +30,13 @@ for(const role of ['fury','holy']){
  }
 }
 e("switchTo('holy');chooseSlot(14);comparePath(1);commitLoot();chooseSlot(15)");
-assert.equal(e('score()'),374);assert(e("priorities['Off hand'].locked"));assert(p.find('#body').textContent.includes('Evergreen Shield'));
+assert.equal(e('score()'),437);assert(e("priorities['Off hand'].locked"));assert(p.find('#body').textContent.includes('Evergreen Shield'));
 e('dismiss();undo();switchTo("fury")');
 e("previewLoot(findItem('Skullforge Reaver'),'Main hand');commitLoot()");
 assert.equal(e("priorities['Off hand'].easy.t.name"),"Frostbite");
 assert(e('priorities.Hands.bis.delta===-0.9'));
 assert(e('priorities["Trinket 2"].pre.unavailable'));
-e("s.cash=75;rankSlots()");assert(e("priorities.Back.easy.ready"));
+e("s.gear.Back=['Cloak of the Tidemistress',5];s.cash=75;rankSlots()");assert(e("priorities.Back.easy.ready"));
 e("s.gear.Waist=['Belt of Valor',0,{stats:{dps:35.36,agi:20,str:12,ap:4,critPct:2}}];save()");
 assert.equal(boot(ROOT+'/index.html').eval('s.gear.Waist[2].stats.agi'),7);
 console.log('PASS · all 34 recommendations, comparisons, updates, undo, sets, two-hand rules, cost, migration and filters');

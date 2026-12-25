@@ -14,8 +14,8 @@
         15
       ],
       "Back": [
-        "Cloak of the Tidemistress",
-        5
+        "Shroud of Domination",
+        0
       ],
       "Chest": [
         "Warrior’s Embrace",
@@ -58,7 +58,7 @@
         7
       ],
       "Main hand": [
-        "Blackhand Doomsaw",
+        "Demonshear",
         0
       ],
       "Off hand": [
@@ -144,7 +144,7 @@
         "",
         0,
         "Strength · ask an enchanter",
-        "Both Devilsaur pieces are already equipped. The gloves had no permanent enchant in the saved set. Compare Greater and Superior Strength fees. Keep the two pieces together for 2% hit.",
+        "Completed — Chest, Hands, and Legs have +10 AP / +40 Armor in the 25 Dec Armory snapshot.",
         0,
         ""
       ],
@@ -155,7 +155,7 @@
         "Ring 2",
         10,
         "Pix Xizzix · 28.4, 75.8",
-        "Compare with Painweaver Band. Cutthroat’s Signet adds 1% hit and 14 Agility if you drop hit elsewhere.",
+        "Low priority for Arms: only +1.0 DPS over Blackstone Ring for 75 Reals (-4.0 DPS vs Painweaver Band). Skip unless you specifically want a +1% hit ring swap.",
         75,
         ""
       ],
@@ -210,7 +210,7 @@
         "Trinket 2",
         0,
         "Emperor Dagran Thaurissan",
-        "With the 8.7% UBRS set, replace Rune of the Guard Captain for exactly 8% hit. Keep Heart of Wyrmthalak. Check hit again if you change your cloak.",
+        "With Shroud of Domination (8.2% hit), dropping Rune alone leaves 7.5% hit. Pair HoJ with Bloodmail Boots (+8.5 DPS, 8.5% hit) or Satyr’s Bow; bank/bag hit cloaks (Pale Moon / Tidemistress) are DPS-neutral.",
         0,
         ""
       ],
@@ -232,7 +232,7 @@
         "Back",
         10,
         "Pix Xizzix · 28.4, 75.8",
-        "28 attack power and 1% hit. Only about 1% DPS over Cloak of the Tidemistress in the 20 Dec Arms setup. Save your Reals if you plan to tank.",
+        "28 AP and 1% hit. Slightly behind Shroud of Domination alone, though it enables HoJ at 8.5% hit (+7.5 DPS). Save Reals for Adaptive Combat Assistant (125) if tanking.",
         75,
         ""
       ],
@@ -364,7 +364,7 @@
         "Trinket 2",
         0,
         "Pix Xizzix · 28.4, 75.8",
-        "Optional Protection goal. Compare with Fingerbreaker Stamp in your tank set. Keep Heart of Wyrmthalak for Arms.",
+        "Bought (125 Reals). Keep in bags for your Protection tank set (+1.1% expertise + 450 absorb shield). Pair with Cloak of the Tidemistress in Prot for exact 8.0% hit; keep Rune of the Guard Captain for single-target Arms raid DPS.",
         125,
         ""
       ],
@@ -375,7 +375,7 @@
         "Main hand",
         0,
         "General Drakkisath",
-        "Two-handed sword. Compare with Blackhand Doomsaw before switching.",
+        "Two-handed sword. Compare with Demonshear (+12 DPS in 25 Dec Arms sim).",
         0,
         ""
       ],
@@ -408,7 +408,73 @@
         "Main hand",
         0,
         "Warchief Rend Blackhand",
-        "Looted from Rend and equipped in the latest Armory snapshot. Keep Ice Barbed Spear for Solo/PvP and both swords for dual wield.",
+        "Saved two-handed polearm from Rend. Keep Demonshear equipped for raids with Windfury.",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Stratholme Living",
+        "Demonshear",
+        "Main hand",
+        0,
+        "Balnazzar · final boss",
+        "Looted from Balnazzar and equipped in the 25 Dec Armory snapshot (+14 DPS over Blackhand Doomsaw with Windfury).",
+        0,
+        ""
+      ],
+      [
+        "Group",
+        "Upper Blackrock Spire",
+        "Shroud of Domination",
+        "Back",
+        0,
+        "Lord Valthalak",
+        "Looted and equipped in the 25 Dec Armory snapshot. Leaves 8.2% hit.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Crafts & auction house",
+        "Timbermaw Tunic",
+        "Chest",
+        0,
+        "Leatherworking / AH · #1 pre-raid Chest (+32 DPS)",
+        "Biggest non-weapon Arms upgrade (+32.3 DPS over Warrior’s Embrace in 25 Dec sim). Compare AH price vs Leatherworking mats.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Auction house",
+        "Destiny",
+        "Main hand",
+        0,
+        "World / Strat BoE · #1 pre-raid 2H (+36 DPS)",
+        "Huge +200 Strength proc (+36.0 DPS over Demonshear in 25 Dec Arms sim). Buy only at a fair price; otherwise keep Demonshear into raids.",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "Alterac Valley",
+        "Don Julio’s Band",
+        "Ring 1",
+        10,
+        "Frostwolf Clan Exalted",
+        "Replaces Blackstone Ring while keeping 8.2% hit (+6.6 DPS, +1% crit).",
+        0,
+        ""
+      ],
+      [
+        "Solo",
+        "In bags · free swap",
+        "Stormshroud Armor",
+        "Chest",
+        0,
+        "5x unbound in bags (+13.7 DPS)",
+        "You have 5 unbound copies in bags (+2% crit). Equip one for an instant +13.7 DPS over Warrior’s Embrace if you don’t want to sell all 5.",
         0,
         ""
       ]
@@ -418,6 +484,36 @@
     },
     "recent": [
       [
+        272437,
+        "Pix Xizzix · Booty Bay (Bought · 125 Reals)",
+        "Bought for Prot tanking (+1.1% expertise + 450 absorb). Pair with Cloak of the Tidemistress in Prot for 8.0% hit; keep Rune of the Guard Captain for Arms raid DPS."
+      ],
+      [
+        13348,
+        "Balnazzar · Stratholme Living",
+        "Equipped in the 25 Dec Armory snapshot. Uses both weapon slots (+14 DPS over Doomsaw with Windfury)."
+      ],
+      [
+        22337,
+        "Lord Valthalak · UBRS",
+        "Equipped in the 25 Dec Armory snapshot. Leaves 8.2% hit."
+      ],
+      [
+        15056,
+        "In bags (5x unbound BoE)",
+        "Stormshroud Armor (+2% crit). +13.7 DPS over Warrior’s Embrace if equipped instead of sold."
+      ],
+      [
+        276737,
+        "In bags · +0.5% hit",
+        "Previous cloak. Covers 8.0% hit if swapping Rune for HoJ without Bloodmail Boots."
+      ],
+      [
+        18734,
+        "In bank · +0.3% hit",
+        "Pale Moon Cloak (+9 Str, +0.3% hit). Backup hit swap in bank."
+      ],
+      [
         13382,
         "Cannon Master Willey · Stratholme Living",
         "Looted and found in bags (22 Dec). +0.5% hit + Undead cannon proc. Swapping for Rune of the Guard Captain leaves 8.5% hit."
@@ -425,7 +521,7 @@
       [
         12583,
         "Warchief Rend Blackhand · UBRS",
-        "Equipped in the latest Armory snapshot. Uses both weapon slots. Simmed 695 DPS (+14 over Ice Barbed Spear)."
+        "Previous Arms weapon, kept in bags."
       ],
       [
         13098,
@@ -494,23 +590,23 @@
         20
       ],
       "Back": [
-        "Raincaster Drape",
-        16
+        "Drape of Recovery",
+        31
       ],
       "Chest": [
         "Plate of the Scarlet Bastion",
         35
       ],
       "Wrists": [
-        "Sunscale Wristguards",
-        0
+        "Soulforge Bindings",
+        18
       ],
       "Hands": [
-        "Kor’kron Battle Gauntlets",
-        0
+        "Soulforge Fists",
+        24
       ],
       "Waist": [
-        "Dawnspire Cord",
+        "Soulforge Cord",
         18
       ],
       "Legs": [
@@ -518,8 +614,8 @@
         24
       ],
       "Feet": [
-        "Dragonrider Boots",
-        18
+        "Faith Healer's Boots",
+        24
       ],
       "Ring 1": [
         "Fordring’s Seal",
@@ -534,19 +630,19 @@
         0
       ],
       "Trinket 2": [
-        "Eye of the Beast",
+        "Rune of the Dawn",
         0
       ],
       "Main hand": [
-        "Yaely’s Mending Tool",
-        94
+        "Masterwork Crimson Hammer",
+        127
       ],
       "Off hand": [
         "Penelope’s Rose",
         22
       ],
       "Libram": [
-        "Empty",
+        "Libram of Economy",
         0
       ]
     },
@@ -558,7 +654,7 @@
         "Main hand",
         135,
         "Balnazzar · final boss",
-        "Defeat Dathrohan and Balnazzar on the Scarlet side. The two-hander gives 135 healing, up 19 over Yaely’s Mending Tool and Penelope’s Rose combined. Compare Intellect and Spirit too.",
+        "Masterwork Crimson Hammer + Penelope’s Rose already totals 149 healing (+14 over the two-hander). Keep your one-hand setup unless you want the extra Intellect.",
         0,
         "grand",
         "+26 Int"
@@ -666,7 +762,7 @@
         "Waist",
         29,
         "Alzzin the Wildshaper",
-        "Complete the east wing through Alzzin. This belt trades some Intellect for 6 mana per 5 seconds and extra healing. No summon needed.",
+        "Complete the east wing through Alzzin. This belt trades some Intellect for 6 mana per 5 seconds and extra healing. No summon needed. Warning: swapping out Soulforge Cord breaks your 3-piece Soulforge (+8 MP5) bonus until Stage 3–4 Soulforge is done.",
         0,
         "whip",
         "+9 Int · +6 MP5"
@@ -702,7 +798,7 @@
         "Wrists",
         29,
         "Kirtonos the Herald · optional summon",
-        "Bring Blood of Innocents to summon Kirtonos in Scholomance. Gather everyone on the balcony before using the brazier. These bracers add 29 healing over Sunscale Wristguards.",
+        "Bring Blood of Innocents to summon Kirtonos in Scholomance. Gather everyone on the balcony before using the brazier. These bracers add 29 healing over Sunscale Wristguards. Warning: swapping out Soulforge Bindings breaks your 3-piece Soulforge (+8 MP5) bonus until Stage 3–4 Soulforge is done.",
         0,
         "loom",
         "+7 Int · +3 MP5"
@@ -862,6 +958,18 @@
         0,
         "",
         ""
+      ],
+      [
+        "Group",
+        "Blackrock Depths",
+        "Mantle of Lost Hope",
+        "Shoulders",
+        26,
+        "Lord Roccor",
+        "Strong standalone shoulder upgrade (+6 healing, +11 Int, +4 MP5 over Mantle of the Scarlet Crusade) without breaking Soulforge 3-piece.",
+        0,
+        "mantle",
+        "+11 Int · +4 MP5"
       ]
     ],
     "previous": {
@@ -875,24 +983,69 @@
     },
     "recent": [
       [
-        17045,
-        "Stratholme · Aurius’ Reckoning",
-        "Equipped in the latest Armory snapshot. Adds 3 healing and 4 Intellect over Bloodmaster’s Ring."
+        276404,
+        "Crimson Hammersmith · Stratholme Living",
+        "Equipped in the 24 Dec Armory snapshot. +127 healing; pairs with Penelope’s Rose (149 total)."
       ],
       [
-        18102,
-        "Rend Blackhand · UBRS",
-        "Won in UBRS and equipped in the latest Armory snapshot. Adds 18 healing over Worgbinder’s Treads."
+        272413,
+        "Pix Xizzix · Booty Bay",
+        "Equipped in the 24 Dec Armory snapshot. +31 healing and +4 MP5."
+      ],
+      [
+        272436,
+        "Pix Xizzix · Booty Bay",
+        "Equipped in the 24 Dec Armory snapshot. Holy Light costs 5% less mana."
+      ],
+      [
+        226977,
+        "Soulforge · Stage 1",
+        "Equipped in the 24 Dec Armory snapshot (1 of 3 Soulforge pieces for +8 MP5)."
+      ],
+      [
+        226982,
+        "Soulforge · Stage 2",
+        "Equipped in the 24 Dec Armory snapshot (2 of 3 Soulforge pieces for +8 MP5)."
+      ],
+      [
+        226978,
+        "Soulforge · Stage 2",
+        "Equipped in the 24 Dec Armory snapshot (3 of 3 Soulforge pieces — +8 MP5 active)."
+      ],
+      [
+        22247,
+        "Warchief Rend Blackhand · UBRS",
+        "Equipped in the 24 Dec Armory snapshot. +24 healing over 0 and +6 over Dragonrider Boots."
+      ],
+      [
+        19812,
+        "Argent Dawn quest · EPL",
+        "Equipped in the 24 Dec Armory snapshot. +46 spell power vs Undead only — swap back to Eye of the Beast on non-Undead raid bosses."
+      ],
+      [
+        13968,
+        "General Drakkisath · UBRS",
+        "Previous Trinket 2. Swap back in over Rune of the Dawn on non-Undead bosses."
+      ],
+      [
+        17045,
+        "Stratholme · Aurius’ Reckoning",
+        "Equipped in the 24 Dec Armory snapshot. Adds 3 healing and 4 Intellect over Bloodmaster’s Ring."
       ],
       [
         16729,
         "The Beast · UBRS",
-        "Won on 20 Dec. Keep for the Soulforge shoulders quest."
+        "Won on 20 Dec. Keep for the Soulforge shoulders quest (Stage 3)."
       ],
       [
         16726,
         "Drakkisath · UBRS",
-        "Won on 19 Dec. Keep for the Soulforge chest quest."
+        "Won on 19 Dec. Keep for the Soulforge chest quest (Stage 4)."
+      ],
+      [
+        18102,
+        "Rend Blackhand · UBRS",
+        "Previous boots (Dragonrider Boots)."
       ],
       [
         280009,

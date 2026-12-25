@@ -25,13 +25,13 @@ for(const role of ['arms','fury','holy']){
   e('dismiss()')
  }
 }
-e('chooseSlot(2)');assert(p.find('#hits').textContent.includes('+60 healing'));
-e('comparePath(1);commitLoot()');assert.equal(e('score()'),353);
+e('chooseSlot(2)');assert(p.find('#hits').textContent.includes('+36 healing'));
+e('comparePath(1);commitLoot()');assert.equal(e('score()'),449);
 e('chooseSlot(6);comparePath(1)');assert(p.find('#body').textContent.includes('Gain 44 healing'));
-e('commitLoot()');assert.equal(e('score()'),415);
-e('undo()');assert.equal(e('score()'),353);
+e('commitLoot()');assert.equal(e('score()'),487);
+e('undo()');assert.equal(e('score()'),449);
 e('switchTo("fury");chooseSlot(6)');assert(p.find('#hits').textContent.includes('breaks Devilsaur'));
-e('comparePath(3);commitLoot()');assert.equal(e('score()'),6.7);
+e('comparePath(3);commitLoot()');assert.equal(e('score()'),6.2);
 e('undo()');
 e('for(const k of ["Shoulders","Feet"])applyItem(priorities[k].ranked.find(a=>a.t.name.startsWith("Premier ")).t,k)');
 assert.equal(e("setStats(s.gear).ap"),40);

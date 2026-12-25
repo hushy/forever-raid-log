@@ -1186,6 +1186,18 @@
       },
       "source": "Stratholme · Aurius’ Reckoning",
       "note": "Quest reward from Aurius in Stratholme. +12 general spell power counted once as healing."
+    },
+    {
+      "id": 19812,
+      "name": "Rune of the Dawn",
+      "slot": "Trinket 2",
+      "type": "Trinket",
+      "stats": {
+        "heal": 0
+      },
+      "source": "Eastern Plaguelands · Argent Dawn quest",
+      "note": "Bonus spell power (+46) vs Undead only. Swap back to Eye of the Beast / Royal Seal on non-Undead raid bosses.",
+      "quality": 3
     }
   ],
   "fury": [
@@ -2251,6 +2263,60 @@
       },
       "source": "Stratholme: Living · Cannon Master Willey",
       "note": "Use: Summons a Scarlet Cannon firing 85-139 Holy damage (double vs Undead, 5 min CD). On-use damage excluded from static points.",
+      "quality": 3
+    },
+    {
+      "id": 13348,
+      "name": "Demonshear",
+      "slot": "Main hand",
+      "type": "Two-handed sword",
+      "stats": {
+        "dps": 53.9,
+        "speed": 3.8
+      },
+      "source": "Stratholme Living · Balnazzar",
+      "note": "Two-handed. Chance on hit: Shadow Bolt (~1.1 PPM). Simmed 723 DPS (+14 over Blackhand Doomsaw with Windfury). Your previous off-hand remains saved.",
+      "two": true,
+      "quality": 3,
+      "one": false
+    },
+    {
+      "id": 22337,
+      "name": "Shroud of Domination",
+      "slot": "Back",
+      "type": "Cloth",
+      "stats": {
+        "str": 17,
+        "sta": 8
+      },
+      "source": "UBRS · Lord Valthalak",
+      "note": "0% hit. Leaves 8.2% hit—keep Rune of the Guard Captain until you add another hit piece (Bloodmail Boots or bank/bag +hit cloak).",
+      "quality": 3
+    },
+    {
+      "id": 18734,
+      "name": "Pale Moon Cloak",
+      "slot": "Back",
+      "type": "Cloth",
+      "stats": {
+        "str": 9,
+        "sta": 12,
+        "hit": 0.3
+      },
+      "source": "Bank · Stratholme Undead (Maleki the Pallid)",
+      "note": "In bank (+0.3% hit, +9 Str). Backup hit cloak for swaps.",
+      "quality": 3
+    },
+    {
+      "id": 15056,
+      "name": "Stormshroud Armor",
+      "slot": "Chest",
+      "type": "Leather",
+      "stats": {
+        "critPct": 2.0
+      },
+      "source": "Leatherworking · BoE (5x in bags)",
+      "note": "Unbound in bags. +2% crit (+13.7 DPS over Warrior’s Embrace in 25 Dec Arms sim if equipped instead of sold).",
       "quality": 3
     }
   ]

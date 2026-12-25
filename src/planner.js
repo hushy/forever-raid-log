@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const norm=x=>String(x).toLowerCase().replace(/['’]/g,'').trim(),clone=x=>JSON.parse(JSON.stringify(x));
 const key=r=>'raidlog.19dec.v1.'+r;
-const fresh=r=>({gear:clone(data[r].base),cash:r==='fury'?114:null,extra:0,revision:7,done:r==='holy'?[1]:[2],later:[],owned:r==='fury'?[1,4,5,10,28,29,30]:[],goal:r==='fury'?26:null});
+const fresh=r=>({gear:clone(data[r].base),cash:r==='fury'?0:null,extra:0,revision:9,done:r==='holy'?[1]:[2,6],later:[],owned:r==='fury'?[1,4,5,10,26,28,29,30,31,32,36]:[],goal:null});
 let ok=true;
 function read(k){try{return JSON.parse(localStorage.getItem(k))}catch{ok=false;return null}}
 function load(r){
@@ -95,6 +95,37 @@ function load(r){
   }
   x.revision=7;
  }
+ if(x.revision<8){
+  const g=x.gear;
+  if(r==='fury'){
+   if(!g['Main hand']?.[2]?.custom&&norm(g['Main hand']?.[0])==='blackhand doomsaw')
+    g['Main hand']=clone(data.fury.base['Main hand']);
+   if(!g.Back?.[2]?.custom&&norm(g.Back?.[0])==='cloak of the tidemistress')
+    g.Back=clone(data.fury.base.Back);
+   for(const id of [31,32])if(!x.owned.includes(id))x.owned.push(id);
+   x.later=x.later.filter(i=>![31,32].includes(i));
+  }
+  if(r==='holy'){
+   const prior={Back:'raincaster drape',Wrists:'sunscale wristguards',Hands:'korkron battle gauntlets',Waist:'dawnspire cord',Feet:'dragonrider boots','Trinket 2':'eye of the beast','Main hand':'yaelys mending tool',Libram:'empty'};
+   for(const [k,n] of Object.entries(prior)){
+    const a=g[k],b=data.holy.base[k];
+    if(!a||a[2]?.custom||norm(a[0])!==n)continue;
+    if(Object.values(g).some(v=>norm(v[0])===norm(b[0])))continue;
+    g[k]=clone(b);
+   }
+  }
+  x.revision=8;
+ }
+ if(x.revision<9){
+  if(r==='fury'){
+   if(x.cash===114)x.cash=0;
+   if(!x.done.includes(6))x.done.push(6);
+   for(const id of [26,36])if(!x.owned.includes(id))x.owned.push(id);
+   x.later=x.later.filter(i=>![6,26,36].includes(i));
+   if(x.goal===26)x.goal=null;
+  }
+  x.revision=9;
+ }
  return x
 }
  const init=fresh(r),old=read(r==='holy'?'forever-paladin-Holy-v1':'forever-warrior-Fury-v1');
@@ -123,10 +154,10 @@ function switchTo(role){
  $('status').innerHTML='';draw()
 }
 window.onhashchange=()=>{readDungeonLink();switchTo(hashRole())};
-const two=g=>g['Main hand'][2]?.two===true||['blackhand doomsaw','ice barbed spear','hammer of the grand crusader','blackblade of shahram','destiny','arcanite reaper'].includes(norm(g['Main hand'][0]));
+const two=g=>g['Main hand'][2]?.two===true||['demonshear','blackhand doomsaw','ice barbed spear','hammer of the grand crusader','blackblade of shahram','destiny','arcanite reaper'].includes(norm(g['Main hand'][0]));
 const warSpec=()=>two(states.fury.gear)?'Arms':'Fury';
 const specName=()=>pal?'Holy':warSpec();
-const relevant=(role,i)=>role!=='fury'||(two(states.fury.gear)?![3,4,16,24].includes(i):![27,28,30].includes(i));
+const relevant=(role,i)=>role!=='fury'||(two(states.fury.gear)?![3,4,16,24].includes(i):![27,28,30,31,34].includes(i));
 const equipped=(g,k)=>k==='Off hand'&&two(g)?['Two-handed weapon',0]:g[k];
 const hasDevilsaur=g=>norm(g.Hands[0])==='devilsaur gauntlets'&&norm(g.Legs[0])==='devilsaur leggings';
 function score(g=s.gear){
@@ -141,7 +172,7 @@ const done=(i,role=r)=>!!worn(i,role)||states[role].done.includes(i);
 const held=i=>s.owned.includes(i),late=i=>s.later.includes(i);
 function target(i){
  if(pal&&T[i][3]?.startsWith('Trinket')){
-  const eye=choices('Trinket 2').find(k=>norm(s.gear[k][0])==='eye of the beast');
+  const eye=choices('Trinket 2').find(k=>['eye of the beast','rune of the dawn'].includes(norm(s.gear[k][0])));
   if(eye)return eye
  }
  if(!pal&&(i===7||i===29)){const band=choices('Ring 2').find(k=>norm(s.gear[k][0])==='band of flesh');if(band)return band}
@@ -149,6 +180,26 @@ function target(i){
  let a=choices(T[i][3]);return a.length>1&&s.gear[a[1]][1]<s.gear[a[0]][1]?a[1]:a[0]}
 function swapped(i,k=target(i)){let g=clone(s.gear);g[k]=T[i].slice(2,3).concat(+T[i][4]);return g}
 function change(i,k=target(i)){return Math.round((score(swapped(i,k))-score())*10)/10}
+const simArmsEP={destiny:145,blackbladeofshahram:48,handofjustice:35};
+function taskInfo(i,k=target(i)){
+ const t=T[i],slot=t[3];
+ if(!slot)return {gain:0,simNote:'',breaks:''};
+ const item=findItem(t[2]);
+ const g=item&&fits(item,k)?{...s.gear,[k]:asGear(item)}:swapped(i,k);
+ let gain=Math.round((gearValue(g)-gearValue(s.gear))*10)/10,simNote='',breaks='';
+ const key=clean(t[2]);
+ if(!pal&&two(s.gear)&&simArmsEP[key]&&!worn(i)){
+  gain=simArmsEP[key];
+  simNote=key==='destiny'?'+36 DPS sim':key==='blackbladeofshahram'?'+12 DPS sim':'+8.5 DPS w/ hit';
+ }
+ if(!pal&&two(s.gear)&&key==='bloodmailboots'&&score()<=8.2&&!worn(i)){
+  gain=22;simNote='HoJ hit enabler';
+ }
+ if(pal&&setStats(s.gear).tier>=3&&setStats(g).tier<3)breaks='Breaks 3pc';
+ if(!pal&&hasDevilsaur(s.gear)&&hasDevilsaur(g)===false)breaks='Breaks Devilsaur';
+ return {gain,simNote,breaks};
+}
+function taskGain(i){return taskInfo(i).gain}
 function partners(zone){
  const o=pal?'fury':'holy';return data[o].tasks.filter((t,i)=>relevant(o,i)&&t[1]===zone&&t[0]==='Group'&&!done(i,o)&&!states[o].owned.includes(i)&&!states[o].later.includes(i)).map(t=>t[2])
 }
@@ -210,7 +261,7 @@ function recentLoot(){
   const state=active?'Equipped':blocked(t,k)?'Inactive':delta?signed(delta)+(pal?' healing':'% hit'):'Compare';
   return '<button class="result q'+t.quality+'" onclick="compareRecent('+id+')"><span><span class="lootMeta">'+esc(from)+'</span><span class="lootName">'+esc(t.name)+'</span><span class="lootMeta">'+esc(note)+'</span></span><span class="rarity">'+esc(state)+' ›</span></button>'
  }).join('');
- const summary=pal?'Armory · 20 Dec, 23:43 Paris. Dungeon wins are listed separately. Select a piece to compare or equip it.':'Armory DPS set verified in bags · 22 Dec, 12:41 Paris (Prot tank set kept separate). Select a piece to compare or equip it.';
+ const summary=pal?'Armory · 24 Dec, 23:22 Paris. Dungeon wins and Soulforge pieces listed below. Select a piece to compare or equip it.':'Armory · 25 Dec, 10:56 Paris (plus bags/bank +hit & Stormshroud check). Select a piece to compare or equip it.';
  show('Recent loot · '+(pal?'Hushnourse':'Hush'),'<h2>Gear and dungeon wins</h2><p>'+summary+'</p>'+html)
 }
 function compareRecent(id){
@@ -221,14 +272,14 @@ function compareRecent(id){
 }
 function route(){
  if(!pal&&two(s.gear)){
-  show('Upgrade route','<h2>Arms · two-handed</h2><p>'+unit(score())+' hit against a level 63 boss. Aim for 8%.</p>'+panel('Main hand · 20 Dec comparison','Blackhand Doomsaw averaged 695 DPS (+14 over Ice Barbed Spear at 681). Destiny averaged 742 and Blackblade of Shahram averaged 718. These are separate three-minute WoWSims tests with the 20 Dec Arms set, raid buffs and Windfury.')+panel('Next dungeon targets','Painweaver Band is equipped. Look for Hand of Justice from Emperor Dagran Thaurissan in BRD and a chest upgrade from Scholomance or BRD.')+panel('Reals · optional tank trinket','Save for Adaptive Combat Assistant at 125 if you tank regularly. Howler’s Furs and Valiant’s Waistguard each added about 1% DPS in the spear setup.')+btn('recentLoot()','Recent loot'));
+  show('Upgrade route','<h2>Arms · two-handed</h2><p>'+unit(score())+' hit against a level 63 boss. Aim for 8%.</p>'+panel('Main hand · 25 Dec comparison','Demonshear averaged 723 DPS (+14 over Doomsaw w/ Windfury). Destiny averaged 759 (+36) and Blackblade of Shahram averaged 734 (+12). Three-minute WoWSims tests with live Arms gear, raid buffs and Windfury.')+panel('Chest · #1 upgrade','One unbound Stormshroud Armor in bags adds +13.7 DPS over Warrior’s Embrace. Longer-term: Timbermaw Tunic (+32), Savage Gladiator Chain (+25), Tombstone Breastplate (+21) or Breastplate of Heroism (+17).')+panel('HoJ & bank +hit','Shroud of Domination leaves 8.2% hit, so dropping Rune alone drops to 7.5%. Pair HoJ with Bloodmail Boots (+8.5 DPS, 8.5% hit) or Satyr’s Bow. Bank/bag hit cloaks (Pale Moon / Tidemistress) are DPS-neutral.')+panel('Reals · Adaptive Combat Assistant bought','Adaptive Combat Assistant (125 Reals) is in bags for Prot tanking (+1.1% expertise + 450 absorb). Keep Rune of the Guard Captain for Arms raid DPS; Howler’s Furs and Cutthroat’s Signet are low-value sidegrades.')+btn('recentLoot()','Recent loot'));
   return
  }
 
- show('Upgrade route',pal?'<h2>Prioritize healing uptime</h2>'+btn('recentLoot()','Check UBRS drops')+'<p>Blood of the Martyr adds 3 healing and 4 Intellect over Bloodmaster’s Ring. Dragonrider Boots add 18 healing over Worgbinder’s Treads. Keep the Lightforge pieces for Soulforge.</p><p>Keep Mindtap Talisman for long fights. Compare Royal Seal of Eldre’Thalas with Eye of the Beast for 22 healing in exchange for 1% spell crit.</p>'+panel('Stratholme Living','The painting and In Dreams are done. Balnazzar’s hammer adds 19 healing over Yaely’s Mending Tool and Penelope’s Rose combined.')+panel('Crafts','Get a Living Crown quote. For legs, compare Martyr’s Legplates with the mana regeneration on Padre’s Trousers.')+'<p>Static healing alone cannot measure mana, crit or on-use effects. Keep alternatives for long fights.</p>':'<h2>Fury after UBRS</h2><p>Current hit · '+unit(score())+' against a level 63 boss. '+(score()>=8?'Special hit is covered. Dual-wield auto attacks can still miss.':'Check your slots and the Devilsaur bonus before replacing more hit.')+'</p>'+panel('20 Dec DPS set · both drops equipped','Truestrike and Brigam bring the reference set to 8.7% hit. Keep both Devilsaur pieces for 2% hit.')+panel('Next upgrade · chest','Replace Warrior’s Embrace. Savage Gladiator Chain from Gorosh in BRD adds about 27 DPS. Tombstone Breastplate from Gandling in Scholomance adds about 22 DPS.')+panel('Then check your cloak','Cape of the Black Baron from Baron Rivendare adds about 10 DPS. Swapping out Cloak of the Tidemistress leaves 8.2% hit. Keep Rune of the Guard Captain with that cloak.')+panel('How to read these gains','Each swap was tested separately in WoWSims Forever with the 20 Dec Fury set, raid buffs, Windfury and a three-minute fight. Other gear can change the results.'))
+ show('Upgrade route',pal?'<h2>Prioritize healing &amp; Soulforge</h2>'+btn('recentLoot()','Check 24 Dec gear')+'<p>Now at 451 static gear healing and 25 MP5 (Soulforge 3-piece active). Swap Rune of the Dawn back to Eye of the Beast (or Royal Seal / Serenity Field) on non-Undead raid bosses.</p><p>Masterwork Crimson Hammer + Penelope’s Rose already totals 149 healing (+14 over Hammer of the Grand Crusader). Keep Lightforge Shoulders and Chest for Soulforge Stages 3–4.</p>'+panel('Top dungeon &amp; craft upgrades','Legs: Padre’s Trousers (DM West, +13 heal / +20 Int / +7 MP5) or Martyr’s Legplates (BS, +49 heal). Head: Living Crown (LW, +36 heal) or Soulforge Crown. Ring 2: Band of Mending (Strat Live, +19 heal) or Blessed Band of Light (75 Reals).')+panel('Trinket 2 &amp; Neck','Royal Seal of Eldre’Thalas (DM book, +22 heal) or Serenity Field (125 Reals, +21 heal) replaces Rune of the Dawn on non-Undead bosses. Animated Chain Necklace (Strat UD, +11 heal).')+'<p>Static healing alone cannot measure mana, crit or on-use effects. Keep alternatives for long fights.</p>':'<h2>Fury after UBRS</h2><p>Current hit · '+unit(score())+' against a level 63 boss. '+(score()>=8?'Special hit is covered. Dual-wield auto attacks can still miss.':'Check your slots and the Devilsaur bonus before replacing more hit.')+'</p>'+panel('20 Dec DPS set · both drops equipped','Truestrike and Brigam bring the reference set to 8.7% hit. Keep both Devilsaur pieces for 2% hit.')+panel('Next upgrade · chest','Replace Warrior’s Embrace. Savage Gladiator Chain from Gorosh in BRD adds about 27 DPS. Tombstone Breastplate from Gandling in Scholomance adds about 22 DPS.')+panel('Then check your cloak','Cape of the Black Baron from Baron Rivendare adds about 10 DPS. Swapping out Cloak of the Tidemistress leaves 8.2% hit. Keep Rune of the Guard Captain with that cloak.')+panel('How to read these gains','Each swap was tested separately in WoWSims Forever with the 20 Dec Fury set, raid buffs, Windfury and a three-minute fight. Other gear can change the results.'))
 }
 function gearList(){
- show('Equipped gear · '+(specName()),'<h2>'+unit(score())+'</h2><p class="tiny">'+(pal?'Estimated from the 20 Dec Armory and your edits. Counts healing or general spell power once per piece. Check custom gear and enchants against the character sheet.':'20 Dec equipment and your edits. Hit from gear and the Devilsaur set counts here. Enter extra general melee hit below, excluding off-hand-only bonuses.')+'</p>'+Object.keys(s.gear).map((k,j)=>{let [n,v]=equipped(s.gear,k);return '<button class="line" onclick="editor('+j+')"><span>'+k+'</span><span>'+esc(n)+'</span><span class="hit">'+(v?'+'+v/(pal?1:10)+(pal?'':'%'):'—')+' ›</span></button>'}).join('')+(!pal?panel('Devilsaur set',score()-s.extra-Object.values(s.gear).reduce((a,x)=>a+x[1],0)/10>1?'Active · +2%':'Inactive · 0%'):'')+'<form onsubmit="extra(event)"><label>Additional '+(pal?'healing':'melee hit (%)')+'<input id="extra" type="number" required min="0" step="'+(pal?1:0.1)+'" max="'+(pal?9999:100)+'" value="'+s.extra+'"></label><button class="main">Save bonus</button></form>')
+ show('Equipped gear · '+(specName()),'<h2>'+unit(score())+'</h2><p class="tiny">'+(pal?'Estimated from the 24 Dec Armory and your edits. Counts healing or general spell power once per piece. Check custom gear and enchants against the character sheet.':'25 Dec Armory and your edits. Hit from gear and the Devilsaur set counts here. Enter extra general melee hit below, excluding off-hand-only bonuses.')+'</p>'+Object.keys(s.gear).map((k,j)=>{let [n,v]=equipped(s.gear,k);return '<button class="line" onclick="editor('+j+')"><span>'+k+'</span><span>'+esc(n)+'</span><span class="hit">'+(v?'+'+v/(pal?1:10)+(pal?'':'%'):'—')+' ›</span></button>'}).join('')+(!pal?panel('Devilsaur set',score()-s.extra-Object.values(s.gear).reduce((a,x)=>a+x[1],0)/10>1?'Active · +2%':'Inactive · 0%'):'')+'<form onsubmit="extra(event)"><label>Additional '+(pal?'healing':'melee hit (%)')+'<input id="extra" type="number" required min="0" step="'+(pal?1:0.1)+'" max="'+(pal?9999:100)+'" value="'+s.extra+'"></label><button class="main">Save bonus</button></form>')
 }
 function extra(e){e.preventDefault();const x=+$('extra').value;update(()=>s.extra=x,'Bonus saved')}
 function options(j){
@@ -257,7 +308,7 @@ function inspect(i,k=target(i)){
  if(slot==='Off hand'&&two(s.gear)&&!active){body+=panel('Inactive off-hand','Choose a one-handed weapon before equipping this item.')}else if(slot&&!active){
  if(choices(slot).length>1)body+='<label>Replace<select onchange="inspect('+i+',this.value)">'+choices(slot).map(x=>'<option value="'+x+'" '+(x===k?'selected':'')+'>'+x+' · '+esc(s.gear[x][0])+'</option>').join('')+'</select></label>';
  const g=swapped(i,k),delta=change(i,k);
- body+=panel(k+' · '+(delta?signed(delta)+(pal?' healing':'% hit'):'No change to '+(pal?'healing':'hit')),s.gear[k][0]+(k==='Main hand'&&two(g)?' + '+s.gear['Off hand'][0]:k==='Main hand'&&two(s.gear)?' (off-hand restored)':'')+' → '+name+' · '+unit(score())+' → '+unit(score(g)));
+ const ti=taskInfo(i,k);body+=panel(k+' · '+(ti.simNote||signed(ti.gain)+' pts')+(delta?' · '+signed(delta)+(pal?' heal':'% hit'):'')+(ti.breaks?' · '+ti.breaks:''),s.gear[k][0]+(k==='Main hand'&&two(g)?' + '+s.gear['Off hand'][0]:k==='Main hand'&&two(s.gear)?' (off-hand restored)':'')+' → '+name+' · '+unit(score())+' → '+unit(score(g)));
  if(!pal&&score(g)<8)body+='<p class="tiny">'+Math.round((8-score(g))*10)/10+' percentage points below the special hit target after this swap.</p>'
  }
  if(price&&!active&&!held(i))body+=panel(price+' Reals',s.cash==null?'Enter your balance in Edit Reals.':s.cash>=price?'Enough saved. Update your balance after buying.':(price-s.cash)+' more needed.');
@@ -281,7 +332,7 @@ function draw(){
  $('who').textContent=pal?'WoW Forever  /  Hushnourse • 60':'WoW Forever  /  Hush • 60';
  $('fury').textContent=warSpec()+' Warrior';
  $('title').textContent=pal?'Holy Paladin':warSpec()+' Warrior';
- $('sub').textContent=pal?'Horde  ·  Healing  ·  20 Dec Armory':'Horde  ·  '+(two(s.gear)?'Two-handed':'Dual wield')+'  ·  20 Dec gear';
+ $('sub').textContent=pal?'Horde  ·  Healing  ·  24 Dec Armory':'Horde  ·  '+(two(s.gear)?'Two-handed':'Dual wield')+'  ·  25 Dec Armory';
  const v=score(),j=goal(),g=T[j],price=g?.[7]||0,short=Math.max(0,Math.round((8-v)*10)/10);
  $('stat').textContent=pal?'Gear healing · est. ↗':'Special hit · boss 63 ↗';
  $('hit').textContent=pal?'+'+v+' healing':v+'% / 8%';
@@ -289,24 +340,43 @@ function draw(){
  $('meter').max=pal?slots.length:8;$('meter').value=pal?slots.filter(k=>equipped(s.gear,k)[1]>0).length:v;
  $('meter').setAttribute('aria-label',pal?'Slots with static healing':'Boss special hit');$('meter').title=pal?'Slots contributing static healing':'Special hit against level 63';
  $('count').textContent=(s.cash??'?')+(price?' / '+price:' saved');$('bar').max=price||1;$('bar').value=price?(s.cash||0):0;
- $('path').textContent=(pal?(up?up+' slots changed':'Armory gear · 20 Dec'):(short?short+' points short':'Special hit target reached'))+'  ·  '+(!g?'No pending purchases':s.cash==null?'Enter Reals for '+g[2]:s.cash<price?(price-s.cash)+' more Reals for '+g[2]:'Enough Reals for '+g[2]);
+ $('path').textContent=(pal?(up?up+' slots changed':'Armory gear · 24 Dec'):(short?short+' points short':'Special hit target reached'))+'  ·  '+(!g?'No pending purchases':s.cash==null?'Enter Reals for '+g[2]:s.cash<price?(price-s.cash)+' more Reals for '+g[2]:'Enough Reals for '+g[2]);
  const ids=T.map((_,i)=>i),ready=i=>!done(i)&&!late(i)&&!held(i),shared=i=>T[i][0]==='Group'&&partners(T[i][1]).length;
  const filters=['All','Solo','Duo','Group','Shared','Later','Bags','Done'];
  function match(i,t){return t==='All'||(t==='Later'?late(i):t==='Bags'?held(i)&&!done(i):t==='Done'?done(i):t==='Shared'?shared(i)&&ready(i):T[i][0]===t)}
  $('tabs').innerHTML=filters.map(t=>btn("filterBy('"+t+"')",t+(['Later','Bags','Done'].includes(t)?' '+ids.filter(i=>match(i,t)).length:''),tab===t?'on':'')).join('');
  const rows=ids.filter(i=>match(i,tab)&&(relevant(r,i)||held(i)||done(i)||late(i)));
- const next=(!pal&&two(s.gear)?[12,29,27,13,8].find(i=>rows.includes(i)&&ready(i)&&!wornSlot(T[i][3])):undefined)??rows.find(i=>ready(i)&&(!T[i][7]||(s.cash!=null&&s.cash>=T[i][7]))&&(!T[i][3]||!wornSlot(T[i][3]))&&!(T[i][2].includes('Tribal Guardian')&&!worn(3)))??rows.find(ready);
- const t=T[next];
+ const byGain=(a,b)=>taskGain(b)-taskGain(a)||(T[a][7]||0)-(T[b][7]||0);
+ const topUpgrades=rows.filter(i=>ready(i)&&taskGain(i)>=10&&!(T[i][2].includes('Tribal Guardian')&&!worn(3))).sort(byGain);
+ const sidegrades=rows.filter(i=>ready(i)&&!topUpgrades.includes(i)).sort(byGain);
+ const bagged=rows.filter(i=>held(i)&&!done(i)).sort(byGain);
+ const parked=rows.filter(i=>late(i)&&!done(i)).sort(byGain);
+ const finished=rows.filter(i=>done(i));
+ const affordable=i=>!T[i][7]||(s.cash!=null&&s.cash>=T[i][7]);
+ const next=topUpgrades.find(affordable)??topUpgrades[0]??sidegrades.find(affordable)??sidegrades[0];
+ const t=T[next],nt=next!=null?taskInfo(next):null;
  $('card').hidden=!t;
- if(t)$('card').innerHTML='<b>Up next · '+t[1]+'</b><h2>'+t[2]+'</h2><p>'+t[5]+(tab==='Shared'?' · '+(pal?warSpec():'Holy')+' wants '+partners(t[1]).join(', '):'')+'</p>'+btn('inspect('+next+')','View action →','main');
- let prev='';$('list').innerHTML=rows.map(i=>{
- const [m,z,n,k,,boss,,price]=T[i],hd=prev===z?'':'<h3>'+z+'</h3>';prev=z;
- const delta=k&&!done(i)?change(i):0;
- const badge=done(i)?worn(i)?'Equipped':'Done':held(i)?'In bags':late(i)?'Later':delta?signed(delta)+(pal?' heal':'% hit'):price?price+' Reals':'';
- return hd+'<button id="task-'+i+'" class="row '+(i===next?'selected':'')+'" onclick="inspect('+i+')"><span class="num '+(done(i)?'done':'')+'">'+(done(i)?'✓':String(i+1).padStart(2,'0'))+'</span><span>'+n+'<em>'+m+' · '+boss+'</em></span><span class="hit">'+badge+'</span><span class="arrow">›</span></button>'
- }).join('')||'<p>'+({Later:'Choose Later in any action to park it here.',Bags:'Choose In bags to keep an item without equipping it.',Done:'Completed actions and equipped targets appear here.',Shared:'No remaining group targets in common.'}[tab]||'No actions here.')+'</p>';
+ if(t)$('card').innerHTML='<b>Up next · '+t[1]+(nt&&nt.gain>=10?' · '+(nt.simNote||'+'+nt.gain+' pts'):'')+'</b><h2>'+t[2]+'</h2><p>'+t[5]+(tab==='Shared'?' · '+(pal?warSpec():'Holy')+' wants '+partners(t[1]).join(', '):'')+'</p>'+btn('inspect('+next+')','View action →','main');
+ function renderRow(i){
+  const [m,z,n,k,,boss,,price]=T[i],ti=k&&!done(i)?taskInfo(i):{gain:0,simNote:'',breaks:''},delta=k&&!done(i)?change(i):0;
+  const sub=m+' · '+z+' · '+boss+(ti.breaks?' · '+ti.breaks:'')+(delta&&!done(i)?' · '+signed(delta)+(pal?' heal':'% hit'):'');
+  const badge=done(i)?worn(i)?'Equipped':'Done':held(i)?(ti.gain>=10?(ti.simNote||'+'+ti.gain+' pts')+' · Bag':'In bags'):late(i)?'Later':ti.simNote?ti.simNote:k?(ti.gain>=10?'+'+ti.gain+' pts':ti.gain<0?ti.gain+' pts':'Sidegrade'):price?price+' Reals':'';
+  return '<button id="task-'+i+'" class="row '+(i===next?'selected':'')+'" onclick="inspect('+i+')"><span class="num '+(done(i)?'done':'')+'">'+(done(i)?'✓':String(i+1).padStart(2,'0'))+'</span><span>'+n+'<em>'+sub+'</em></span><span class="hit">'+badge+'</span><span class="arrow">›</span></button>';
+ }
+ let html='';
+ if(['Later','Bags','Done'].includes(tab)){
+  const sorted=tab==='Bags'?bagged:tab==='Later'?parked:finished;
+  html=sorted.map(renderRow).join('');
+ }else{
+  if(topUpgrades.length)html+='<h3>Top upgrades ('+topUpgrades.length+')</h3>'+topUpgrades.map(renderRow).join('');
+  if(sidegrades.length)html+='<h3>Optional &amp; sidegrades ('+sidegrades.length+')</h3>'+sidegrades.map(renderRow).join('');
+  if(bagged.length)html+='<h3>In bags ('+bagged.length+')</h3>'+bagged.map(renderRow).join('');
+  if(parked.length)html+='<h3>Later ('+parked.length+')</h3>'+parked.map(renderRow).join('');
+  if(finished.length)html+='<h3>Done &amp; equipped ('+finished.length+')</h3>'+finished.map(renderRow).join('');
+ }
+ $('list').innerHTML=html||'<p>'+({Later:'Choose Later in any action to park it here.',Bags:'Choose In bags to keep an item without equipping it.',Done:'Completed actions and equipped targets appear here.',Shared:'No remaining group targets in common.'}[tab]||'No actions here.')+'</p>';
  $('undo').disabled=!last[r];$('save').textContent=ok?'Saved in this browser · '+(specName()):'Storage unavailable · session only';
- $('note').innerHTML=(pal?'Holy · 20 Dec 2026 Armory, editable in Equipped gear. Healing excludes procs and talents.':'Hush · 20 Dec 2026 snapshot. Hit changes are percentage points. Check expertise separately.')+' Shared shows group runs with targets for both characters on this device. No live sync. <a target="_blank" rel="noopener" href="https://www.icy-veins.com/wow-forever/'+(pal?'holy-paladin-healer':'fury-warrior-melee-dps')+'-pve-gear-best-in-slot">Gear guide ↗</a>'
+ $('note').innerHTML=(pal?'Holy · 24 Dec 2026 Armory, editable in Equipped gear. Healing excludes procs and talents.':'Hush · 25 Dec 2026 Armory (+ bags/bank check). Hit changes are percentage points. Check expertise separately.')+' Shared shows group runs with targets for both characters on this device. No live sync. <a target="_blank" rel="noopener" href="https://www.icy-veins.com/wow-forever/'+(pal?'holy-paladin-healer':'fury-warrior-melee-dps')+'-pve-gear-best-in-slot">Gear guide ↗</a>'
 }
 function wornSlot(k){return choices(k).every(x=>norm(s.gear[x][0])!==norm(data[r].base[x][0]))}
 /*LOOT*/

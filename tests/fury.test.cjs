@@ -15,7 +15,7 @@ test('currency solo purchases require enough currency',()=>{let s=fresh();assert
 function shell(){return boot(path.join(ROOT,'index.html'),'/#fury');}
 test('two role tabs and confirmed equipment render',()=>{
  shared.clear();const p=shell();assert(p.find('#fury')&&p.find('#holy'));
- assert(p.find('#armoryGrid').textContent.includes('Blackhand Doomsaw'));
+ assert(p.find('#armoryGrid').textContent.includes('Demonshear'));
  assert(p.find('#armoryGrid').textContent.includes('Two-handed weapon'));
  p.eval("previewLoot(findItem('Skullforge Reaver'),'Main hand');commitLoot()");assert(p.find('#armoryGrid').textContent.includes('Mirah'));
 });

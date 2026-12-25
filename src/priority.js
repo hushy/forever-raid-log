@@ -23,16 +23,17 @@ const slotPaths={
   ],
   "Back":[
    ["Eskhandar's Pelt", "Barrow Deeps · Chillhowl"],
-   ["Howler's Furs", "Pix Xizzix · Booty Bay", "IMB", 3, 75],
-   ["Cape of the Black Baron", "Stratholme undead · Baron Rivendare", "IM", 2],
-   ["Blackveil Cape", "BRD · High Interrogator Gerstahn", "MB", 1]
+   ["Cape of the Black Baron", "Stratholme undead · Baron Rivendare · +1.5 DPS vs Shroud", "IM", 2],
+   ["Shroud of Domination", "UBRS · Lord Valthalak · 17 Str · 0% hit", "P", 2],
+   ["Howler's Furs", "Pix Xizzix · only if needing +1% hit for HoJ", "IMB", 3, 75],
+   ["Cloak of the Tidemistress", "Saved in bags · +0.5% hit swap for HoJ / Prot", "P", 1]
   ],
   "Chest":[
    ["Warplate of Burden", "Hyjal Summit"],
-   ["Timbermaw Tunic", "Leatherworking · compare AH and crafting costs", "IMB", 4],
-   ["Savage Gladiator Chain", "BRD · arena · Gorosh the Dervish", "IB", 3],
-   ["Breastplate of Heroism", "T0.5 · Unstoppable stage 4 · prefer if short on hit", "MB", 5],
-   ["Tombstone Breastplate", "Scholomance · Darkmaster Gandling", "B", 1]
+   ["Timbermaw Tunic", "Leatherworking / AH · #1 pre-raid Chest (+32 DPS)", "IMB", 4],
+   ["Savage Gladiator Chain", "BRD · arena · Gorosh (+25 DPS)", "IB", 3],
+   ["Tombstone Breastplate", "Scholomance · Darkmaster Gandling (+21 DPS)", "B", 1],
+   ["Breastplate of Heroism", "T0.5 · Unstoppable stage 4 (+17 DPS)", "MB", 5]
   ],
   "Wrists":[
    ["Nightwarden Bindings", "Barrow Deeps · Sonya Darkhallow"],
@@ -68,15 +69,17 @@ const slotPaths={
   ],
   "Ring 1":[
    ["Band of Fallen Ambition", "Hyjal Summit · The Wild King"],
-   ["Cutthroat's Signet", "Pix Xizzix · Booty Bay", "IMB", 3, 75],
+   ["Don Julio's Band", "Alterac Valley · Frostwolf Exalted · keeps hit cap (+7 DPS)", "IMB", 4],
    ["Blackstone Ring", "Maraudon · Princess Theradras · 1% hit", "MB", 1],
-   ["Painweaver Band", "UBRS · General Drakkisath · if hit is covered", "MB", 2]
+   ["Painweaver Band", "UBRS · General Drakkisath · crit when hit is covered", "MB", 2],
+   ["Cutthroat's Signet", "Pix Xizzix · ~+1 DPS over Blackstone · low Reals priority", "IMB", 4, 75]
   ],
   "Ring 2":[
    ["Ring of Last Light", "Hyjal · Anara Chillwind"],
-   ["Don Julio's Band", "Alterac Valley · Frostwolf Clan Exalted", "IMB", 4],
+   ["Painweaver Band", "UBRS · General Drakkisath · crit when hit is covered", "MB", 2],
+   ["Don Julio's Band", "Alterac Valley · Frostwolf Exalted · 1% hit + crit", "IMB", 4],
    ["Blackstone Ring", "Maraudon · Princess Theradras · 1% hit", "MB", 1],
-   ["Painweaver Band", "UBRS · General Drakkisath · if hit is covered", "MB", 2]
+   ["Cutthroat's Signet", "Pix Xizzix · ~+1 DPS over Blackstone · low Reals priority", "IMB", 4, 75]
   ],
   "Trinket 1":[
    ["Heart of Wyrmthalak", "Group · LBRS · Overlord Wyrmthalak · fire proc"],
@@ -240,11 +243,21 @@ function setChange(g){
 }
 function gearValue(g){
  const hit=score(g),set=setStats(g);
- let v=pal?set.heal+2*set.mp5:set.ap+2*set.str+setAP(g)+24*Math.min(hit,8)+6*Math.max(0,hit-8);
+ if(pal){
+  let v=set.heal+2*set.mp5;
+  for(const k of Object.keys(g)){
+   const {heal=0,int=0,mp5=0,critPct=0}=gearStats(g,k);
+   v+=heal+.6*int+2*mp5+12*critPct
+  }
+  return v
+ }
+ const arms=two(g);
+ let v=set.ap+2.2*set.str+(arms?50.3*Math.min(hit,8)+.9*Math.max(0,hit-8):setAP(g)+35*Math.min(hit,8)+16.9*Math.max(0,hit-8));
  for(const k of Object.keys(g)){
-  const {heal=0,int=0,mp5=0,critPct=0,ap=0,str=0,agi=0,expertise=0,dps=0}=gearStats(g,k);
-  v+=pal?heal+.6*int+2*mp5+12*critPct:
-    ap+2*str+agi+20*critPct+15*expertise+dps*(k==='Main hand'?7:k==='Off hand'?3.5:0)
+  if(arms&&k==='Off hand')continue;
+  const {ap=0,str=0,agi=0,critPct=0,expertise=0,dps=0}=gearStats(g,k);
+  v+=arms?ap+2.2*str+1.76*agi+32.5*critPct+15.7*expertise+(k==='Main hand'?16.7*dps:0):
+    ap+2.2*str+1.7*agi+31.6*critPct+23.5*expertise+dps*(k==='Main hand'?12.6:k==='Off hand'?2.7:0)
  }
  return v
 }
@@ -253,8 +266,8 @@ function pathFor(k){
   ["Premier High Warlord's Greatsword","PvP · Rank 14"],
   ["Destiny","World drop · auction house · Strength proc", "W",4],
   ["Blackblade of Shahram","UBRS · General Drakkisath", "P",2],
-  ["Blackhand Doomsaw","UBRS · Warchief Rend Blackhand · Fatal Wound proc", "P",2],
-  ["Ice Barbed Spear","Alterac Valley · Hero of the Frostwolf · Solo/PvP stats", "P",1]
+  ["Demonshear","Stratholme live · Balnazzar · 3.80 sword", "P",1],
+  ["Blackhand Doomsaw","UBRS · Warchief Rend Blackhand · Fatal Wound proc", "P",2]
  ];
  const path=slotPaths[r][k].slice();
  const other=choices(k)[1];
@@ -296,7 +309,7 @@ function rankSlots(){
   let label=locked?'2H':bis.same?'BiS':unknown?'Check':pre.same?'Pre-BiS':utility||proc?'Effect':'Keep';
   paths[k]={label,gain,locked,unknown,bis,pre,ranked,easy,best,proc}
  }
- const order=Object.values(paths).filter(x=>x.gain>0).sort((a,b)=>b.gain-a.gain);
+ const order=Object.values(paths).filter(x=>x.gain>=10).sort((a,b)=>b.gain-a.gain);
  order.forEach(v=>{v.label='#'+(order.findIndex(w=>w.gain===v.gain)+1)});
  priorities=paths
 }
@@ -318,15 +331,16 @@ function guideNotes(p){
    const [label,url]=guides[key];
    return '<a href="'+url+'" target="_blank" rel="noopener">'+label+'</a>'
  }).join(' / ')).join('<br>');
- const weights=pal?'Healing + 0.6 per Intellect, 2 per MP5 and 12 per 1% crit. Two-handers replace both weapons. Premier Lamellar adds 44 healing at two pieces.':
- 'AP + 2 per Strength, 1 per Agility, 20 per 1% crit, 15 per 1% expertise and 24 per 1% hit up to 8%, then 6. Weapon DPS counts ×7 main and ×3.5 off. Includes Devilsaur and Dal’Rend bonuses.';
- return '<details class="tiny"><summary>Sources &amp; ranking · 19 Dec 2026</summary><p>Pre-raid order combines guide picks and alternatives for Horde PvE. A complete set can rank higher than a single swap. Equivalent Horde PvP pieces replace Alliance picks.</p>'+links+'<p>Slot priority uses the largest estimated pre-raid gain with your gear. Points are approximate. '+weights+' Procs and cooldowns are excluded. Easiest favors owned gear, affordable Reals purchases and practical routes. AH prices vary.</p></details>'
+ const weights=pal?'Healing + 0.6 per Intellect, 2 per MP5 and 12 per 1% crit. Two-handers replace both weapons. Premier Lamellar adds 44 healing at two pieces. Soulforge 3-piece adds 8 MP5.':
+ two(s.gear)?'WoWSims Forever Arms EP weights: AP + 2.2 per Strength, 1.76 per Agility, 32.5 per 1% crit, 15.7 per 1% expertise, 50.3 per 1% hit up to 8% (0.9 past cap), and 16.7 per weapon DPS. Includes Devilsaur 2pc.':
+ 'WoWSims Forever Fury DW EP weights: AP + 2.2 per Strength, 1.7 per Agility, 31.6 per 1% crit, 23.5 per 1% expertise, 35 per 1% hit up to 8% (16.9 past cap), and 12.6/2.7 per MH/OH DPS. Includes Devilsaur & Dal’Rend bonuses.';
+ return '<details class="tiny"><summary>Sources &amp; ranking · 25 Dec 2026 (WoWSims EP)</summary><p>Pre-raid order combines guide picks and alternatives for Horde PvE. A complete set can rank higher than a single swap. Equivalent Horde PvP pieces replace Alliance picks.</p>'+links+'<p>Slot priority uses the largest estimated pre-raid gain with your gear. Points are approximate. '+weights+' Procs and cooldowns are excluded. Easiest favors owned gear, affordable Reals purchases and practical routes. AH prices vary.</p></details>'
 }
 function slotRecommendations(k){
  const p=priorities[k];
  const tip=p.locked?'Off hand inactive · equip a one-hander first':p.unknown?'Check equipped stats before ranking this slot':
- p.bis.same?'Overall BiS equipped':p.proc&&k==='Main hand'?'20 Dec Arms sim · Destiny 742 DPS · Blackblade 718 · Doomsaw 695 · Spear 681. Raid buffs and Windfury.':p.proc?'Compare procs by fight · keep enough hit':
- p.gain>0?'Priority '+p.label+' · biggest static gain from '+p.best.t.name+' (+'+p.gain+' pts)':
+ p.bis.same?'Overall BiS equipped':p.proc&&k==='Main hand'?'25 Dec Arms sim · Destiny 759 DPS · Blackblade 734 · Demonshear 723 · Doomsaw 700. Raid buffs and Windfury.':p.proc?'Compare procs by fight · keep enough hit':
+ p.gain>=10?'Priority '+p.label+' · biggest static gain from '+p.best.t.name+' (+'+p.gain+' pts)':p.gain>0?'Minor sidegrade · '+p.best.t.name+' (+'+p.gain+' pts)':
  k==='Libram'?'Pick for the spell you use most':p.pre.same?'Pre-raid BiS equipped':'No clear static gain from the listed pre-raid swaps';
  const extra=p.locked||p.easy?'':' · Easiest '+(p.unknown?'action is to check stats':'option is to keep your gear');
  const linked=pal&&['Shoulders','Hands'].includes(k)?['Shoulders','Hands']:!pal&&['Shoulders','Feet'].includes(k)?['Shoulders','Feet']:null;
