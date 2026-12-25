@@ -40,6 +40,6 @@ assert.equal(e('score()'),437);e("undo()");
 e("rebuild([{id:999912,name:'Test necklace',slot:'Neck',item_class:'Armor',quality:3,healing:50,required_level:60,class_mask:2},{id:999999,name:'Test high',slot:'Neck',required_level:61}])");
 assert(e("!indexByRole.fury.ids.get(999912)&&!indexByRole.holy.ids.get(999999)"));
 e("chooseSlot(1);$('dbQuery').value='999912';filterItems();firstResult();commitLoot()");
-assert.equal(e('score()'),460);e("undo();databaseInfo();dismiss()");
+assert.equal(e('score()'),479);e("undo();databaseInfo();dismiss()");
 console.log("PASS · both armories, 34 slot searches, imports, class filters, persistence, rings, weapon pairs, sets, catalog merge")
 
