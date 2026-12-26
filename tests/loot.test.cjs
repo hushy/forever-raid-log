@@ -28,9 +28,9 @@ run("previewLoot(findItem('Shadowcraft Tunic'),'Chest');commitLoot()");assert.eq
 run("undo();compareLoot();customLoot();$('customName').value='Test item';$('customSlot').value='Legs';$('stat_hit').value='0.5';readCustom({preventDefault(){}});commitLoot()");
 assert.equal(run("score()"),6.7);run("undo()");
 run("switchTo('holy');compareTask(0,'Main hand');commitLoot()");
-assert.equal(run("score()"),437);assert(run("blocked(findItem('Rhombeard Protector'),'Off hand')"));
+assert.equal(run("score()"),472);assert(run("blocked(findItem('Rhombeard Protector'),'Off hand')"));
 run("undo();armory();$('paste').value='Living Crown\\n[Serenity Field]\\nnot an item';reviewPaste()");
-assert.equal(run("staged.length"),2);run("commitPaste()");assert.equal(run("score()"),508);run("undo()");
+assert.equal(run("staged.length"),2);run("commitPaste()");assert.equal(run("score()"),543);run("undo()");
 const old=JSON.parse(run("JSON.stringify(s)"));delete old.revision;old.gear.Neck=['Dragon’s Eye',13];old.gear.Legs=['My saved pants',31];old.cash=82;
 shared.set("raidlog.19dec.v1.holy",JSON.stringify(old));
 const m=page('holy');assert(m.eval("s.gear.Neck[0]==='Heart of the Fiend'&&s.gear.Legs[0]==='My saved pants'&&s.cash===82"));
@@ -38,7 +38,7 @@ if(process.argv[2]){
  const sample=fs.readFileSync(process.argv[2],'utf8');
  const obj=run('parsePaste('+JSON.stringify(sample)+')');
  console.log('Armory matches',obj.out.length,'Skipped',obj.unknown);
- assert.equal(obj.out.length,16);assert.equal(run('score()'),451);
+ assert.equal(obj.out.length,16);assert.equal(run('score()'),486);
  for(const {k,t} of obj.out)assert.equal(run("clean(s.gear["+JSON.stringify(k)+"][0])"),run("clean("+JSON.stringify(t.name)+")"));
 }
 console.log('PASS · catalog, swaps, set effects, import, persistence, custom gear and migration');

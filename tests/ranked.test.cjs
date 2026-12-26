@@ -26,10 +26,10 @@ for(const role of ['arms','fury','holy']){
  }
 }
 e('chooseSlot(2)');assert(p.find('#hits').textContent.includes('+36 healing'));
-e('comparePath(1);commitLoot()');assert.equal(e('score()'),449);
+e('comparePath(1);commitLoot()');assert.equal(e('score()'),484);
 e('chooseSlot(6);comparePath(1)');assert(p.find('#body').textContent.includes('Gain 44 healing'));
-e('commitLoot()');assert.equal(e('score()'),487);
-e('undo()');assert.equal(e('score()'),449);
+e('commitLoot()');assert.equal(e('score()'),522);
+e('undo()');assert.equal(e('score()'),484);
 e('switchTo("fury");chooseSlot(6)');assert(p.find('#hits').textContent.includes('breaks Devilsaur'));
 e('comparePath(3);commitLoot()');assert.equal(e('score()'),6.2);
 e('undo()');

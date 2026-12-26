@@ -3,7 +3,7 @@ const {boot,shared,ROOT}=require('./dom-harness.cjs');
 shared.clear();
 const p=boot(ROOT+'/index.html','/#holy'),e=p.eval;
 assert.equal(e("dbSize"),6076);
-assert.equal(e("score()"),451);
+assert.equal(e("score()"),486);
 assert.equal(e("indexByRole.holy.items.some(t=>t.type==='Dagger')"),false);
 assert.equal(e("indexByRole.fury.items.some(t=>t.slot==='Libram')"),false);
 for(const role of ['holy','fury']){
@@ -36,10 +36,10 @@ e("undo();chooseSlot(15);$('dbQuery').value='mira song';filterItems();firstResul
 assert.equal(e("worn(10)"),'Off hand');
 assert.equal(boot(ROOT+'/index.html').eval("worn(10)"),'Off hand');
 e("switchTo('holy');chooseSlot(14);$('dbQuery').value='hammer of the grand';filterItems();firstResult();commitLoot()");
-assert.equal(e('score()'),437);e("undo()");
+assert.equal(e('score()'),472);e("undo()");
 e("rebuild([{id:999912,name:'Test necklace',slot:'Neck',item_class:'Armor',quality:3,healing:50,required_level:60,class_mask:2},{id:999999,name:'Test high',slot:'Neck',required_level:61}])");
 assert(e("!indexByRole.fury.ids.get(999912)&&!indexByRole.holy.ids.get(999999)"));
 e("chooseSlot(1);$('dbQuery').value='999912';filterItems();firstResult();commitLoot()");
-assert.equal(e('score()'),479);e("undo();databaseInfo();dismiss()");
+assert.equal(e('score()'),514);e("undo();databaseInfo();dismiss()");
 console.log("PASS · both armories, 34 slot searches, imports, class filters, persistence, rings, weapon pairs, sets, catalog merge")
 

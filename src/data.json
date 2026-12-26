@@ -18,7 +18,7 @@
         0
       ],
       "Chest": [
-        "Warrior’s Embrace",
+        "Tombstone Breastplate",
         0
       ],
       "Wrists": [
@@ -166,7 +166,7 @@
         "Chest",
         0,
         "Darkmaster Gandling · last boss",
-        "Clear the six study rooms to summon Gandling. Compare the chest with Warrior’s Embrace. Keep the plate chest for tanking.",
+        "Looted from Darkmaster Gandling and equipped in your 26 Dec Arms set (+21.2 DPS over Warrior’s Embrace). Keep Warrior’s Embrace for tanking.",
         0,
         ""
       ],
@@ -221,7 +221,7 @@
         "Chest",
         0,
         "Gorosh the Dervish · arena",
-        "Optional chest alternative. The arena opponent varies. Skip farming this if you are happy with Tombstone.",
+        "26 Dec reference sim, not recalculated for changed gear. Only +4.0 DPS (+0.5%) over Tombstone Breastplate — totally skippable unless running BRD for fun.",
         0,
         ""
       ],
@@ -375,7 +375,7 @@
         "Main hand",
         0,
         "General Drakkisath",
-        "25 Dec reference sim, not recalculated for changed gear. Two-handed sword. Compare with Demonshear (+12 DPS in 25 Dec Arms sim).",
+        "26 Dec reference sim, not recalculated for changed gear. +10.2 DPS over Demonshear.",
         0,
         ""
       ],
@@ -441,7 +441,7 @@
         "Chest",
         0,
         "Leatherworking / AH · #1 pre-raid Chest",
-        "25 Dec reference sim, not recalculated for changed gear. Biggest non-weapon Arms upgrade (+32.3 DPS over Warrior’s Embrace in 25 Dec sim). Compare AH price vs Leatherworking mats.",
+        "26 Dec reference sim, not recalculated for changed gear. +11.0 DPS (+1.5%) over Tombstone Breastplate. Only craft/buy if cheap.",
         0,
         ""
       ],
@@ -452,7 +452,7 @@
         "Main hand",
         0,
         "World / Strat BoE · #1 pre-raid 2H",
-        "25 Dec reference sim, not recalculated for changed gear. Huge +200 Strength proc (+36.0 DPS over Demonshear in 25 Dec Arms sim). Buy only at a fair price; otherwise keep Demonshear into raids.",
+        "26 Dec reference sim, not recalculated for changed gear. Biggest remaining pre-raid jump (+35.4 DPS over Demonshear). Buy only at a fair price; otherwise take Demonshear straight into Hyjal/Barrow Deeps.",
         0,
         ""
       ],
@@ -473,8 +473,8 @@
         "Stormshroud Armor",
         "Chest",
         0,
-        "5x unbound in bags",
-        "One unbound copy can replace Warrior’s Embrace. Equipping it binds it; keep the other copies for sale. The 25 Dec reference sim measured +13.7 DPS for this swap; re-sim after other gear changes.",
+        "5x unbound in bags (sell on AH)",
+        "Superseded by Tombstone Breastplate — safe to sell all 5 unbound BoE copies on the AH for gold toward Destiny/consumables.",
         0,
         ""
       ]
@@ -483,6 +483,11 @@
       "Wrists": "Wristguards of Heroism"
     },
     "recent": [
+      [
+        13944,
+        "Darkmaster Gandling · Scholomance (25–26 Dec)",
+        "Looted and confirmed in Syndicator. Replaces Warrior’s Embrace (+21.2 DPS); Arms set now ~744 DPS at 8.2% hit."
+      ],
       [
         272437,
         "Pix Xizzix · Booty Bay (Bought · 125 Reals)",
@@ -501,7 +506,7 @@
       [
         15056,
         "In bags (5x unbound BoE)",
-        "Stormshroud Armor (+2% crit). +13.7 DPS over Warrior’s Embrace if equipped instead of sold."
+        "Superseded by Tombstone Breastplate — safe to sell all 5 unbound copies on AH."
       ],
       [
         276737,
@@ -610,8 +615,8 @@
         18
       ],
       "Legs": [
-        "Jinxed Hoodoo Kilt",
-        24
+        "Padre’s Trousers",
+        37
       ],
       "Feet": [
         "Faith Healer's Boots",
@@ -626,11 +631,11 @@
         12
       ],
       "Trinket 1": [
-        "Mindtap Talisman",
-        0
+        "Royal Seal of Eldre’Thalas",
+        22
       ],
       "Trinket 2": [
-        "Rune of the Dawn",
+        "Mindtap Talisman",
         0
       ],
       "Main hand": [
@@ -702,7 +707,7 @@
         "Trinket 2",
         21,
         "Pix Xizzix · 28.4, 75.8",
-        "Keep Mindtap Talisman for long pulls. Compare Serenity Field with Eye of the Beast for steady healing versus spell crit. Check the price before spending.",
+        "Optional 125-Real swap for Mindtap Talisman on short fights (+21 healing, loses 6 MP5 + mana use).",
         125,
         "serenity",
         ""
@@ -882,7 +887,7 @@
         "Legs",
         73,
         "Blacksmithing",
-        "Compare with Padre’s Trousers if you need more mana regeneration.",
+        "Trades Padre’s Trousers’ 7 MP5 and 6 Intellect for +36 raw healing. Only worth crafting if mana is never an issue.",
         0,
         "martyr",
         "+14 Int"
@@ -983,6 +988,16 @@
     },
     "recent": [
       [
+        18386,
+        "Illyanna Ravenoak · Dire Maul West (25 Dec Armory)",
+        "Equipped! +37 healing, +20 Int, +7 MP5 (+13 heal & +7 MP5 over Jinxed Hoodoo Kilt)."
+      ],
+      [
+        18472,
+        "Dire Maul Library · Class Book (25 Dec Armory)",
+        "Equipped! +22 healing, replacing Rune of the Dawn on all fights."
+      ],
+      [
         276404,
         "Crimson Hammersmith · Stratholme Living",
         "Equipped in the 24 Dec Armory snapshot. +127 healing; pairs with Penelope’s Rose (149 total)."
@@ -1020,7 +1035,7 @@
       [
         19812,
         "Argent Dawn quest · EPL",
-        "Equipped in the 24 Dec Armory snapshot. +46 spell power vs Undead only — swap back to Eye of the Beast on non-Undead raid bosses."
+        "Replaced by Royal Seal of Eldre’Thalas; keep in bags for Stratholme/Scholomance Scourgestone farming."
       ],
       [
         13968,

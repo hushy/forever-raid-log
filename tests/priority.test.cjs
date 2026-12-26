@@ -6,7 +6,7 @@ for(const role of ['fury','holy']){
  e("switchTo('"+role+"')");
  const initial=e('JSON.stringify(s.gear)');
  assert.equal(e('Object.keys(priorities).length'),17);
- assert.equal(e("priorities[pal?'Legs':'Chest'].label"),'#1');
+ assert.equal(e("priorities[pal?'Head':'Chest'].label"),'#1');
  assert(e('slotNames().every(k=>pathFor(k).every(([name])=>fits(findItem(name),k)))'));
  for(let j=0;j<17;j++){
   if(j===15&&e("two(s.gear)")){assert(e("priorities['Off hand'].locked"));continue}
@@ -30,7 +30,7 @@ for(const role of ['fury','holy']){
  }
 }
 e("switchTo('holy');chooseSlot(14);comparePath(1);commitLoot();chooseSlot(15)");
-assert.equal(e('score()'),437);assert(e("priorities['Off hand'].locked"));assert(p.find('#body').textContent.includes('Evergreen Shield'));
+assert.equal(e('score()'),472);assert(e("priorities['Off hand'].locked"));assert(p.find('#body').textContent.includes('Evergreen Shield'));
 e('dismiss();undo();switchTo("fury")');
 e("previewLoot(findItem('Skullforge Reaver'),'Main hand');commitLoot()");
 assert.equal(e("priorities['Off hand'].easy.t.name"),"Frostbite");

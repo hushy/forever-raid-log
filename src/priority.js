@@ -339,7 +339,7 @@ function guideNotes(p){
 function slotRecommendations(k){
  const p=priorities[k];
  const tip=p.locked?'Off hand inactive · equip a one-hander first':p.unknown?'Check equipped stats before ranking this slot':
- p.bis.same?'Overall BiS equipped':p.proc&&k==='Main hand'?'25 Dec Arms sim · Destiny 759 DPS · Blackblade 734 · Demonshear 723 · Doomsaw 700. Raid buffs and Windfury.':p.proc?'Compare procs by fight · keep enough hit':
+ p.bis.same?'Overall BiS equipped':p.proc&&k==='Main hand'?'26 Dec Arms sim · Destiny 779 DPS · Blackblade 754 · Demonshear 744. Raid buffs and Windfury.':p.proc?'Compare procs by fight · keep enough hit':
  p.gain>=10?'Priority '+p.label+' · biggest static gain from '+p.best.t.name+' (+'+p.gain+' pts)':p.gain>0?'Minor sidegrade · '+p.best.t.name+' (+'+p.gain+' pts)':
  k==='Libram'?'Pick for the spell you use most':p.pre.same?'Pre-raid BiS equipped':'No clear static gain from the listed pre-raid swaps';
  const extra=p.locked||p.easy?'':' · Easiest '+(p.unknown?'action is to check stats':'option is to keep your gear');
