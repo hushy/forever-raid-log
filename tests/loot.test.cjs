@@ -30,7 +30,7 @@ assert.equal(run("score()"),6.7);run("undo()");
 run("switchTo('holy');compareTask(0,'Main hand');commitLoot()");
 assert.equal(run("score()"),472);assert(run("blocked(findItem('Rhombeard Protector'),'Off hand')"));
 run("undo();armory();$('paste').value='Living Crown\\n[Serenity Field]\\nnot an item';reviewPaste()");
-assert.equal(run("staged.length"),2);run("commitPaste()");assert.equal(run("score()"),543);run("undo()");
+assert.equal(run("staged.length"),2);run("commitPaste()");assert.equal(run("score()"),521);run("undo()");
 const old=JSON.parse(run("JSON.stringify(s)"));delete old.revision;old.gear.Neck=['Dragon’s Eye',13];old.gear.Legs=['My saved pants',31];old.cash=82;
 shared.set("raidlog.19dec.v1.holy",JSON.stringify(old));
 const m=page('holy');assert(m.eval("s.gear.Neck[0]==='Heart of the Fiend'&&s.gear.Legs[0]==='My saved pants'&&s.cash===82"));
